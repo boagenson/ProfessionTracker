@@ -17,7 +17,7 @@ export function ForeverRecipes({ recipes }: { recipes: Recipe[] }) {
   return (
     <div className="grid gap-3 sm:grid-cols-2">
       {forever.map((r) => (
-        <div key={r.id} className="panel p-4">
+        <div key={r.id} className="panel panel-hover p-4">
           <div className="flex flex-wrap items-center gap-2">
             <h3 className="font-semibold text-quality-common">{r.name}</h3>
             <ForeverBadge />

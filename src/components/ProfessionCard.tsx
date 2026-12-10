@@ -1,25 +1,11 @@
 import Link from "next/link";
+import { professionIcons } from "@/lib/icons";
 import type { ProfessionSummary } from "@/lib/types";
 
 const typeLabel: Record<ProfessionSummary["type"], string> = {
   crafting: "Crafting",
   gathering: "Gathering",
   secondary: "Secondary",
-};
-
-const icons: Record<string, string> = {
-  alchemy: "⚗️",
-  blacksmithing: "🔨",
-  enchanting: "✨",
-  engineering: "⚙️",
-  leatherworking: "🛡️",
-  tailoring: "🧵",
-  herbalism: "🌿",
-  mining: "⛏️",
-  skinning: "🔪",
-  cooking: "🍳",
-  "first-aid": "🩹",
-  fishing: "🎣",
 };
 
 export function ProfessionCard({
@@ -33,7 +19,7 @@ export function ProfessionCard({
     <>
       <div className="flex items-start gap-3">
         <span className="icon-tile" aria-hidden>
-          {icons[profession.id] ?? "📜"}
+          {professionIcons[profession.id] ?? "📜"}
         </span>
         <div className="min-w-0">
           <div className="flex flex-wrap items-baseline gap-x-2">

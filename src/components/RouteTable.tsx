@@ -51,7 +51,11 @@ function CraftRow({ step, byId }: { step: CraftStep; byId: Map<string, Recipe> }
   const recipe = byId.get(step.recipeId)!;
   const startColor = recipe.thresholds ? skillColorAt(recipe.thresholds, step.from) : null;
   return (
-    <tr className="border-t border-night-600 align-top">
+    <tr
+      className={`border-t border-night-600 align-top ${
+        startColor ? `row-accent-${startColor}` : ""
+      }`}
+    >
       <td className="px-3 py-3 whitespace-nowrap">
         <span className={`font-semibold ${startColor ? skillColorClass[startColor] : ""}`}>
           {step.from} – {step.to}
@@ -106,7 +110,7 @@ export function RouteTable({ route, recipes }: { route: LevelingRoute; recipes: 
               step.kind === "craft" ? (
                 <CraftRow key={i} step={step} byId={byId} />
               ) : (
-                <tr key={i} className="border-t border-night-600 bg-gold-500/[0.06] align-top">
+                <tr key={i} className="row-accent-gold border-t border-night-600 bg-gold-500/[0.06] align-top">
                   <td className="px-3 py-3 whitespace-nowrap font-semibold text-gold-400">
                     at {step.at}
                   </td>

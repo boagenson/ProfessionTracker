@@ -42,6 +42,33 @@ html {
   scroll-behavior: smooth;
 }
 
+::selection {
+  background: rgba(201, 162, 39, 0.35);
+  color: #f7eed6;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(201, 162, 39, 0.22);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(201, 162, 39, 0.4);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid rgba(201, 162, 39, 0.7);
+  outline-offset: 2px;
+  border-radius: 0.25rem;
+}
+
 body {
   background-color: var(--color-night-950);
   background-image:
@@ -214,6 +241,65 @@ body {
   box-shadow: 0 0 8px -2px currentColor;
 }
 
+/* ---------- ornaments & motion ---------- */
+
+/* Centered ❖ divider with fading rules on both sides. */
+.ornament {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: rgba(201, 162, 39, 0.5);
+  font-size: 0.8rem;
+  user-select: none;
+}
+.ornament::before,
+.ornament::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+}
+.ornament::before {
+  background: linear-gradient(90deg, transparent, rgba(201, 162, 39, 0.35));
+}
+.ornament::after {
+  background: linear-gradient(90deg, rgba(201, 162, 39, 0.35), transparent);
+}
+
+.title-glow {
+  filter: drop-shadow(0 4px 28px rgba(201, 162, 39, 0.28));
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.rise {
+  animation: rise 0.65s ease-out both;
+}
+.rise-1 { animation-delay: 0.05s; }
+.rise-2 { animation-delay: 0.15s; }
+.rise-3 { animation-delay: 0.25s; }
+.rise-4 { animation-delay: 0.35s; }
+.rise-5 { animation-delay: 0.45s; }
+@media (prefers-reduced-motion: reduce) {
+  .rise {
+    animation: none;
+  }
+}
+
+/* Difficulty accent stripe on route-table rows. */
+.row-accent-orange { box-shadow: inset 3px 0 0 var(--color-skill-orange); }
+.row-accent-yellow { box-shadow: inset 3px 0 0 var(--color-skill-yellow); }
+.row-accent-green { box-shadow: inset 3px 0 0 var(--color-skill-green); }
+.row-accent-gray { box-shadow: inset 3px 0 0 var(--color-skill-gray); }
+.row-accent-gold { box-shadow: inset 3px 0 0 rgba(201, 162, 39, 0.8); }
+
 /* Icon tile on profession cards. */
 .icon-tile {
   display: flex;
@@ -226,4 +312,16 @@ body {
   font-size: 1.25rem;
   background: linear-gradient(170deg, rgba(201, 162, 39, 0.16), rgba(201, 162, 39, 0.04));
   border: 1px solid rgba(201, 162, 39, 0.25);
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+.panel-hover:hover .icon-tile {
+  border-color: rgba(201, 162, 39, 0.55);
+  box-shadow: 0 0 18px -6px rgba(201, 162, 39, 0.6);
+}
+
+.icon-tile-lg {
+  width: 3.5rem;
+  height: 3.5rem;
+  font-size: 1.75rem;
+  border-radius: 0.85rem;
 }

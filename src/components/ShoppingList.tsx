@@ -15,7 +15,9 @@ export function ShoppingList({ lines }: { lines: ShoppingLine[] }) {
         <tbody>
           {lines.map((line) => (
             <tr key={line.name} className="border-t border-night-600">
-              <td className="px-3 py-2 font-semibold text-gold-300">{line.qty}</td>
+              <td className="heading-display px-3 py-2 text-base font-semibold text-gold-300">
+                {line.qty}
+              </td>
               <td className="px-3 py-2">{line.name}</td>
               <td className="px-3 py-2 text-ink-muted">{line.note ?? "—"}</td>
             </tr>

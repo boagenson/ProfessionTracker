@@ -32,7 +32,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${cinzel.variable} ${inter.variable}`}>
       <body className="min-h-screen antialiased">
-        <header className="sticky top-0 z-50 border-b border-gold-500/15 bg-night-950/75 backdrop-blur-md">
+        <header className="sticky top-0 z-50 bg-night-950/75 shadow-[0_1px_0_0_rgba(201,162,39,0.18),0_8px_24px_-16px_rgba(0,0,0,0.9)] backdrop-blur-md">
           <nav className="mx-auto flex max-w-5xl flex-wrap items-center gap-x-6 gap-y-1 px-4 py-3.5">
             <Link
               href="/"
@@ -51,7 +51,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </nav>
         </header>
         <main className="mx-auto max-w-5xl px-4 py-10">{children}</main>
-        <footer className="mt-16 border-t border-gold-500/15 py-8">
+        <footer className="mt-16 py-8">
+          <div className="mx-auto mb-6 max-w-5xl px-4">
+            <div className="ornament" aria-hidden>❖</div>
+          </div>
           <div className="mx-auto max-w-5xl space-y-2 px-4 text-xs text-ink-muted">
             <p className="heading-display text-sm text-gold-400/80">Forever Professions</p>
             <p>

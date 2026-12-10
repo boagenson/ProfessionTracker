@@ -5,6 +5,7 @@ import { RouteTable } from "@/components/RouteTable";
 import { ShoppingList } from "@/components/ShoppingList";
 import { TrainerTables } from "@/components/TrainerTables";
 import { getGuide, guideIds } from "@/lib/data";
+import { professionIcons } from "@/lib/icons";
 import { computeShoppingList } from "@/lib/shopping";
 
 /**
@@ -50,13 +51,39 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   return (
     <article className="space-y-12">
       <header>
-        <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-400/80">
-          WoW: Forever · Patch 1.60 ·{" "}
-          {profession.type === "secondary" ? "Secondary profession" : `${profession.type} profession`}
-        </p>
-        <h1 className="heading-display mt-3 text-3xl font-bold text-gold-gradient sm:text-4xl">
-          {profession.name} Leveling Guide 1–300
-        </h1>
+        <div className="flex items-start gap-4 sm:items-center">
+          <span className="icon-tile icon-tile-lg" aria-hidden>
+            {professionIcons[profession.id] ?? "📜"}
+          </span>
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-400/80">
+              WoW: Forever · Patch 1.60 ·{" "}
+              {profession.type === "secondary"
+                ? "Secondary profession"
+                : `${profession.type} profession`}
+            </p>
+            <h1 className="heading-display title-glow mt-2 text-3xl font-bold text-gold-gradient sm:text-4xl">
+              {profession.name} Leveling Guide 1–300
+            </h1>
+          </div>
+        </div>
+
+        {/* Rank progression bar: one segment per tier, brightening toward 300. */}
+        <div className="mt-8 flex gap-1.5" aria-hidden>
+          {profession.tiers.map((t, i) => (
+            <div key={t.rank} className="flex-1">
+              <div
+                className="h-1.5 rounded-full bg-gradient-to-r from-gold-700 to-gold-500"
+                style={{ opacity: 0.35 + i * 0.2 }}
+              />
+              <div className="mt-1.5 flex justify-between text-[0.6rem] uppercase tracking-[0.12em] text-ink-muted">
+                <span className="hidden sm:inline">{t.rank}</span>
+                <span className="text-gold-400/70">{t.skillRange[1]}</span>
+              </div>
+            </div>
+          ))}
+        </div>
+
         <nav className="mt-6 flex flex-wrap gap-2">
           <a href="#overview" className="chip">Overview</a>
           <a href="#trainers" className="chip">Trainers</a>

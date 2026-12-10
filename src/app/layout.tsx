@@ -1,17 +1,22 @@
 import type { Metadata, Viewport } from "next";
-import { Cinzel, Inter } from "next/font/google";
+import localFont from "next/font/local";
 import Link from "next/link";
 import "./globals.css";
 
-const cinzel = Cinzel({
-  subsets: ["latin"],
+// Fonts are bundled (Latin subset, variable weight; SIL OFL, licences beside
+// the files) so builds never depend on downloading them from Google Fonts.
+const cinzel = localFont({
+  src: "./fonts/cinzel-latin-wght-normal.woff2",
   variable: "--font-cinzel",
-  weight: ["400", "600", "700"],
+  weight: "400 900",
+  display: "swap",
 });
 
-const inter = Inter({
-  subsets: ["latin"],
+const inter = localFont({
+  src: "./fonts/inter-latin-wght-normal.woff2",
   variable: "--font-inter",
+  weight: "100 900",
+  display: "swap",
 });
 
 export const metadata: Metadata = {

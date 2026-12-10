@@ -1,0 +1,128 @@
+[
+  {
+    "id": "smelt-copper",
+    "name": "Smelt Copper",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 1,
+    "thresholds": { "orange": 1, "yellow": 30, "green": 47, "gray": 66 },
+    "materials": [{ "name": "Copper Ore", "qty": 1, "note": "mine as you go in starting zones, or buy" }],
+    "source": { "kind": "trainer", "detail": "Learned with Mining" },
+    "note": "Skill-up thresholds are estimates (smelting carries 1–65 per the route); not yet confirmed for Forever 1.60."
+  },
+  {
+    "id": "smelt-tin",
+    "name": "Smelt Tin",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 65,
+    "thresholds": { "orange": 65, "yellow": 70, "green": 74, "gray": 80 },
+    "materials": [{ "name": "Tin Ore", "qty": 1, "note": "Tin Veins need skill 65" }],
+    "source": { "kind": "trainer", "detail": "Any full Mining trainer" },
+    "note": "Skill-up thresholds are estimates, not yet confirmed for Forever 1.60."
+  },
+  {
+    "id": "smelt-bronze",
+    "name": "Smelt Bronze",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 65,
+    "thresholds": { "orange": 65, "yellow": 90, "green": 100, "gray": 110 },
+    "materials": [
+      { "name": "Copper Bar", "qty": 1, "note": "smelted during the 1–65 step — keep 70" },
+      { "name": "Tin Bar", "qty": 1, "note": "smelted during the 65–75 step — keep all 70" }
+    ],
+    "source": { "kind": "trainer", "detail": "Any full Mining trainer" },
+    "effect": "Each smelt produces 2 Bronze Bars",
+    "note": "Stops giving skill points somewhere between 100 and 110. Thresholds are estimates."
+  },
+  {
+    "id": "smelt-silver",
+    "name": "Smelt Silver",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 75,
+    "thresholds": { "orange": 75, "yellow": 100, "green": 112, "gray": 125 },
+    "materials": [{ "name": "Silver Ore", "qty": 1, "note": "Silver Veins need skill 75" }],
+    "source": { "kind": "trainer", "detail": "Any full Mining trainer" },
+    "note": "Rarely gives a point after 120. Thresholds are estimates."
+  },
+  {
+    "id": "smelt-iron",
+    "name": "Smelt Iron",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 125,
+    "thresholds": { "orange": 125, "yellow": 130, "green": 136, "gray": 140 },
+    "materials": [{ "name": "Iron Ore", "qty": 1, "note": "Iron Deposits need skill 125" }],
+    "source": { "kind": "trainer", "detail": "Any full Mining trainer" },
+    "note": "No smelt gives points from 140 to 155 — that stretch is pure mining. Thresholds are estimates."
+  },
+  {
+    "id": "smelt-gold",
+    "name": "Smelt Gold",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 155,
+    "thresholds": { "orange": 155, "yellow": 170, "green": 175, "gray": 180 },
+    "materials": [{ "name": "Gold Ore", "qty": 1, "note": "Gold Veins need skill 155; the auction house is often cheaper than farming" }],
+    "source": { "kind": "trainer", "detail": "Your Mining trainer, at skill 155" },
+    "note": "Gives a point per smelt until about 170; 25 ore lands at roughly 175. Thresholds are estimates."
+  },
+  {
+    "id": "smelt-azerothium",
+    "name": "Smelt Azerothium",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 275,
+    "materials": [
+      { "name": "Pitchblende", "qty": 2, "note": "scarce drop from thorium, truesilver, and dark iron deposits" },
+      { "name": "Coal", "qty": 1, "note": "vendor-sold" }
+    ],
+    "source": { "kind": "trainer", "detail": "Any Mining trainer, at skill 275" },
+    "effect": "Smelts an Azerothium Bar at a forge"
+  },
+  {
+    "id": "smelt-heavy-thorium",
+    "name": "Smelt Heavy Thorium",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 300,
+    "materials": [{ "name": "Heavy Thorium Ore", "qty": 1, "note": "rare Heavy Thorium Vein spawns in Mount Hyjal" }],
+    "source": { "kind": "trainer", "detail": "Any Mining trainer, at skill 300" },
+    "effect": "Smelts a Heavy Thorium Bar — requires a Molten Foundry camp item; Alchemists can transmute the bars into Legionite"
+  },
+  {
+    "id": "lodestone",
+    "name": "Lodestone",
+    "newInForever": true,
+    "verified": false,
+    "skillLearned": 20,
+    "materials": [],
+    "source": { "kind": "trainer", "detail": "Any Mining trainer, at skill 20" },
+    "effect": "Camp item: melee attack power buff for you and nearby players (doesn't stack with Blessing of Might)",
+    "note": "Materials not yet documented — unverified."
+  },
+  {
+    "id": "rock-garden",
+    "name": "Rock Garden",
+    "newInForever": true,
+    "verified": false,
+    "skillLearned": 140,
+    "materials": [],
+    "source": { "kind": "world-drop", "detail": "Blueprint drops from Relic Guardians at the Excavation Site, Wetlands" },
+    "effect": "Camp item: spawns a common mining node over time next to your campfire",
+    "note": "Materials not yet documented — unverified."
+  },
+  {
+    "id": "molten-foundry",
+    "name": "Molten Foundry",
+    "newInForever": true,
+    "verified": false,
+    "skillLearned": 300,
+    "materials": [],
+    "source": { "kind": "dungeon-boss", "detail": "Blueprint drops from Ambassador Flamelash, Blackrock Depths" },
+    "effect": "Camp item: a portable foundry — required for Smelt Heavy Thorium",
+    "note": "Materials not yet documented — unverified."
+  }
+]

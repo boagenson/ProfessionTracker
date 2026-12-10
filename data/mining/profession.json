@@ -1,0 +1,51 @@
+{
+  "id": "mining",
+  "name": "Mining",
+  "type": "gathering",
+  "overview": [
+    "Mining feeds Blacksmithing and Engineering, and in WoW: Forever it also produces the new scarce materials — Pyrite, Bauxite, and Pitchblende — that drop alongside ore from ordinary nodes. Quality-of-life changes make it smoother than Classic: ore now stacks to 20, and every starting zone has a Mining trainer and Poor Copper Veins, so you can start swinging the pick from level 1 wherever you rolled.",
+    "The fastest path levels mining and smelting together: mine every node you pass, and smelt at each town stop — smelting alone carries whole stretches of the early game (copper to 65, bronze to ~105, gold from 155 to 175). The route below interleaves the two; the smelt counts are the worst case if you buy every ore instead of mining it.",
+    "Forever also ties Mining into the camping system: trainer-taught and blueprint camp items like the Lodestone, Rock Garden, and Molten Foundry are placed next to your campfire — the Molten Foundry is required for the new skill-300 Heavy Thorium smelt."
+  ],
+  "foreverNotes": [
+    "Ore stacks to 20 (Classic: 10).",
+    "Every starting zone has a Junior Mining trainer (teaches up to skill 75, no smelting), Poor Copper Veins (skill points up to 20 only), and Teldrassil has Chunks of Amber so Night Elves can mine at home.",
+    "New ore: Heavy Thorium Ore, from rare Heavy Thorium Vein spawns in Mount Hyjal (a Rich Thorium Vein with green fel smoke), with a new skill-300 smelt that needs a Molten Foundry.",
+    "New scarce materials from normal nodes: Pyrite (copper/tin/silver/iron veins), Bauxite (mithril deposits), Pitchblende (thorium, truesilver, and dark iron deposits).",
+    "New trainer-taught smelt: Smelt Azerothium at skill 275 (2× Pitchblende + 1× Coal at a forge).",
+    "Camp items placed next to a campfire: Lodestone (skill 20, trainer), Rock Garden (140, blueprint from Relic Guardians at the Wetlands Excavation Site — spawns a mining node over time), and Molten Foundry (300, blueprint from Ambassador Flamelash in Blackrock Depths).",
+    "Zephras Isle has Mining trainers for both factions, and the quest Harvesting Windstones there rewards Mining for Dummies, which teaches Mining.",
+    "Artisan Mining needs only skill 200 — train it early and the 225 cap never slows you down."
+  ],
+  "tiers": [
+    { "rank": "Apprentice", "skillRange": [1, 75], "unlock": "Learn from any Mining trainer — every starting zone has one, but those Junior trainers teach up to 75 only and no smelting." },
+    { "rank": "Journeyman", "skillRange": [75, 150], "unlock": "Train at any full Mining trainer once you reach skill 50." },
+    { "rank": "Expert", "skillRange": [150, 225], "unlock": "Train at skill 125." },
+    { "rank": "Artisan", "skillRange": [225, 300], "unlock": "Train at skill 200 — earlier than Classic crafting professions, so grab it the moment it's available." }
+  ],
+  "trainers": {
+    "alliance": [
+      { "name": "Gelman Stonehand", "location": "Stormwind City" },
+      { "name": "Geofram Bouldertoe", "location": "Ironforge" },
+      { "name": "Kurdram Stonehammer", "location": "Auberdine, Darkshore (closest for Darnassus — the city has none)" },
+      { "name": "Yarr Hammerstone", "location": "Steelgrill's Depot, Dun Morogh" },
+      { "name": "Dank Drizzlecut", "location": "Gol'Bolar Quarry, Dun Morogh" },
+      { "name": "Kelsey Fargo", "location": "Elwynn Forest (Junior — up to 75 only)" },
+      { "name": "Sally Swiftwrench", "location": "Dun Morogh (Junior — up to 75 only)" },
+      { "name": "Fanorran Stilloak", "location": "Aldrassil, Shadowglen, Teldrassil (Junior — up to 75 only)" },
+      { "name": "Halavuul Cragwind", "location": "Valanaar, Zephras Isle (new in Forever)" },
+      { "name": "Messana Crestwind", "location": "Shen'dar Village, Zephras Isle (new in Forever)" }
+    ],
+    "horde": [
+      { "name": "Makaru", "location": "Orgrimmar" },
+      { "name": "Brom Killian", "location": "Undercity" },
+      { "name": "Brek Stonehoof", "location": "Thunder Bluff" },
+      { "name": "Krunn", "location": "Razor Hill, Durotar" },
+      { "name": "Norzsh", "location": "Valley of Trials, Durotar (Junior — up to 75 only)" },
+      { "name": "Vartha Rockmane", "location": "Camp Narache, Mulgore (Junior — up to 75 only)" },
+      { "name": "Walter Mason", "location": "Deathknell, Tirisfal Glades (Junior — up to 75 only)" },
+      { "name": "Halavuul Cragwind", "location": "Valanaar, Zephras Isle (new in Forever)" },
+      { "name": "Messana Crestwind", "location": "Shen'dar Village, Zephras Isle (new in Forever)" }
+    ]
+  }
+}

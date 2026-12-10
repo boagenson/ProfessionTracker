@@ -107,6 +107,23 @@ export interface CraftStep {
   alternatives?: { recipeId: string; crafts: number; note?: string }[];
 }
 
+/**
+ * A gathering bracket: "from skill X to Y, farm these nodes in these zones."
+ * Used by gathering professions; contributes nothing to the shopping list.
+ */
+export interface GatherStep {
+  kind: "gather";
+  from: number;
+  to: number;
+  /** e.g. "Mine Mithril Deposits" */
+  what: string;
+  /** Node names with minimum skill, for display: "Mithril Deposit (175), …" */
+  nodes?: string;
+  zones: { name: string; note?: string }[];
+  note?: string;
+  hardcoreNote?: string;
+}
+
 /** A non-craft waypoint: train a rank, buy a book, do a quest. */
 export interface MilestoneStep {
   kind: "milestone";
@@ -118,7 +135,7 @@ export interface MilestoneStep {
   hardcoreNote?: string;
 }
 
-export type RouteStep = CraftStep | MilestoneStep;
+export type RouteStep = CraftStep | GatherStep | MilestoneStep;
 
 /** data/<profession>/route.json. */
 export interface LevelingRoute {

@@ -1,4 +1,4 @@
-import type { CraftStep, LevelingRoute, Recipe } from "@/lib/types";
+import type { CraftStep, GatherStep, LevelingRoute, Recipe } from "@/lib/types";
 import { skillColorAt } from "@/lib/types";
 import { SkillDot, skillColorClass } from "./SkillColorText";
 import { ForeverBadge, UnverifiedBadge } from "./badges";
@@ -90,6 +90,39 @@ function CraftRow({ step, byId }: { step: CraftStep; byId: Map<string, Recipe> }
   );
 }
 
+function GatherRow({ step }: { step: GatherStep }) {
+  return (
+    <tr className="row-accent-green border-t border-night-600 align-top">
+      <td className="px-3 py-3 whitespace-nowrap">
+        <span className="font-semibold text-skill-green">
+          {step.from} – {step.to}
+        </span>
+      </td>
+      <td className="px-3 py-3">
+        <span className="font-medium text-skill-green">⛏ {step.what}</span>
+        {step.note && <p className="mt-1 text-xs text-ink-muted">{step.note}</p>}
+        {step.hardcoreNote && (
+          <p className="mt-2 text-xs text-skill-orange/80">
+            <span className="font-semibold uppercase tracking-wider">Hardcore:</span>{" "}
+            {step.hardcoreNote}
+          </p>
+        )}
+      </td>
+      <td className="px-3 py-3 text-sm text-ink-muted">{step.nodes ?? "—"}</td>
+      <td className="px-3 py-3 text-sm">
+        <ul className="space-y-1">
+          {step.zones.map((z) => (
+            <li key={z.name}>
+              <span className="text-parchment">{z.name}</span>
+              {z.note && <span className="text-ink-muted"> — {z.note}</span>}
+            </li>
+          ))}
+        </ul>
+      </td>
+    </tr>
+  );
+}
+
 export function RouteTable({ route, recipes }: { route: LevelingRoute; recipes: Recipe[] }) {
   const byId = new Map(recipes.map((r) => [r.id, r]));
   return (
@@ -100,15 +133,17 @@ export function RouteTable({ route, recipes }: { route: LevelingRoute; recipes: 
           <thead>
             <tr className="text-xs uppercase tracking-wider text-gold-400">
               <th className="px-3 py-2">Skill</th>
-              <th className="px-3 py-2">What to craft</th>
-              <th className="px-3 py-2">Materials for this step</th>
-              <th className="px-3 py-2">Recipe from</th>
+              <th className="px-3 py-2">What to do</th>
+              <th className="px-3 py-2">Materials · nodes</th>
+              <th className="px-3 py-2">Where · source</th>
             </tr>
           </thead>
           <tbody>
             {route.steps.map((step, i) =>
               step.kind === "craft" ? (
                 <CraftRow key={i} step={step} byId={byId} />
+              ) : step.kind === "gather" ? (
+                <GatherRow key={i} step={step} />
               ) : (
                 <tr key={i} className="row-accent-gold border-t border-night-600 bg-gold-500/[0.06] align-top">
                   <td className="px-3 py-3 whitespace-nowrap font-semibold text-gold-400">

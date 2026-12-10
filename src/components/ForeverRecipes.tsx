@@ -10,7 +10,13 @@ const sourceLabel: Record<Recipe["source"]["kind"], string> = {
 };
 
 /** The profession's Forever-added recipes, filtered in the data layer. */
-export function ForeverRecipes({ recipes }: { recipes: Recipe[] }) {
+export function ForeverRecipes({
+  recipes,
+  professionName,
+}: {
+  recipes: Recipe[];
+  professionName: string;
+}) {
   const forever = recipes
     .filter((r) => r.newInForever)
     .sort((a, b) => a.skillLearned - b.skillLearned);
@@ -24,7 +30,7 @@ export function ForeverRecipes({ recipes }: { recipes: Recipe[] }) {
             {!r.verified && <UnverifiedBadge />}
           </div>
           <p className="mt-1 text-xs text-ink-muted">
-            Cooking {r.skillLearned} · {sourceLabel[r.source.kind]}
+            {professionName} {r.skillLearned} · {sourceLabel[r.source.kind]}
             {r.source.detail ? ` — ${r.source.detail}` : ""}
           </p>
           {r.materials.length > 0 && (

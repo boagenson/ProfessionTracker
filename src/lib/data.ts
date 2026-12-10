@@ -5,6 +5,10 @@ import cookingProfession from "../../data/cooking/profession.json";
 import cookingRecipes from "../../data/cooking/recipes.json";
 import cookingRoute from "../../data/cooking/route.json";
 
+import miningProfession from "../../data/mining/profession.json";
+import miningRecipes from "../../data/mining/recipes.json";
+import miningRoute from "../../data/mining/route.json";
+
 /**
  * THE one index to register a profession guide in.
  * To add a guide: drop profession.json + recipes.json + route.json under
@@ -16,6 +20,11 @@ const guides: Record<string, GuideData> = {
     profession: cookingProfession as GuideData["profession"],
     recipes: cookingRecipes as GuideData["recipes"],
     route: cookingRoute as GuideData["route"],
+  },
+  mining: {
+    profession: miningProfession as GuideData["profession"],
+    recipes: miningRecipes as GuideData["recipes"],
+    route: miningRoute as GuideData["route"],
   },
 };
 

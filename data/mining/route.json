@@ -1,0 +1,150 @@
+{
+  "professionId": "mining",
+  "intro": "Mining and smelting level together: mine every node you pass and smelt at each town stop. The smelt counts below are the worst case if you buy every ore — mining as you go covers most of them. Buy a Mining Pick from any trainer or Mining Supplier before you start.",
+  "steps": [
+    {
+      "kind": "craft",
+      "from": 1,
+      "to": 65,
+      "recipeId": "smelt-copper",
+      "crafts": 140,
+      "note": "Mine Copper Veins as you go — one or two laps per smelting stop. Keep 70 Copper Bars for Bronze later. Horde: Durotar's five-vein cave (smelt at Razor Hill) is best; also Mulgore and Tirisfal. Alliance: Elwynn Forest (smelt at Goldshire) is best; also Dun Morogh's fast-respawn caves; Teldrassil has no forge — use Darnassus. Both factions: Zephras Isle, smelting at Shen'dar Village."
+    },
+    {
+      "kind": "milestone",
+      "at": 50,
+      "title": "Train Journeyman Mining",
+      "detail": "Available at skill 50 from any full Mining trainer (the Junior starting-zone trainers can't teach it). Do it before you hit the 75 cap."
+    },
+    {
+      "kind": "craft",
+      "from": 65,
+      "to": 75,
+      "recipeId": "smelt-tin",
+      "crafts": 70,
+      "note": "Tin Veins unlock at 65; Silver Veins at 75. Keep all 70 Tin Bars for Bronze. Best farming: the Wetlands cave (Alliance), Silverpine or Hillsbrad caves (Horde); Westfall, the Barrens, Ashenvale, and Stonetalon work for both."
+    },
+    {
+      "kind": "craft",
+      "from": 75,
+      "to": 105,
+      "recipeId": "smelt-bronze",
+      "crafts": 70,
+      "note": "Each smelt makes 2 Bronze Bars from the copper and tin you kept. Points stop somewhere between 100 and 110."
+    },
+    {
+      "kind": "craft",
+      "from": 105,
+      "to": 120,
+      "recipeId": "smelt-silver",
+      "crafts": 43,
+      "note": "Rarely gives a point after 120 — switch back to the pick there."
+    },
+    {
+      "kind": "gather",
+      "from": 120,
+      "to": 125,
+      "what": "Mine Tin and Silver veins",
+      "nodes": "Tin Vein (65), Silver Vein (75)",
+      "zones": [
+        { "name": "Wetlands cave", "note": "Alliance — by far the best; mobs ~20" },
+        { "name": "Silverpine / Hillsbrad caves", "note": "Horde; mobs 21–26" },
+        { "name": "The Barrens · Ashenvale · Stonetalon", "note": "both factions; Ashenvale can spawn Iron Deposits" }
+      ],
+      "note": "A short push to 125 — Forever's faster mob respawns mean it's worth outleveling a cave before farming it."
+    },
+    {
+      "kind": "milestone",
+      "at": 125,
+      "title": "Train Expert Mining",
+      "detail": "Available at skill 125 from any full Mining trainer; Iron Deposits also unlock at 125."
+    },
+    {
+      "kind": "craft",
+      "from": 125,
+      "to": 138,
+      "recipeId": "smelt-iron",
+      "crafts": 20
+    },
+    {
+      "kind": "gather",
+      "from": 138,
+      "to": 155,
+      "what": "Mine Iron Deposits",
+      "nodes": "Iron Deposit (125), Gold Vein (155)",
+      "zones": [
+        { "name": "Riverglades", "note": "recommended if mounted or higher level — four caves full of Iron" },
+        { "name": "Thousand Needles", "note": "safest around level 30" },
+        { "name": "Arathi Highlands", "note": "low-level Alliance should detour south of Hammerfall" },
+        { "name": "Desolace" }
+      ],
+      "note": "No smelt gives points from 140 to 155 — this stretch is pure mining."
+    },
+    {
+      "kind": "craft",
+      "from": 155,
+      "to": 175,
+      "recipeId": "smelt-gold",
+      "crafts": 25,
+      "note": "Learned from your trainer at 155. A guaranteed point per smelt until about 170 — the cheapest skill points in the profession. Check the auction house for Gold Ore."
+    },
+    {
+      "kind": "gather",
+      "from": 175,
+      "to": 200,
+      "what": "Mine Mithril Deposits",
+      "nodes": "Mithril Deposit (175)",
+      "zones": [
+        { "name": "The Hinterlands", "note": "the inland loop passes level-62 elites — skip it below 60" },
+        { "name": "Tanaris", "note": "skip the four caves below level 60" }
+      ]
+    },
+    {
+      "kind": "milestone",
+      "at": 200,
+      "title": "Train Artisan Mining",
+      "detail": "Available at skill 200 — earlier than crafting professions. Train it now so the 225 cap never stops you mid-lap."
+    },
+    {
+      "kind": "gather",
+      "from": 200,
+      "to": 245,
+      "what": "Mine Mithril and Truesilver",
+      "nodes": "Mithril Deposit (175), Truesilver Deposit (230)",
+      "zones": [
+        { "name": "The Hinterlands" },
+        { "name": "Tanaris" }
+      ],
+      "note": "Truesilver starts appearing on your laps from 230."
+    },
+    {
+      "kind": "gather",
+      "from": 245,
+      "to": 275,
+      "what": "Mine Mithril, Truesilver, and Small Thorium",
+      "nodes": "Small Thorium Vein (245)",
+      "zones": [
+        { "name": "Un'Goro Crater", "note": "two caves with 2–3 veins; best at 60 with good gear, or stealth classes" },
+        { "name": "Blasted Lands", "note": "Garrison Armory mine — Alliance cannot mine inside it" },
+        { "name": "Felwood", "note": "one small cave; skip Shadow Hold" }
+      ],
+      "hardcoreNote": "The caves are where Hardcore runs end. Stick to surface nodes, skip Shadow Hold entirely, and treat Un'Goro's caves as off-limits without stealth."
+    },
+    {
+      "kind": "gather",
+      "from": 275,
+      "to": 300,
+      "what": "Mine Thorium and Rich Thorium",
+      "nodes": "Rich Thorium Vein (275)",
+      "zones": [
+        { "name": "Un'Goro Crater", "note": "the crater rim loop includes Rich Thorium" },
+        { "name": "Eastern Plaguelands", "note": "level 57–58 elites on the inner line" },
+        { "name": "Winterspring", "note": "the repeatable Everlook quest Shroud of the Winter Wilds rewards 3× Potion of Winterspring Shrouding" },
+        { "name": "Darkwhisper Gorge", "note": "mobs ~50" },
+        { "name": "Burning Steppes" }
+      ],
+      "note": "From 275 you can also Smelt Azerothium (new in Forever): 2× Pitchblende + 1× Coal at any forge — a use for the scarce materials your laps produce.",
+      "hardcoreNote": "Eastern Plaguelands' elite line and Un'Goro's caves are the danger spots — Winterspring with the shrouding potions is the calm option."
+    }
+  ]
+}

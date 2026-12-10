@@ -67,7 +67,8 @@ profession index; professions without a guide render as "coming soon".
 
 ## `data/<id>/route.json` — leveling route
 
-Ordered steps; two kinds.
+Ordered steps; three kinds: `craft`, `gather` (for gathering professions),
+and `milestone`.
 
 ```json
 {
@@ -84,6 +85,17 @@ Ordered steps; two kinds.
       ]
     },
     {
+      "kind": "gather", "from": 138, "to": 155,
+      "what": "Mine Iron Deposits",
+      "nodes": "Iron Deposit (125), Gold Vein (155)",
+      "zones": [
+        { "name": "Thousand Needles", "note": "safest around level 30" },
+        { "name": "Desolace" }
+      ],
+      "note": "Optional.",
+      "hardcoreNote": "Optional."
+    },
+    {
       "kind": "milestone", "at": 225,
       "title": "Complete Clamlette Surprise (Artisan Cooking)",
       "detail": "What to do and where.",
@@ -96,8 +108,10 @@ Ordered steps; two kinds.
 
 Rules (enforced by `npm test`):
 
-- Craft steps must be contiguous: each `from` equals the previous step's `to`,
-  starting at 1 and ending at 300.
+- Craft and gather steps must be contiguous: each `from` equals the previous
+  step's `to`, starting at 1 and ending at 300.
+- A gather step contributes nothing to the shopping list (you farm the nodes)
+  and must name at least one zone.
 - `recipeId` (and every alternative's) must exist in `recipes.json`, be learnable
   at or below `from`, and not be gray before `to`.
 - An **alternative replaces its whole step** and is excluded from the shopping list.

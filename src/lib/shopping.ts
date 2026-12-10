@@ -36,9 +36,10 @@ export function computeShoppingList(
       const recipe = byId.get(step.recipeId);
       if (!recipe) throw new Error(`route references unknown recipe: ${step.recipeId}`);
       for (const m of recipe.materials) add(m, step.crafts);
-    } else {
+    } else if (step.kind === "milestone") {
       for (const m of step.materials ?? []) add(m, 1);
     }
+    // gather steps: you farm the nodes, nothing to buy.
   }
 
   return [...lines.values()];

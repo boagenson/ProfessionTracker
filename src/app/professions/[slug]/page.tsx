@@ -136,7 +136,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       </Section>
 
       <Section id="forever" title={`Notable Forever-new ${profession.name} recipes`}>
-        <ForeverRecipes recipes={recipes} />
+        <ForeverRecipes recipes={recipes} professionName={profession.name} />
       </Section>
 
       <Section id="shopping" title="Total shopping list">

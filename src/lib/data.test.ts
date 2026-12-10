@@ -43,7 +43,7 @@ describe.each(guideIds())("guide data: %s", (id) => {
   it("route steps are contiguous from 1 to the skill cap", () => {
     let skill = 1;
     for (const step of guide.route.steps) {
-      if (step.kind === "craft") {
+      if (step.kind === "craft" || step.kind === "gather") {
         expect(step.from, `step at ${step.from}`).toBe(skill);
         expect(step.to).toBeGreaterThan(step.from);
         skill = step.to;
@@ -53,6 +53,14 @@ describe.each(guideIds())("guide data: %s", (id) => {
       }
     }
     expect(skill).toBe(SKILL_CAP);
+  });
+
+  it("gather steps name at least one zone", () => {
+    for (const step of guide.route.steps) {
+      if (step.kind === "gather") {
+        expect(step.zones.length, `gather ${step.from}-${step.to}`).toBeGreaterThan(0);
+      }
+    }
   });
 
   it("route references only known recipes, with crafting-range sanity", () => {

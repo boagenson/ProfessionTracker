@@ -5,6 +5,7 @@
     "newInForever": false,
     "verified": true,
     "skillLearned": 1,
+    "produces": { "name": "Copper Bar", "qty": 1 },
     "thresholds": { "orange": 1, "yellow": 30, "green": 47, "gray": 66 },
     "materials": [{ "name": "Copper Ore", "qty": 1, "note": "mine as you go in starting zones, or buy" }],
     "source": { "kind": "trainer", "detail": "Learned with Mining" },
@@ -16,6 +17,7 @@
     "newInForever": false,
     "verified": true,
     "skillLearned": 65,
+    "produces": { "name": "Tin Bar", "qty": 1 },
     "thresholds": { "orange": 65, "yellow": 70, "green": 74, "gray": 80 },
     "materials": [{ "name": "Tin Ore", "qty": 1, "note": "Tin Veins need skill 65" }],
     "source": { "kind": "trainer", "detail": "Any full Mining trainer" },
@@ -27,6 +29,7 @@
     "newInForever": false,
     "verified": true,
     "skillLearned": 65,
+    "produces": { "name": "Bronze Bar", "qty": 2 },
     "thresholds": { "orange": 65, "yellow": 90, "green": 100, "gray": 110 },
     "materials": [
       { "name": "Copper Bar", "qty": 1, "note": "smelted during the 1–65 step — keep 70" },
@@ -42,6 +45,7 @@
     "newInForever": false,
     "verified": true,
     "skillLearned": 75,
+    "produces": { "name": "Silver Bar", "qty": 1 },
     "thresholds": { "orange": 75, "yellow": 100, "green": 112, "gray": 125 },
     "materials": [{ "name": "Silver Ore", "qty": 1, "note": "Silver Veins need skill 75" }],
     "source": { "kind": "trainer", "detail": "Any full Mining trainer" },
@@ -53,6 +57,7 @@
     "newInForever": false,
     "verified": true,
     "skillLearned": 125,
+    "produces": { "name": "Iron Bar", "qty": 1 },
     "thresholds": { "orange": 125, "yellow": 130, "green": 136, "gray": 140 },
     "materials": [{ "name": "Iron Ore", "qty": 1, "note": "Iron Deposits need skill 125" }],
     "source": { "kind": "trainer", "detail": "Any full Mining trainer" },
@@ -64,6 +69,7 @@
     "newInForever": false,
     "verified": true,
     "skillLearned": 155,
+    "produces": { "name": "Gold Bar", "qty": 1 },
     "thresholds": { "orange": 155, "yellow": 170, "green": 175, "gray": 180 },
     "materials": [{ "name": "Gold Ore", "qty": 1, "note": "Gold Veins need skill 155; the auction house is often cheaper than farming" }],
     "source": { "kind": "trainer", "detail": "Your Mining trainer, at skill 155" },
@@ -75,6 +81,7 @@
     "newInForever": true,
     "verified": true,
     "skillLearned": 275,
+    "produces": { "name": "Azerothium Bar", "qty": 1 },
     "materials": [
       { "name": "Pitchblende", "qty": 2, "note": "scarce drop from thorium, truesilver, and dark iron deposits" },
       { "name": "Coal", "qty": 1, "note": "vendor-sold" }
@@ -88,6 +95,7 @@
     "newInForever": true,
     "verified": true,
     "skillLearned": 300,
+    "produces": { "name": "Heavy Thorium Bar", "qty": 1 },
     "materials": [{ "name": "Heavy Thorium Ore", "qty": 1, "note": "rare Heavy Thorium Vein spawns in Mount Hyjal" }],
     "source": { "kind": "trainer", "detail": "Any Mining trainer, at skill 300" },
     "effect": "Smelts a Heavy Thorium Bar — requires a Molten Foundry camp item; Alchemists can transmute the bars into Legionite"

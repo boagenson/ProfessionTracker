@@ -1,0 +1,570 @@
+[
+  {
+    "id": "rough-blasting-powder",
+    "name": "Rough Blasting Powder",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 1,
+    "produces": {
+      "name": "Rough Blasting Powder",
+      "qty": 1
+    },
+    "materials": [
+      {
+        "name": "Rough Stone",
+        "qty": 1,
+        "note": "Mining, or the auction house"
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Learned with Apprentice Engineering"
+    }
+  },
+  {
+    "id": "handful-of-copper-bolts",
+    "name": "Handful of Copper Bolts",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 30,
+    "produces": {
+      "name": "Handful of Copper Bolts",
+      "qty": 1
+    },
+    "materials": [
+      {
+        "name": "Copper Bar",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Any Engineering trainer"
+    }
+  },
+  {
+    "id": "arclight-spanner",
+    "name": "Arclight Spanner",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 50,
+    "materials": [
+      {
+        "name": "Copper Bar",
+        "qty": 6
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Any Engineering trainer"
+    },
+    "effect": "Tool — keep it in your bags; many Engineering recipes need it"
+  },
+  {
+    "id": "rough-copper-bomb",
+    "name": "Rough Copper Bomb",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 30,
+    "materials": [
+      {
+        "name": "Rough Blasting Powder",
+        "qty": 2
+      },
+      {
+        "name": "Copper Bar",
+        "qty": 1
+      },
+      {
+        "name": "Handful of Copper Bolts",
+        "qty": 1
+      },
+      {
+        "name": "Linen Cloth",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Any Engineering trainer"
+    }
+  },
+  {
+    "id": "coarse-blasting-powder",
+    "name": "Coarse Blasting Powder",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 75,
+    "produces": {
+      "name": "Coarse Blasting Powder",
+      "qty": 1
+    },
+    "materials": [
+      {
+        "name": "Coarse Stone",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Journeyman Engineering trainers"
+    }
+  },
+  {
+    "id": "coarse-dynamite",
+    "name": "Coarse Dynamite",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 75,
+    "materials": [
+      {
+        "name": "Coarse Blasting Powder",
+        "qty": 3
+      },
+      {
+        "name": "Linen Cloth",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Journeyman Engineering trainers"
+    }
+  },
+  {
+    "id": "silver-contact",
+    "name": "Silver Contact",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 90,
+    "produces": {
+      "name": "Silver Contact",
+      "qty": 5
+    },
+    "materials": [
+      {
+        "name": "Silver Bar",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Journeyman Engineering trainers"
+    },
+    "effect": "Each craft makes 5 Silver Contacts"
+  },
+  {
+    "id": "bronze-tube",
+    "name": "Bronze Tube",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 105,
+    "materials": [
+      {
+        "name": "Bronze Bar",
+        "qty": 2
+      },
+      {
+        "name": "Weak Flux",
+        "qty": 1,
+        "note": "vendor-sold (Engineering Supplies, near the trainer)"
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Journeyman Engineering trainers"
+    }
+  },
+  {
+    "id": "heavy-blasting-powder",
+    "name": "Heavy Blasting Powder",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 125,
+    "produces": {
+      "name": "Heavy Blasting Powder",
+      "qty": 1
+    },
+    "materials": [
+      {
+        "name": "Heavy Stone",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Journeyman Engineering trainers"
+    }
+  },
+  {
+    "id": "big-bronze-bomb",
+    "name": "Big Bronze Bomb",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 140,
+    "materials": [
+      {
+        "name": "Bronze Bar",
+        "qty": 3
+      },
+      {
+        "name": "Heavy Blasting Powder",
+        "qty": 2
+      },
+      {
+        "name": "Silver Contact",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Journeyman Engineering trainers"
+    }
+  },
+  {
+    "id": "gold-power-core",
+    "name": "Gold Power Core",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 150,
+    "produces": {
+      "name": "Gold Power Core",
+      "qty": 3
+    },
+    "materials": [
+      {
+        "name": "Gold Bar",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Expert Engineering trainers"
+    },
+    "effect": "Each craft makes 3 Gold Power Cores"
+  },
+  {
+    "id": "gyrochronatom",
+    "name": "Gyrochronatom",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 170,
+    "materials": [
+      {
+        "name": "Iron Bar",
+        "qty": 1
+      },
+      {
+        "name": "Gold Power Core",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Expert Engineering trainers"
+    }
+  },
+  {
+    "id": "solid-blasting-powder",
+    "name": "Solid Blasting Powder",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 175,
+    "produces": {
+      "name": "Solid Blasting Powder",
+      "qty": 1
+    },
+    "materials": [
+      {
+        "name": "Solid Stone",
+        "qty": 2
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Expert Engineering trainers"
+    }
+  },
+  {
+    "id": "gyromatic-micro-adjustor",
+    "name": "Gyromatic Micro-Adjustor",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 175,
+    "materials": [
+      {
+        "name": "Steel Bar",
+        "qty": 4
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Expert Engineering trainers"
+    },
+    "effect": "Tool — keep it; some Engineering recipes need it"
+  },
+  {
+    "id": "mithril-tube",
+    "name": "Mithril Tube",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 195,
+    "materials": [
+      {
+        "name": "Mithril Bar",
+        "qty": 3
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Expert Engineering trainers"
+    }
+  },
+  {
+    "id": "unstable-trigger",
+    "name": "Unstable Trigger",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 200,
+    "produces": {
+      "name": "Unstable Trigger",
+      "qty": 1
+    },
+    "materials": [
+      {
+        "name": "Mithril Bar",
+        "qty": 1
+      },
+      {
+        "name": "Mageweave Cloth",
+        "qty": 1
+      },
+      {
+        "name": "Solid Blasting Powder",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Artisan Engineering trainers (Buzzek Bracketswing, Gadgetzan, or Kaylaena Springwhisper, Mount Hyjal)"
+    }
+  },
+  {
+    "id": "mithril-casing",
+    "name": "Mithril Casing",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 215,
+    "produces": {
+      "name": "Mithril Casing",
+      "qty": 1
+    },
+    "materials": [
+      {
+        "name": "Mithril Bar",
+        "qty": 3
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Artisan Engineering trainers (Buzzek Bracketswing, Gadgetzan, or Kaylaena Springwhisper, Mount Hyjal)"
+    }
+  },
+  {
+    "id": "hi-explosive-bomb",
+    "name": "Hi-Explosive Bomb",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 235,
+    "materials": [
+      {
+        "name": "Mithril Casing",
+        "qty": 2
+      },
+      {
+        "name": "Solid Blasting Powder",
+        "qty": 2
+      },
+      {
+        "name": "Unstable Trigger",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Artisan Engineering trainers (Buzzek Bracketswing, Gadgetzan, or Kaylaena Springwhisper, Mount Hyjal) — the Expert trainers don't teach it"
+    }
+  },
+  {
+    "id": "dense-blasting-powder",
+    "name": "Dense Blasting Powder",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 250,
+    "produces": {
+      "name": "Dense Blasting Powder",
+      "qty": 1
+    },
+    "materials": [
+      {
+        "name": "Dense Stone",
+        "qty": 2
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Artisan Engineering trainers (Buzzek Bracketswing, Gadgetzan, or Kaylaena Springwhisper, Mount Hyjal)"
+    }
+  },
+  {
+    "id": "mithril-gyro-shot",
+    "name": "Mithril Gyro-Shot",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 245,
+    "materials": [
+      {
+        "name": "Mithril Bar",
+        "qty": 2
+      },
+      {
+        "name": "Solid Blasting Powder",
+        "qty": 2
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Artisan Engineering trainers (Buzzek Bracketswing, Gadgetzan, or Kaylaena Springwhisper, Mount Hyjal)"
+    }
+  },
+  {
+    "id": "thorium-widget",
+    "name": "Thorium Widget",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 260,
+    "materials": [
+      {
+        "name": "Thorium Bar",
+        "qty": 3
+      },
+      {
+        "name": "Runecloth",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "vendor",
+      "detail": "Schematic sold by Sovik (Orgrimmar, Horde) and Gearcutter Cogspinner (Ironforge, Alliance)"
+    }
+  },
+  {
+    "id": "thorium-shells",
+    "name": "Thorium Shells",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 285,
+    "materials": [
+      {
+        "name": "Thorium Bar",
+        "qty": 2
+      },
+      {
+        "name": "Dense Blasting Powder",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "world-drop",
+      "detail": "Schematic: Thorium Shells is a world drop — buy it on the auction house"
+    }
+  },
+  {
+    "id": "thorium-tube",
+    "name": "Thorium Tube",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 275,
+    "materials": [
+      {
+        "name": "Thorium Bar",
+        "qty": 6
+      }
+    ],
+    "source": {
+      "kind": "vendor",
+      "detail": "Schematic sold by Xizzer Fizzbolt (Winterspring) and Kor'gar (Riverglades)"
+    },
+    "note": "The schematic binds when picked up in Forever — buy it on your engineer."
+  },
+  {
+    "id": "reagent-bot",
+    "name": "Reagent Bot",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 20,
+    "materials": [
+      {
+        "name": "Handful of Copper Bolts",
+        "qty": 1
+      },
+      {
+        "name": "Copper Tube",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Any Engineering trainer at skill 20, or the Camping 101: Engineering quest in starting zones"
+    },
+    "effect": "Camp item: a vendor at your camp for class reagents and profession supplies. Engineering camp items give no buff."
+  },
+  {
+    "id": "repair-bot",
+    "name": "Repair Bot",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 140,
+    "materials": [
+      {
+        "name": "Whirring Bronze Gizmo",
+        "qty": 2
+      },
+      {
+        "name": "Bronze Tube",
+        "qty": 1
+      },
+      {
+        "name": "Heavy Leather",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "dungeon-boss",
+      "detail": "Blueprint drops from Sneed, The Deadmines"
+    },
+    "effect": "Camp item: repairs gear for everyone at camp (one guide says it also buys and sells like the Reagent Bot)"
+  },
+  {
+    "id": "anarchists-workbench",
+    "name": "Anarchist's Workbench",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 300,
+    "materials": [
+      {
+        "name": "Thorium Widget",
+        "qty": 2
+      },
+      {
+        "name": "Essence of Anarchy",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "dungeon-boss",
+      "detail": "Blueprint drops from Ezra Grimm, Stratholme (Living side)"
+    },
+    "effect": "Camp item: workstation some Engineering schematics need"
+  }
+]

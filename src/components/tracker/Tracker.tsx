@@ -2,13 +2,22 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import type { BnetCharacter } from "@/lib/bnet";
 import { professionIcons } from "@/lib/icons";
 import { SKILL_CAP, type ProfessionSummary } from "@/lib/types";
+import {
+  BNET_ENABLED,
+  BnetImportPanel,
+  bnetRedirectMessage,
+  useBnet,
+  type BnetState,
+} from "./BnetConnect";
 
 /**
  * Local profession tracker. "Signing in" creates a character profile in
- * localStorage — the site is fully static, so there is no server account,
- * no password, and nothing leaves the browser.
+ * localStorage — there is no site account or password. Characters can also be
+ * imported from Battle.net (when the server routes are available); the
+ * imported skills are still stored only in this browser.
  */
 
 export interface TrackedProfession extends ProfessionSummary {
@@ -26,6 +35,14 @@ interface Character {
   ruleset: Ruleset;
   /** Profession id -> current skill (1–300). Absent = not learned. */
   skills: Record<string, number>;
+  /** Set when the character was imported from Battle.net. */
+  bnet?: {
+    slug: string;
+    level: number;
+    /** Profession id -> current rank's skill cap (75/150/225/300). */
+    caps: Record<string, number>;
+    syncedAt: string;
+  };
 }
 
 interface Store {
@@ -66,6 +83,48 @@ function newId(): string {
 
 const TIER_MARKS = [75, 150, 225];
 
+function rulesetFrom(name: string | null): Ruleset {
+  const match = RULESETS.find((r) => r.toLowerCase() === name?.toLowerCase());
+  return match ?? "Normal";
+}
+
+/**
+ * Apply a Battle.net character to the store: update the tracked character
+ * with the same slug, or create one. Battle.net skills overwrite the matching
+ * professions; professions you track by hand but haven't learned are kept.
+ */
+function applyBnet(store: Store, c: BnetCharacter): Store {
+  const skills: Record<string, number> = {};
+  const caps: Record<string, number> = {};
+  for (const [id, p] of Object.entries(c.professions)) {
+    skills[id] = Math.max(1, Math.min(SKILL_CAP, p.skill));
+    caps[id] = p.max;
+  }
+  const bnet = { slug: c.slug, level: c.level, caps, syncedAt: new Date().toISOString() };
+  const existing = store.characters.find((x) => x.bnet?.slug === c.slug);
+  if (existing) {
+    const updated: Character = {
+      ...existing,
+      faction: c.faction ?? existing.faction,
+      skills: { ...existing.skills, ...skills },
+      bnet,
+    };
+    return {
+      characters: store.characters.map((x) => (x.id === existing.id ? updated : x)),
+      activeId: existing.id,
+    };
+  }
+  const created: Character = {
+    id: newId(),
+    name: `${c.name} ${c.surname}`,
+    faction: c.faction ?? "alliance",
+    ruleset: rulesetFrom(c.ruleset),
+    skills,
+    bnet,
+  };
+  return { characters: [...store.characters, created], activeId: created.id };
+}
+
 function tierRank(skill: number): string {
   if (skill > 225) return "Artisan";
   if (skill > 150) return "Expert";
@@ -75,9 +134,20 @@ function tierRank(skill: number): string {
 
 export function Tracker({ professions }: { professions: TrackedProfession[] }) {
   const [store, setStore] = useState<Store | null>(null); // null until hydrated
+  const bnet = useBnet();
+  const [redirectMessage, setRedirectMessage] = useState<string | null>(null);
+  const [syncMessage, setSyncMessage] = useState<string | null>(null);
 
   useEffect(() => {
     setStore(loadStore());
+    // Pick up the status the Battle.net callback redirected back with, then
+    // tidy the URL so a refresh doesn't repeat it.
+    const params = new URLSearchParams(window.location.search);
+    const status = params.get("bnet");
+    if (status) {
+      setRedirectMessage(bnetRedirectMessage(status));
+      window.history.replaceState(null, "", window.location.pathname);
+    }
   }, []);
 
   const update = (next: Store) => {
@@ -100,6 +170,22 @@ export function Tracker({ professions }: { professions: TrackedProfession[] }) {
         onCreate={(c) =>
           update({ characters: [...store.characters, c], activeId: c.id })
         }
+        bnet={
+          BNET_ENABLED ? (
+            <BnetImportPanel
+              state={bnet.state}
+              importedSlugs={
+                new Set(store.characters.flatMap((c) => (c.bnet ? [c.bnet.slug] : [])))
+              }
+              onImport={(c) => {
+                setSyncMessage(null);
+                update(applyBnet(store, c));
+              }}
+              onDisconnect={() => void bnet.disconnect()}
+              redirectMessage={redirectMessage}
+            />
+          ) : null
+        }
       />
     );
   }
@@ -108,6 +194,22 @@ export function Tracker({ professions }: { professions: TrackedProfession[] }) {
     <TrackerBoard
       character={active}
       professions={professions}
+      bnetState={bnet.state}
+      syncMessage={syncMessage}
+      onSync={async () => {
+        setSyncMessage(null);
+        const characters = await bnet.refresh();
+        if (!characters) return; // the board shows the reconnect prompt
+        const match = characters.find((c) => c.slug === active.bnet?.slug);
+        if (!match) {
+          setSyncMessage("This character wasn't found on your Battle.net account.");
+        } else if (!match.available) {
+          setSyncMessage("Blizzard has no profession data for this character yet — log out of it in game first.");
+        } else {
+          update(applyBnet(store, match));
+          setSyncMessage("Synced from Battle.net.");
+        }
+      }}
       onSignOut={() => update({ ...store, activeId: null })}
       onDelete={() =>
         update({
@@ -136,10 +238,12 @@ function SignIn({
   characters,
   onPick,
   onCreate,
+  bnet,
 }: {
   characters: Character[];
   onPick: (id: string) => void;
   onCreate: (c: Character) => void;
+  bnet: React.ReactNode;
 }) {
   const [name, setName] = useState("");
   const [faction, setFaction] = useState<Faction>("alliance");
@@ -171,9 +275,11 @@ function SignIn({
         </h1>
         <p className="mt-3 text-sm leading-relaxed text-ink-muted">
           Create a character profile and record your profession skill as you level. Profiles
-          live only in this browser — no server, no password, nothing leaves your device.
+          live only in this browser — no site account, no password.
         </p>
       </div>
+
+      {bnet}
 
       <form onSubmit={submit} className="panel space-y-5 p-6">
         <div>
@@ -255,6 +361,9 @@ function SignIn({
                 >
                   <span className="font-medium text-parchment">
                     {c.faction === "alliance" ? "🦁" : "🐺"} {c.name}
+                    {c.bnet && (
+                      <span className="ml-2 text-xs text-ink-muted">· Battle.net</span>
+                    )}
                   </span>
                   <span className="text-xs text-ink-muted">
                     {c.ruleset}
@@ -275,12 +384,18 @@ function SignIn({
 function TrackerBoard({
   character,
   professions,
+  bnetState,
+  syncMessage,
+  onSync,
   onSignOut,
   onDelete,
   onSkill,
 }: {
   character: Character;
   professions: TrackedProfession[];
+  bnetState: BnetState;
+  syncMessage: string | null;
+  onSync: () => void;
   onSignOut: () => void;
   onDelete: () => void;
   onSkill: (professionId: string, skill: number | null) => void;
@@ -301,8 +416,33 @@ function TrackerBoard({
           <p className="mt-1 text-sm text-ink-muted">
             {character.ruleset} ruleset{character.ruleset === "Hardcore" ? " ☠ — check the route steps' Hardcore notes" : ""} · saved in this browser only
           </p>
+          {character.bnet && (
+            <p className="mt-1 text-xs text-ink-muted">
+              Level {character.bnet.level} · synced from Battle.net{" "}
+              {new Date(character.bnet.syncedAt).toLocaleString()}
+            </p>
+          )}
+          {syncMessage && <p className="mt-1 text-xs text-gold-300">{syncMessage}</p>}
+          {character.bnet && bnetState.status === "disconnected" && (
+            <p className="mt-1 text-xs text-ink-muted">
+              Battle.net session expired —{" "}
+              <a href="/api/bnet/login/" className="text-gold-400 hover:text-gold-300">
+                reconnect
+              </a>{" "}
+              to sync.
+            </p>
+          )}
         </div>
         <div className="flex gap-2">
+          {BNET_ENABLED && character.bnet && (
+            <button
+              onClick={onSync}
+              disabled={bnetState.status === "loading"}
+              className="btn-ghost text-xs disabled:opacity-50"
+            >
+              {bnetState.status === "loading" ? "Syncing…" : "Sync from Battle.net"}
+            </button>
+          )}
           <button onClick={onSignOut} className="btn-ghost text-xs">
             Switch character
           </button>
@@ -328,6 +468,7 @@ function TrackerBoard({
                 key={p.id}
                 profession={p}
                 skill={character.skills[p.id]}
+                cap={character.bnet?.caps[p.id]}
                 onSkill={onSkill}
               />
             ))}
@@ -362,10 +503,13 @@ function TrackerBoard({
 function ProfessionRow({
   profession,
   skill,
+  cap,
   onSkill,
 }: {
   profession: TrackedProfession;
   skill: number;
+  /** Current rank's cap, known for Battle.net-synced characters. */
+  cap?: number;
   onSkill: (professionId: string, skill: number | null) => void;
 }) {
   const [draft, setDraft] = useState(String(skill));
@@ -423,6 +567,11 @@ function ProfessionRow({
               />
             ))}
           </div>
+          {cap != null && cap < SKILL_CAP && skill >= cap && (
+            <p className="mt-1.5 text-xs text-skill-orange">
+              At your rank&apos;s cap ({cap}) — train the next rank to keep leveling.
+            </p>
+          )}
         </div>
         <div className="flex items-center gap-2">
           <label className="sr-only" htmlFor={`skill-${profession.id}`}>

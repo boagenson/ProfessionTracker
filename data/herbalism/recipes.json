@@ -1,0 +1,45 @@
+[
+  {
+    "id": "incense-candle",
+    "name": "Incense Candle",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 20,
+    "materials": [
+      { "name": "Peacebloom", "qty": 1, "note": "picked in every starting zone" },
+      { "name": "Silverleaf", "qty": 1, "note": "picked in every starting zone" }
+    ],
+    "source": { "kind": "trainer", "detail": "Any Herbalism trainer at skill 20, or the Camping 101: Herbalism quest in starting zones" },
+    "effect": "Camp item: Intellect buff for everyone sitting nearby (doesn't stack with Arcane Intellect)"
+  },
+  {
+    "id": "greenhouse",
+    "name": "Greenhouse",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 140,
+    "materials": [
+      { "name": "Simple Wood", "qty": 2, "note": "vendor-sold" },
+      { "name": "Arthas' Tears", "qty": 1 },
+      { "name": "Purple Lotus", "qty": 1 }
+    ],
+    "source": { "kind": "world-drop", "detail": "Blueprint drops from Shadetooth at the Excavation Site, Wetlands" },
+    "effect": "Camp item: plant Herb Seeds in it to grow herbs",
+    "note": "Sources disagree on whether it also carries the Incense Candle's Intellect buff."
+  },
+  {
+    "id": "seed-hybridizer",
+    "name": "Seed Hybridizer",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 300,
+    "materials": [
+      { "name": "Mountain Silversage", "qty": 4 },
+      { "name": "Runecloth", "qty": 2 },
+      { "name": "Crystal Vial", "qty": 1, "note": "vendor-sold" }
+    ],
+    "source": { "kind": "dungeon-boss", "detail": "Blueprint drops from Tendris Warpwood, Dire Maul" },
+    "effect": "Camp item: combine Herb Seeds into a rarer tier",
+    "note": "Sources disagree on whether it also carries the Incense Candle's Intellect buff."
+  }
+]

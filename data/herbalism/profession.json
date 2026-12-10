@@ -1,0 +1,68 @@
+{
+  "id": "herbalism",
+  "name": "Herbalism",
+  "type": "gathering",
+  "overview": [
+    "Herbalism feeds Alchemy, and in WoW: Forever also Enchanting, Tailoring, and First Aid. It needs no tools and no kills: turn on Find Herbs, walk a loop, and pick every herb on the minimap. Unlike Mining, almost nothing worth picking is in a cave.",
+    "Most herbs keep giving skill points for a long stretch, so you could stay in one zone a long time — but moving on every 40–50 points, as the route below does, is faster. Herbs respawn quickly, so a small loop beats a long one when you're on foot.",
+    "Forever adds three new herbs, three Scarce materials that drop as bonuses while you pick, Herb Seeds that you grow in a Greenhouse, and three camp items placed next to your campfire: the Incense Candle, Greenhouse, and Seed Hybridizer."
+  ],
+  "foreverNotes": [
+    "Every starting zone has a Junior Herbalism trainer (teaches up to skill 75 only) and Wilted Peacebloom and Stunted Silverleaf, so you can start picking from level 1.",
+    "New herbs: Marefoil (a rare glowing Dreamfoil in Mount Hyjal, also gives Dreamfoil), Demonsage (a rare glowing Mountain Silversage in Mount Hyjal, also gives Mountain Silversage), and Death Lotus (from any Mount Hyjal herb, but only with the Lotus Claw glove enchant).",
+    "Scarce materials can't be picked directly — they drop as bonuses from other herbs: Frilled Lichen (Earthroot, Mageroyal, Briarthorn, Stranglekelp), Rosecap (Kingsblood, Fadeleaf, Goldthorn, and possibly others), and Stranglevine (source not yet documented). They go into some Alchemy dyes and Enchanting recipes.",
+    "Herb Seeds in four tiers — Commonplace, Uncommon, Unusual, and Scarce — drop while you pick. Plant them in a Greenhouse to grow herbs, or combine them in a Seed Hybridizer into a rarer tier.",
+    "Camp items placed next to a campfire: Incense Candle (skill 20, trainer or the Camping 101: Herbalism quest), Greenhouse (140, blueprint from Shadetooth at the Wetlands Excavation Site), and Seed Hybridizer (300, blueprint from Tendris Warpwood in Dire Maul).",
+    "Find Herbs is learned with Herbalism but starts switched off — enable it in the Professions window. It now works alongside Hunter tracking and Dwarf Find Treasure, but still not with Find Minerals, and it turns off when you die.",
+    "Goldthorn Tea gives +15 Herbalism. The recipe needs Cooking 175 and is taught by Henry Stern in Razorfen Downs. Other bonuses: Enchant Gloves – Herbalism (+2), Enchant Gloves – Advanced Herbalism (+5), Herbalist's Gloves (+5), Grimm's Packing Gloves (+4), and Apothecary Gloves (+2, Horde).",
+    "Zephras Isle has Herbalism trainers for both factions, and the quest Harvesting Windstones in Thendal Village offers Wild Harvest as a reward, which teaches Herbalism.",
+    "The Graverobber's Shovel (from Dextren Ward in the Stockade, 10 uses) lets anyone dig Grave Moss from graves at Raven Hill Cemetery and the Scarlet Monastery Graveyard — but digging can wake a Disturbed Ghoul.",
+    "The Legacy System's Professions talent Bountiful Harvest increases the Scarce materials you gather from Herbalism (and Mining and Skinning) by 20% per rank, up to 100%."
+  ],
+  "tiers": [
+    { "rank": "Apprentice", "skillRange": [1, 75], "unlock": "Learn from any Herbalism trainer — every starting zone has one, but those Junior trainers teach Apprentice only. No character level requirement." },
+    { "rank": "Journeyman", "skillRange": [75, 150], "unlock": "Train at any full Herbalism trainer once you reach skill 50 — do it before leaving the starting zones." },
+    { "rank": "Expert", "skillRange": [150, 225], "unlock": "Train at skill 125." },
+    { "rank": "Artisan", "skillRange": [225, 300], "unlock": "Train at skill 200 — before you head to Tanaris or Searing Gorge, which have no Herbalism trainer." }
+  ],
+  "trainers": {
+    "alliance": [
+      { "name": "Tannysa", "location": "Mage Quarter, Stormwind City (outside Alchemy Needs)" },
+      { "name": "Shylamiir", "location": "The Park, Stormwind City" },
+      { "name": "Reyna Stonebranch", "location": "The Great Forge, Ironforge (inside the Ironforge Physician)" },
+      { "name": "Firodren Mooncaller", "location": "Temple Gardens, Darnassus" },
+      { "name": "Herbalist Pomeroy", "location": "A cottage in the hills between Stormwind and Northshire, Elwynn Forest" },
+      { "name": "Malorne Bladeleaf", "location": "Dolanaar, Teldrassil (small house east of the inn)" },
+      { "name": "Kali Healtouch", "location": "Thelsamar, Loch Modan" },
+      { "name": "Alma Jainrose", "location": "Lakeshire, Redridge Mountains" },
+      { "name": "Telurinon Moonshadow", "location": "Menethil Harbor, Wetlands" },
+      { "name": "Cylania Rootstalker", "location": "Silverwind Refuge, Ashenvale" },
+      { "name": "Brant Jasperbloom", "location": "Theramore Isle, Dustwallow Marsh" },
+      { "name": "Edward Egan", "location": "Magus Commerce Exchange, Dalaran, Alterac Mountains" },
+      { "name": "Flora Silverwind", "location": "Booty Bay, Stranglethorn Vale (inside All Things Flora — both factions)" },
+      { "name": "Malvor", "location": "Nighthaven, Moonglade (both factions)" },
+      { "name": "Nancy Songflower", "location": "Elwynn Forest (Junior — up to 75 only)" },
+      { "name": "Emrys Flintbeard", "location": "Dun Morogh (Junior — up to 75 only)" },
+      { "name": "Eleyna Duskbreeze", "location": "Aldrassil, Teldrassil (Junior — up to 75 only)" },
+      { "name": "Syriel Nightrain", "location": "Valanaar, Zephras Isle (new in Forever)" },
+      { "name": "Halassa Fernbreeze", "location": "Shen'dar Village, Zephras Isle — inside the inn (new in Forever)" }
+    ],
+    "horde": [
+      { "name": "Jandi", "location": "The Drag, Orgrimmar (Jandi's Arboretum, upper level — ramp starts in the Valley of Wisdom)" },
+      { "name": "Komin Winterhoof", "location": "Middle Rise, Thunder Bluff (Holistic Herbalism)" },
+      { "name": "Martha Alliestar", "location": "The Apothecarium, Undercity" },
+      { "name": "Faruza", "location": "Brill, Tirisfal Glades (between the stables and the Alchemy building)" },
+      { "name": "Mishiki", "location": "Sen'jin Village, Durotar" },
+      { "name": "Aranae Venomblood", "location": "Tarren Mill, Hillsbrad Foothills" },
+      { "name": "Angrun", "location": "Grom'gol Base Camp, Stranglethorn Vale" },
+      { "name": "Ruw", "location": "Camp Mojache, Feralas" },
+      { "name": "Flora Silverwind", "location": "Booty Bay, Stranglethorn Vale (inside All Things Flora — both factions)" },
+      { "name": "Malvor", "location": "Nighthaven, Moonglade (both factions)" },
+      { "name": "Zor'la", "location": "Valley of Trials, Durotar (Junior — up to 75 only)" },
+      { "name": "Garan Sunstrider", "location": "Camp Narache, Mulgore (Junior — up to 75 only)" },
+      { "name": "Florence Nightshade", "location": "Deathknell, Tirisfal Glades (Junior — up to 75 only)" },
+      { "name": "Syriel Nightrain", "location": "Valanaar, Zephras Isle (new in Forever)" },
+      { "name": "Halassa Fernbreeze", "location": "Shen'dar Village, Zephras Isle — inside the inn (new in Forever)" }
+    ]
+  }
+}

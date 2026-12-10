@@ -1,0 +1,203 @@
+{
+  "professionId": "engineering",
+  "intro": "A trainer-and-vendor path to 300. Craft counts assume you don't have the Working Overtime Legacy talent — with it, yellow and green steps need fewer crafts. Once a recipe turns yellow you won't get a point every craft, so expect to make a few more or fewer than listed. Buy a Blacksmith Hammer before you start — most recipes need it. Engineering Supplies or Blacksmithing Supplies vendors near your trainer usually sell one; there's none next to the Dun Morogh or Zephras Isle trainers (try Thrawn Boltar in Kharanos or Aedi Thriceforged in Shen'dar Village). Almost everything you make early is a part for later — keep all of it; the shopping list already counts it. Gnomes no longer get +15 Engineering in Forever.",
+  "steps": [
+    {
+      "kind": "craft",
+      "from": 1,
+      "to": 35,
+      "recipeId": "rough-blasting-powder",
+      "crafts": 56,
+      "note": "Keep all 56 for the bombs at 56."
+    },
+    {
+      "kind": "craft",
+      "from": 35,
+      "to": 55,
+      "recipeId": "handful-of-copper-bolts",
+      "crafts": 28,
+      "note": "Keep all 28 for the bombs."
+    },
+    {
+      "kind": "craft",
+      "from": 55,
+      "to": 56,
+      "recipeId": "arclight-spanner",
+      "crafts": 1
+    },
+    {
+      "kind": "milestone",
+      "at": 50,
+      "title": "Train Journeyman Engineering",
+      "detail": "Needs skill 50 and character level 10. Train it before the bombs — you gain no skill past 75 without it."
+    },
+    {
+      "kind": "craft",
+      "from": 56,
+      "to": 75,
+      "recipeId": "rough-copper-bomb",
+      "crafts": 28
+    },
+    {
+      "kind": "craft",
+      "from": 75,
+      "to": 93,
+      "recipeId": "coarse-blasting-powder",
+      "crafts": 27
+    },
+    {
+      "kind": "craft",
+      "from": 93,
+      "to": 97,
+      "recipeId": "coarse-dynamite",
+      "crafts": 9
+    },
+    {
+      "kind": "craft",
+      "from": 97,
+      "to": 105,
+      "recipeId": "silver-contact",
+      "crafts": 10,
+      "note": "That's 50 contacts — keep them; the bombs from 145 use 49."
+    },
+    {
+      "kind": "craft",
+      "from": 105,
+      "to": 125,
+      "recipeId": "bronze-tube",
+      "crafts": 27,
+      "note": "Make them until you reach 125."
+    },
+    {
+      "kind": "milestone",
+      "at": 125,
+      "title": "Train Expert Engineering",
+      "detail": "Needs skill 125 and character level 20, from Roxxik (Valley of Honor, Orgrimmar), Springspindle Fizzlegear (Tinker Town, Ironforge), or Kaylaena Springwhisper (Mount Hyjal). Without it you gain no skill past 150. The recipes from 170 to 200 are taught only by these Expert trainers."
+    },
+    {
+      "kind": "craft",
+      "from": 125,
+      "to": 145,
+      "recipeId": "heavy-blasting-powder",
+      "crafts": 98,
+      "note": "They go gray at 145, but make all 98 — the bombs need every one. Only leveling to 150 for the Legacy points? Make 36, then 12 bombs."
+    },
+    {
+      "kind": "craft",
+      "from": 145,
+      "to": 150,
+      "recipeId": "big-bronze-bomb",
+      "crafts": 7
+    },
+    {
+      "kind": "craft",
+      "from": 150,
+      "to": 170,
+      "recipeId": "big-bronze-bomb",
+      "crafts": 42
+    },
+    {
+      "kind": "craft",
+      "from": 170,
+      "to": 175,
+      "recipeId": "gold-power-core",
+      "crafts": 3,
+      "note": "That's 9 cores — keep them all. Skip the Gyrochronatoms if you're already at 175.",
+      "also": [
+        { "recipeId": "gyrochronatom", "crafts": 5 }
+      ]
+    },
+    {
+      "kind": "craft",
+      "from": 175,
+      "to": 193,
+      "recipeId": "solid-blasting-powder",
+      "crafts": 69,
+      "note": "Keep all 69 for the triggers, bombs, and shots after 200."
+    },
+    {
+      "kind": "craft",
+      "from": 193,
+      "to": 195,
+      "recipeId": "gyromatic-micro-adjustor",
+      "crafts": 1,
+      "note": "Skip the Gyrochronatoms if you're already at 195.",
+      "also": [
+        { "recipeId": "gyrochronatom", "crafts": 4 }
+      ]
+    },
+    {
+      "kind": "craft",
+      "from": 195,
+      "to": 200,
+      "recipeId": "mithril-tube",
+      "crafts": 6,
+      "note": "Keep all 6 — Gnomish engineers may need them."
+    },
+    {
+      "kind": "milestone",
+      "at": 200,
+      "title": "Train Artisan Engineering",
+      "detail": "Needs skill 200 and character level 35, from Buzzek Bracketswing (right outside the inn in Gadgetzan, Tanaris, by the mailbox) or Kaylaena Springwhisper (Mount Hyjal). They also teach the recipes from 200 to 260. Without it you gain no skill past 225. At 200 and level 30 you can also pick Gnomish or Goblin Engineering. While you're in a capital, buy Schematic: Thorium Widget from Sovik (Orgrimmar) or Gearcutter Cogspinner (Ironforge) — you need it at 260."
+    },
+    {
+      "kind": "craft",
+      "from": 200,
+      "to": 215,
+      "recipeId": "unstable-trigger",
+      "crafts": 21,
+      "note": "Keep them — the bombs at 238 use 20."
+    },
+    {
+      "kind": "craft",
+      "from": 215,
+      "to": 238,
+      "recipeId": "mithril-casing",
+      "crafts": 40,
+      "note": "Make sure you've trained Artisan before 225."
+    },
+    {
+      "kind": "craft",
+      "from": 238,
+      "to": 250,
+      "recipeId": "hi-explosive-bomb",
+      "crafts": 20
+    },
+    {
+      "kind": "craft",
+      "from": 250,
+      "to": 260,
+      "recipeId": "dense-blasting-powder",
+      "crafts": 15,
+      "note": "Keep the powder for the shells at 285. Skip the Gyro-Shots if you're already at 260.",
+      "also": [
+        { "recipeId": "mithril-gyro-shot", "crafts": 4 }
+      ]
+    },
+    {
+      "kind": "craft",
+      "from": 260,
+      "to": 280,
+      "recipeId": "thorium-widget",
+      "crafts": 20,
+      "note": "On a PvP ruleset, Thorium Grenades (same schematic vendors) sell well: make 10 Widgets and 10 Grenades here instead — that needs 30 more Dense Blasting Powder."
+    },
+    {
+      "kind": "craft",
+      "from": 280,
+      "to": 285,
+      "recipeId": "thorium-widget",
+      "crafts": 7
+    },
+    {
+      "kind": "craft",
+      "from": 285,
+      "to": 300,
+      "recipeId": "thorium-shells",
+      "crafts": 15,
+      "alternatives": [
+        { "recipeId": "thorium-tube", "crafts": 16, "note": "If you can't find Schematic: Thorium Shells or it's too expensive — costs 66 more Thorium Bars." }
+      ]
+    }
+  ]
+}

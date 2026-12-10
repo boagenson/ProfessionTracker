@@ -1,0 +1,61 @@
+{
+  "id": "leatherworking",
+  "name": "Leatherworking",
+  "type": "crafting",
+  "overview": [
+    "Leatherworking turns skinned leather and hides into leather and mail armor, armor kits, and bags. Leather is almost all of its cost, so it pairs best with Skinning.",
+    "The route below uses trainer recipes plus a few patterns: Blue Suede Shoes from the auction house and Runic Leather Headband from Jase Farlane at Light's Hope Chapel. Curing hides early saves a lot of leather later — the route keeps every cured hide, belt, and piece of leather you make, and the shopping list counts them.",
+    "WoW: Forever added a lot to Leatherworking: Blue Suede and Tooled Leather sets, class-themed leather and mail sets, Mystic and Forceful armor kits, reagent bags, and camp items — the Camp Tent, Tanning Rack, and Sewing Machine."
+  ],
+  "foreverNotes": [
+    "Camp items placed next to a campfire: Camp Tent (skill 20, trainer or the Camping 101: Leatherworking quest), Tanning Rack (140, blueprint from Razorclaw the Butcher in Shadowfang Keep), and Sewing Machine (300, blueprint from Vectus in Scholomance). The Camp Tent grants rested XP worth 5% of a level when you have none; a Boosted Rest debuff then blocks it for an hour.",
+    "Some new patterns, such as the Blue Suede Hat, can only be made at a Sewing Machine — and you can't place one before Leatherworking 300, even if you own it. wow-professions.com suspects this may change.",
+    "New Mystic and Forceful armor kits at 80, 135, 185, and 235 (Medium, Heavy, Thick, Rugged).",
+    "Apprentice Leatherworking has no level requirement. Journeyman needs character level 10, Expert level 20, and Artisan level 35.",
+    "Jarael in Shen'dralas trains Apprentice through Expert, but only after a five-quest chain (Strange Pylons, Fragments of the Pylons, Powering the Pylons, A Brief History Lesson, Meeting the Magister).",
+    "At skill 225 and character level 40 you can specialize: Dragonscale (Peter Galen in Azshara, Thorkaf Dragoneye in the Badlands), Elemental (Sarah Tanner in Searing Gorge, Brumn Winterhoof in the Arathi Highlands), or Tribal (Caryssia Moonhunter in Feralas, Se'Jib in Stranglethorn Vale)."
+  ],
+  "tiers": [
+    { "rank": "Apprentice", "skillRange": [1, 75], "unlock": "Learn from any Leatherworking trainer. No level requirement." },
+    { "rank": "Journeyman", "skillRange": [75, 150], "unlock": "Train at skill 50 and character level 10." },
+    { "rank": "Expert", "skillRange": [150, 225], "unlock": "Train at skill 125 and character level 20, from Una (Thunder Bluff) or Telonis (Darnassus)." },
+    { "rank": "Artisan", "skillRange": [225, 300], "unlock": "Train at skill 200 and character level 35, from Hahrana Ironhide (Camp Mojache, Feralas) or Drakk Stonehand (Aerie Peak, The Hinterlands)." }
+  ],
+  "trainers": {
+    "alliance": [
+      { "name": "Drakk Stonehand", "location": "Aerie Peak, The Hinterlands — main building with the mailbox: go left from the entrance, follow the corridor to the end, then down the stairs (Artisan — up to 300)" },
+      { "name": "Telonis", "location": "Craftsmen's Terrace, Darnassus — upstairs (Expert — up to 225)" },
+      { "name": "Faldron", "location": "Craftsmen's Terrace, Darnassus — upstairs (Journeyman — up to 150)" },
+      { "name": "Fimble Finespindle", "location": "Finespindle's Leather Goods, north-west side of The Great Forge, Ironforge (Journeyman — up to 150)" },
+      { "name": "Simon Tanner", "location": "The Protective Hide, Old Town, Stormwind City (Journeyman — up to 150)" },
+      { "name": "Aayndia Floralwind", "location": "Astranaar, Ashenvale — largest building on the left as you enter (Journeyman — up to 150)" },
+      { "name": "Emerii Tallgust", "location": "Valanaar, Zephras Isle (up to Journeyman)" },
+      { "name": "Darianna", "location": "Craftsmen's Terrace, Darnassus — upstairs (Apprentice — up to 75)" },
+      { "name": "Gretta Finespindle", "location": "Finespindle's Leather Goods, north-west side of The Great Forge, Ironforge (Apprentice — up to 75; closest to Dun Morogh)" },
+      { "name": "Randal Worth", "location": "The Protective Hide, Old Town, Stormwind City (Apprentice — up to 75)" },
+      { "name": "Adele Fielder", "location": "Small house by Crystal Lake, north-east of Goldshire, Elwynn Forest (Apprentice — up to 75)" },
+      { "name": "Nadyia Maneweaver", "location": "Small house by the road to Darnassus, north-west of Ban'ethil Hollow, Teldrassil (Apprentice — up to 75)" },
+      { "name": "Indari Sunseam", "location": "Shen'dar Village, Zephras Isle (Apprentice — up to 75)" },
+      { "name": "Waldor", "location": "Wailing Caverns, The Barrens — small cave above the entrance, in the skull's right eye socket (Apprentice — up to 75)" },
+      { "name": "Jarael", "location": "Shen'dralas — after the Strange Pylons quest chain (Apprentice to Expert)" }
+    ],
+    "horde": [
+      { "name": "Hahrana Ironhide", "location": "Camp Mojache, Feralas — main building across from the inn (Artisan — up to 300)" },
+      { "name": "Una", "location": "Armorers building, middle rise, Thunder Bluff (Expert — up to 225)" },
+      { "name": "Karolek", "location": "Kodohide Leatherworkers, The Drag, Orgrimmar (Journeyman — up to 150)" },
+      { "name": "Tarn", "location": "Armorers building, middle rise, Thunder Bluff (Journeyman — up to 150)" },
+      { "name": "Arthur Moore", "location": "Rogues' Quarter, Undercity (Journeyman — up to 150)" },
+      { "name": "Brawn", "location": "Grom'gol Base Camp, Stranglethorn Vale (Journeyman — up to 150)" },
+      { "name": "Krulmoo Fullmoon", "location": "Camp Taurajo, The Barrens (Journeyman — up to 150)" },
+      { "name": "Emerii Tallgust", "location": "Valanaar, Zephras Isle (up to Journeyman)" },
+      { "name": "Kamari", "location": "Kodohide Leatherworkers, The Drag, Orgrimmar (Apprentice — up to 75; closest to Durotar)" },
+      { "name": "Mak", "location": "Armorers building, middle rise, Thunder Bluff (Apprentice — up to 75)" },
+      { "name": "Dan Golthas", "location": "Rogues' Quarter, Undercity (Apprentice — up to 75)" },
+      { "name": "Chaw Stronghide", "location": "The Great Tent, north-west corner of Bloodhoof Village, Mulgore (Apprentice — up to 75)" },
+      { "name": "Shelene Rhobart", "location": "Death's Watch Waystation, south-east of Brill, Tirisfal Glades (Apprentice — up to 75)" },
+      { "name": "Indari Sunseam", "location": "Shen'dar Village, Zephras Isle (Apprentice — up to 75)" },
+      { "name": "Waldor", "location": "Wailing Caverns, The Barrens — small cave above the entrance, in the skull's right eye socket (Apprentice — up to 75)" },
+      { "name": "Jarael", "location": "Shen'dralas — after the Strange Pylons quest chain (Apprentice to Expert)" }
+    ]
+  }
+}

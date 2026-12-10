@@ -1,0 +1,355 @@
+[
+  {
+    "id": "linen-bandage",
+    "name": "Linen Bandage",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 1,
+    "materials": [
+      {
+        "name": "Linen Cloth",
+        "qty": 1,
+        "note": "drops from humanoids"
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Learned with Apprentice First Aid"
+    }
+  },
+  {
+    "id": "heavy-linen-bandage",
+    "name": "Heavy Linen Bandage",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 40,
+    "materials": [
+      {
+        "name": "Linen Cloth",
+        "qty": 2
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Any First Aid trainer"
+    }
+  },
+  {
+    "id": "wool-bandage",
+    "name": "Wool Bandage",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 80,
+    "materials": [
+      {
+        "name": "Wool Cloth",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Any First Aid trainer"
+    }
+  },
+  {
+    "id": "heavy-wool-bandage",
+    "name": "Heavy Wool Bandage",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 115,
+    "materials": [
+      {
+        "name": "Wool Cloth",
+        "qty": 2
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Any First Aid trainer"
+    }
+  },
+  {
+    "id": "silk-bandage",
+    "name": "Silk Bandage",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 150,
+    "materials": [
+      {
+        "name": "Silk Cloth",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Any First Aid trainer — the last recipe trainers teach before 225"
+    }
+  },
+  {
+    "id": "heavy-silk-bandage",
+    "name": "Heavy Silk Bandage",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 180,
+    "materials": [
+      {
+        "name": "Silk Cloth",
+        "qty": 2
+      }
+    ],
+    "source": {
+      "kind": "vendor",
+      "detail": "Manual: Heavy Silk Bandage, sold by Balai Lok'Wein (Brackenwall Village, Dustwallow Marsh — Horde) or Deneb Walker (Stromgarde Keep, Arathi Highlands — Alliance)"
+    }
+  },
+  {
+    "id": "mageweave-bandage",
+    "name": "Mageweave Bandage",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 210,
+    "materials": [
+      {
+        "name": "Mageweave Cloth",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "vendor",
+      "detail": "Manual: Mageweave Bandage, sold by Balai Lok'Wein (Brackenwall Village, Dustwallow Marsh — Horde) or Deneb Walker (Stromgarde Keep, Arathi Highlands — Alliance)"
+    }
+  },
+  {
+    "id": "heavy-mageweave-bandage",
+    "name": "Heavy Mageweave Bandage",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 240,
+    "materials": [
+      {
+        "name": "Mageweave Cloth",
+        "qty": 2
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Taught by the Triage quest doctor (Doctor Gregory Victor, Hammerfall — Horde; Doctor Gustaf VanHowzen, Theramore Isle — Alliance) after you finish Triage"
+    }
+  },
+  {
+    "id": "runecloth-bandage",
+    "name": "Runecloth Bandage",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 260,
+    "materials": [
+      {
+        "name": "Runecloth",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Taught by the Triage quest doctor (Doctor Gregory Victor, Hammerfall — Horde; Doctor Gustaf VanHowzen, Theramore Isle — Alliance) after you finish Triage"
+    }
+  },
+  {
+    "id": "heavy-runecloth-bandage",
+    "name": "Heavy Runecloth Bandage",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 290,
+    "materials": [
+      {
+        "name": "Runecloth",
+        "qty": 2
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Taught by the Triage quest doctor (Doctor Gregory Victor, Hammerfall — Horde; Doctor Gustaf VanHowzen, Theramore Isle — Alliance) after you finish Triage"
+    }
+  },
+  {
+    "id": "minor-healing-potion",
+    "name": "Minor Healing Potion",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 1,
+    "materials": [
+      {
+        "name": "Peacebloom",
+        "qty": 1
+      },
+      {
+        "name": "Mild Spices",
+        "qty": 1,
+        "note": "vendor-sold (Cooking Supplies)"
+      },
+      {
+        "name": "Empty Vial",
+        "qty": 1,
+        "note": "vendor-sold (Alchemy Supplies)"
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Any First Aid trainer"
+    },
+    "effect": "Moved from Alchemy to First Aid in Forever"
+  },
+  {
+    "id": "simple-poultice",
+    "name": "Simple Poultice",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 90,
+    "materials": [
+      {
+        "name": "Spider Ichor",
+        "qty": 1
+      },
+      {
+        "name": "Mild Spices",
+        "qty": 1
+      },
+      {
+        "name": "Bottle of Dalaran Noir",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Any First Aid trainer"
+    },
+    "effect": "New curative"
+  },
+  {
+    "id": "healing-potion",
+    "name": "Healing Potion",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 110,
+    "materials": [
+      {
+        "name": "Bruiseweed",
+        "qty": 1
+      },
+      {
+        "name": "Hot Spices",
+        "qty": 1,
+        "note": "vendor-sold in capitals, not starting zones"
+      },
+      {
+        "name": "Leaded Vial",
+        "qty": 1,
+        "note": "vendor-sold in capitals, not starting zones"
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Any First Aid trainer"
+    },
+    "effect": "Moved from Alchemy to First Aid in Forever"
+  },
+  {
+    "id": "major-healing-potion",
+    "name": "Major Healing Potion",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 290,
+    "materials": [
+      {
+        "name": "Golden Sansam",
+        "qty": 1
+      },
+      {
+        "name": "Soothing Spices",
+        "qty": 3
+      },
+      {
+        "name": "Crystal Vial",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "vendor",
+      "detail": "Manual: Major Healing Potion — auction house, or Pexmit in Mount Hyjal (8 gold). Horde can also get it from Ortak Lomgok in Elderwild, Mount Hyjal, as the reward for A Rest Without Pain (after Herbs for the Bruised and Weary)."
+    },
+    "note": "The wiki lists it at skill 290; wow-professions.com uses it from 275."
+  },
+  {
+    "id": "first-aid-kit",
+    "name": "First Aid Kit",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 20,
+    "materials": [
+      {
+        "name": "Linen Bandage",
+        "qty": 3
+      },
+      {
+        "name": "Refreshing Spring Water",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Any First Aid trainer at skill 20, or free from the Camping 101: First Aid quest in starting zones"
+    },
+    "effect": "Camp item: Stamina buff (doesn't stack with Power Word: Fortitude)"
+  },
+  {
+    "id": "toxin-study",
+    "name": "Toxin Study",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 140,
+    "materials": [
+      {
+        "name": "Mageweave Bandage",
+        "qty": 2
+      },
+      {
+        "name": "Simple Wood",
+        "qty": 2
+      },
+      {
+        "name": "Anti-Venom",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "dungeon-boss",
+      "detail": "Blueprint drops from Commander Springvale, Shadowfang Keep"
+    },
+    "effect": "Camp item: workstation for healing potions and anti-venom; also gives the First Aid Kit buff"
+  },
+  {
+    "id": "plague-doctors-laboratory",
+    "name": "Plague Doctor's Laboratory",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 300,
+    "materials": [
+      {
+        "name": "Heavy Runecloth Bandage",
+        "qty": 5
+      },
+      {
+        "name": "Simple Wood",
+        "qty": 2
+      },
+      {
+        "name": "Strong Anti-Venom",
+        "qty": 2
+      }
+    ],
+    "source": {
+      "kind": "dungeon-boss",
+      "detail": "Blueprint drops from Doctor Theolen Krastinov, Scholomance"
+    },
+    "effect": "Camp item: workstation for healing potions and poultices; also gives the First Aid Kit buff"
+  }
+]

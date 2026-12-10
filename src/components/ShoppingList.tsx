@@ -2,6 +2,14 @@ import type { ShoppingLine } from "@/lib/shopping";
 
 /** Total materials table, auto-summed from the route — see src/lib/shopping.ts. */
 export function ShoppingList({ lines }: { lines: ShoppingLine[] }) {
+  if (lines.length === 0) {
+    return (
+      <p className="panel p-4 text-sm text-ink-muted">
+        Nothing to buy — every step of this route is gathering, so there are no materials to
+        collect in advance.
+      </p>
+    );
+  }
   return (
     <div className="panel table-scroll">
       <table className="w-full text-left text-sm">

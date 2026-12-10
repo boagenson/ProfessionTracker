@@ -115,13 +115,16 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             </div>
           ))}
         </div>
-        <div className="panel mt-6 p-4">
+        <div className="panel mt-6 border-forever-400/25 p-5">
           <h3 className="heading-display font-semibold text-gold-300">
             What Forever changed for {profession.name}
           </h3>
-          <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-parchment/90">
+          <ul className="mt-4 space-y-2.5 text-sm leading-relaxed text-parchment/90">
             {profession.foreverNotes.map((n, i) => (
-              <li key={i}>{n}</li>
+              <li key={i} className="flex gap-3">
+                <span aria-hidden className="mt-px text-xs text-forever-400/70">✦</span>
+                <span>{n}</span>
+              </li>
             ))}
           </ul>
         </div>
@@ -132,7 +135,11 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       </Section>
 
       <Section id="route" title="Leveling route 1–300">
-        <RouteTable route={route} recipes={recipes} />
+        <RouteTable
+          route={route}
+          recipes={recipes}
+          gatherIcon={professionIcons[profession.id]}
+        />
       </Section>
 
       <Section id="forever" title={`Notable Forever-new ${profession.name} recipes`}>
@@ -142,7 +149,9 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       <Section id="shopping" title="Total shopping list">
         <p className="mb-4 text-sm text-ink-muted">
           Summed automatically from the route above (primary recipes and quest hand-ins;
-          alternatives replace a step, so buy for one or the other).
+          alternatives replace a step, so buy for one or the other). Bolts, bars, and other
+          intermediates you make along the route are netted out — any extra you need is
+          counted as the raw cloth or ore.
         </p>
         <ShoppingList lines={shopping} />
       </Section>

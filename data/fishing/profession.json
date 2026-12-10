@@ -1,0 +1,170 @@
+{
+  "id": "fishing",
+  "name": "Fishing",
+  "type": "secondary",
+  "overview": [
+    "Fishing catches the fish behind the cheapest Cooking routes, plus oils and quest fish. It costs nothing but a pole and lures, and every catch can raise your skill wherever you fish.",
+    "Leveling is mostly time: fish starting zones to 75, a capital to 150, Dustwallow Marsh to 225, then a high-level zone to 300. Expert comes from a book in Booty Bay and Artisan from Nat Pagle's quest, not from trainers.",
+    "WoW: Forever added new Uncommon and Rare fish, a Bait and Tackle crafting menu, three camp items (Fish Bowl, Fishing Rack, Fishing Hut), and a reworked Stranglethorn fishing tournament."
+  ],
+  "foreverNotes": [
+    "Camp items placed next to a campfire: Fish Bowl (skill 20, trainer or the Camping 101: Fishing quest), Fishing Rack (140, blueprint from Gelihast in Blackfathom Deeps), and Fishing Hut (300, blueprint from Jammal'an the Prophet in the Sunken Temple). All three give an all-stats buff like Blessing of Kings; the Rack and Hut also help nearby anglers catch Uncommon and Rare fish with lures.",
+    "Each zone has a minimum skill to cast and a skill at which you stop getting empty casts: 1/25 for starting zones and capitals, 51/150, 126/225, 201/300, and 326/425 for the highest zones (Burning Steppes, Eastern Plaguelands, Silithus, Winterspring and more).",
+    "Chef's Knife: a new tool used to prepare Unique Fish.",
+    "The Stranglethorn Vale fishing tournament can now have several winners. Winners get the Arcanite Fishing Pole and an Extravagant Extravaganza Coin to trade for fishing rewards.",
+    "New Fishing-skill buff foods from Cooking, such as Filet of Redgill and Spinefin Halibut (+18).",
+    "Trainers teach only Apprentice and Journeyman. Expert is a book and Artisan is a quest."
+  ],
+  "tiers": [
+    {
+      "rank": "Apprentice",
+      "skillRange": [
+        1,
+        75
+      ],
+      "unlock": "Learn from any Fishing trainer. No level requirement."
+    },
+    {
+      "rank": "Journeyman",
+      "skillRange": [
+        75,
+        150
+      ],
+      "unlock": "Train at any Fishing trainer at skill 50 and character level 10."
+    },
+    {
+      "rank": "Expert",
+      "skillRange": [
+        150,
+        225
+      ],
+      "unlock": "Read the book Expert Fishing - The Bass and You (skill 125, character level 20), sold by Old Man Heming in Booty Bay for 1 gold, or on the auction house."
+    },
+    {
+      "rank": "Artisan",
+      "skillRange": [
+        225,
+        300
+      ],
+      "unlock": "Complete Nat Pagle, Angler Extreme in Dustwallow Marsh at skill 225 and character level 35."
+    }
+  ],
+  "trainers": {
+    "alliance": [
+      {
+        "name": "Astaia",
+        "location": "Tradesmen's Terrace, Darnassus"
+      },
+      {
+        "name": "Grimnur Stonebrand",
+        "location": "The Forlorn Cavern, Ironforge — second floor of the building with Lago outside"
+      },
+      {
+        "name": "Arnold Leland",
+        "location": "The Canals, Stormwind City — small dock at the western corner of the Trade District"
+      },
+      {
+        "name": "Paxton Ganter",
+        "location": "Iceflow Lake, Dun Morogh — toward Gnomeregan"
+      },
+      {
+        "name": "Lee Brown",
+        "location": "Crystal Lake, east of Goldshire, Elwynn Forest"
+      },
+      {
+        "name": "Androl Oakhand",
+        "location": "Rut'theran Village, Teldrassil — shore just left of the Darkshore dock"
+      },
+      {
+        "name": "Warg Deepwater",
+        "location": "The Loch, Loch Modan — dwarf house by the boat dock"
+      },
+      {
+        "name": "Harold Riggs",
+        "location": "Menethil Harbor, Wetlands"
+      },
+      {
+        "name": "Matthew Hooper",
+        "location": "Lake Everstill, Redridge Mountains"
+      },
+      {
+        "name": "Donald Rabonne",
+        "location": "Southshore, Hillsbrad Foothills"
+      },
+      {
+        "name": "Brannock",
+        "location": "Feathermoon Stronghold, Feralas"
+      },
+      {
+        "name": "Myizz Luckycatch",
+        "location": "Booty Bay, Stranglethorn Vale — under the big hanging shark"
+      },
+      {
+        "name": "Krix",
+        "location": "Powderfuse Port, Riverglades"
+      },
+      {
+        "name": "Baelann Swiftcurrent",
+        "location": "Valanaar, Zephras Isle"
+      },
+      {
+        "name": "Fenn Fairweather",
+        "location": "Shen'dar Village, Zephras Isle"
+      }
+    ],
+    "horde": [
+      {
+        "name": "Lumak",
+        "location": "Valley of Honor, Orgrimmar"
+      },
+      {
+        "name": "Kah Mistrunner",
+        "location": "Thunder Bluff"
+      },
+      {
+        "name": "Armand Cromwell",
+        "location": "Magic Quarter, Undercity"
+      },
+      {
+        "name": "Lau'Tiki",
+        "location": "Sen'jin Village coast, Durotar"
+      },
+      {
+        "name": "Uthan Stillwater",
+        "location": "Stonebull Lake, next to Bloodhoof Village, Mulgore"
+      },
+      {
+        "name": "Clyde Kellen",
+        "location": "Brightwater Lake, east of Brill, Tirisfal Glades"
+      },
+      {
+        "name": "Kil'Hiwana",
+        "location": "Zoram'gar Outpost, Ashenvale"
+      },
+      {
+        "name": "Lui'Mala",
+        "location": "Shadowprey Village, Desolace"
+      },
+      {
+        "name": "Katoom the Angler",
+        "location": "Revantusk Village, The Hinterlands — on the wooden dock"
+      },
+      {
+        "name": "Myizz Luckycatch",
+        "location": "Booty Bay, Stranglethorn Vale — under the big hanging shark"
+      },
+      {
+        "name": "Krix",
+        "location": "Powderfuse Port, Riverglades"
+      },
+      {
+        "name": "Baelann Swiftcurrent",
+        "location": "Valanaar, Zephras Isle"
+      },
+      {
+        "name": "Fenn Fairweather",
+        "location": "Shen'dar Village, Zephras Isle"
+      }
+    ]
+  }
+}

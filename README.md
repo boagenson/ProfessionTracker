@@ -4,12 +4,13 @@ Profession leveling guides for **World of Warcraft: Forever** (patch 1.60) —
 the up-to-date alternative to Classic-era guides that Forever's 600+ new
 recipes, new recipe sources, reworked food, and camping system made obsolete.
 
-Static site, no backend, no accounts. All guide content lives in JSON data
-files; templates render whatever the data says.
+No site accounts. All guide content lives in JSON data files; templates
+render whatever the data says. It runs as a small Next.js server (needed for
+the optional Battle.net connector) or builds to a fully static site.
 
-**Phase 1** ships the foundation plus one complete guide: **Cooking** 1–300
-(newly relevant in Forever thanks to food XP bonuses). Every other profession
-shows as "coming soon".
+All twelve professions have a complete 1–300 guide: Alchemy, Blacksmithing,
+Enchanting, Engineering, Leatherworking, Tailoring, Herbalism, Mining,
+Skinning, Cooking, First Aid, and Fishing.
 
 ## Stack
 
@@ -27,7 +28,8 @@ Requires Node.js 18+.
 npm install
 npm run dev     # dev server at http://localhost:3000
 npm run test    # Vitest: data validation + shopping-list math
-npm run build   # static export to out/ — host those files anywhere
+npm run build   # server build (with the Battle.net connector); run with npm start
+STATIC_EXPORT=1 npm run build   # static export to out/, no connector — host anywhere
 ```
 
 ## Project layout
@@ -83,8 +85,33 @@ progress bars. It is browser-only: profiles live in `localStorage`, there
 is no server account and no password, and nothing leaves the device. This
 is the only page that ships client JavaScript.
 
+### Battle.net connector
+
+On the server build, `/track/` can also import WoW: Forever characters from
+Battle.net and sync their profession skills (and each rank's cap). The
+imported data is still stored only in the browser; the server keeps nothing
+and holds the Battle.net access token in an httpOnly cookie.
+
+Setup:
+
+1. Create an API client at https://develop.battle.net and add the redirect
+   URL `http://localhost:3000/api/bnet/callback/` (plus your public URL's
+   equivalent if you host it).
+2. Put the credentials in `.env.local` (git-ignored):
+   ```
+   BNET_CLIENT_ID=...
+   BNET_CLIENT_SECRET=...
+   BNET_REGION=us        # us, eu or tw
+   ```
+3. Restart the server.
+
+Forever uses the undocumented `profile-forever-{region}` API namespace, and
+characters have no realm (slug `{name}-{surname}`). Blizzard only returns a
+character once it is level 10+ and has logged out. Routes live in
+`src/app/api/bnet/*/route.server.ts`; the `.server.ts` extension keeps them
+out of the static export.
+
 ## Out of scope for Phase 1
 
 Search, accounts, comments, auction-house price feeds, interactive
-calculators, per-ruleset route variants (beyond per-step Hardcore notes), the
-remaining profession guides, ads.
+calculators, per-ruleset route variants (beyond per-step Hardcore notes), ads.

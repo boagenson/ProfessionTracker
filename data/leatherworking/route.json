@@ -1,0 +1,173 @@
+{
+  "professionId": "leatherworking",
+  "intro": "A trainer-and-vendor path to 300 with three cheap patterns along the way. Craft counts assume you don't have the Working Overtime Legacy talent — with it, yellow and green steps need fewer crafts. Once a recipe turns yellow you won't get a point every craft, so expect to make a few more or fewer than listed. Leather is most of the cost, so Leatherworking pairs best with Skinning. Buy thread, dye, and salt from the Leatherworking Supplies vendor near your trainer; the Elwynn Forest and Tirisfal Glades trainers have none nearby, but Tharynn Bouden in Goldshire and Abigail Shiel in Brill sell Salt and Coarse Thread. The shopping list counts the leather you make along the way (Light Leather, Heavy Leather) and lists only the rest to buy or skin.",
+  "steps": [
+    {
+      "kind": "craft",
+      "from": 1,
+      "to": 30,
+      "recipeId": "light-leather",
+      "crafts": 35
+    },
+    {
+      "kind": "craft",
+      "from": 30,
+      "to": 40,
+      "recipeId": "cured-light-hide",
+      "crafts": 10,
+      "note": "Keep all 10 for the pants at 70.",
+      "alternatives": [
+        { "recipeId": "light-armor-kit", "crafts": 14, "note": "If you don't have 10 Light Hides — then make 14 more Embossed Leather Gloves at 70 instead of the pants." }
+      ]
+    },
+    {
+      "kind": "craft",
+      "from": 40,
+      "to": 70,
+      "recipeId": "embossed-leather-gloves",
+      "crafts": 30
+    },
+    {
+      "kind": "milestone",
+      "at": 50,
+      "title": "Train Journeyman Leatherworking",
+      "detail": "Needs skill 50 and character level 10. Without it you gain no skill past 75."
+    },
+    {
+      "kind": "craft",
+      "from": 70,
+      "to": 80,
+      "recipeId": "embossed-leather-pants",
+      "crafts": 10,
+      "note": "Vendors pay more for these than for the gloves."
+    },
+    {
+      "kind": "craft",
+      "from": 80,
+      "to": 95,
+      "recipeId": "cured-medium-hide",
+      "crafts": 20,
+      "note": "Keep all 20 for the belts at 105. No Medium Hides? Make 19 Fine Leather Belts here instead, then 16 Dark Leather Pants and 5 Hillman's Leather Gloves for 105–125."
+    },
+    {
+      "kind": "craft",
+      "from": 95,
+      "to": 105,
+      "recipeId": "fine-leather-belt",
+      "crafts": 22,
+      "note": "Keep 20 belts for the next step."
+    },
+    {
+      "kind": "craft",
+      "from": 105,
+      "to": 125,
+      "recipeId": "dark-leather-belt",
+      "crafts": 20
+    },
+    {
+      "kind": "milestone",
+      "at": 125,
+      "title": "Train Expert Leatherworking",
+      "detail": "Needs skill 125 and character level 20, from Una (Armorers, middle rise, Thunder Bluff — Horde) or Telonis (Craftsmen's Terrace, Darnassus — Alliance). They also teach the recipes from 150 on; your Journeyman trainer doesn't. Without it you gain no skill past 150."
+    },
+    {
+      "kind": "craft",
+      "from": 125,
+      "to": 130,
+      "recipeId": "heavy-leather",
+      "crafts": 8,
+      "note": "Keep the leather for later."
+    },
+    {
+      "kind": "craft",
+      "from": 130,
+      "to": 143,
+      "recipeId": "cured-heavy-hide",
+      "crafts": 25,
+      "note": "Keep 15 for the shoulders at 150 and 10 for the gloves at 165 — cheaper than the leather-only recipes. If Heavy Hides are hard to get, make 21 Hillman's Leather Gloves from 130 to 150 instead."
+    },
+    {
+      "kind": "craft",
+      "from": 143,
+      "to": 150,
+      "recipeId": "hillmans-leather-gloves",
+      "crafts": 8,
+      "note": "Optional to 155: the new Mystic or Forceful Heavy Armor Kits (patterns from Mahu in Thunder Bluff or Saenorion in Darnassus). They cost more and can't be sold to vendors, so only if they sell on your auction house."
+    },
+    {
+      "kind": "craft",
+      "from": 150,
+      "to": 165,
+      "recipeId": "barbaric-shoulders",
+      "crafts": 15,
+      "alternatives": [
+        { "recipeId": "barbaric-leggings", "crafts": 15, "note": "If you skipped the Cured Heavy Hides." }
+      ]
+    },
+    {
+      "kind": "craft",
+      "from": 165,
+      "to": 175,
+      "recipeId": "guardian-gloves",
+      "crafts": 10,
+      "note": "Orange until 185 — with spare Cured Heavy Hides, keep going to 185 and skip the harness. No hides? Start the harness at 165."
+    },
+    {
+      "kind": "craft",
+      "from": 175,
+      "to": 185,
+      "recipeId": "barbaric-harness",
+      "crafts": 10,
+      "alternatives": [
+        { "recipeId": "thick-armor-kit", "crafts": 10, "note": "If there are no Iron Buckles on the auction house." }
+      ]
+    },
+    {
+      "kind": "craft",
+      "from": 185,
+      "to": 205,
+      "recipeId": "nightscape-headband",
+      "crafts": 22,
+      "note": "Vendors pay more for these than for the harness."
+    },
+    {
+      "kind": "milestone",
+      "at": 200,
+      "title": "Train Artisan Leatherworking",
+      "detail": "Needs skill 200 and character level 35, from Hahrana Ironhide (main building across from the inn, Camp Mojache, Feralas — Horde) or Drakk Stonehand (Aerie Peak, The Hinterlands — Alliance). Without it you gain no skill past 225. Before 235, check the auction house for Pattern: Blue Suede Shoes."
+    },
+    {
+      "kind": "craft",
+      "from": 205,
+      "to": 235,
+      "recipeId": "nightscape-pants",
+      "crafts": 36,
+      "note": "Vendors pay more for these than for headbands or boots."
+    },
+    {
+      "kind": "milestone",
+      "at": 225,
+      "title": "Optional: choose a specialization",
+      "detail": "At skill 225 and character level 40 you can become a Dragonscale (mail gear), Elemental (resistance and agility leather gear), or Tribal (intellect and agility leather gear, the Devilsaur set) Leatherworker."
+    },
+    {
+      "kind": "craft",
+      "from": 235,
+      "to": 265,
+      "recipeId": "blue-suede-shoes",
+      "crafts": 36,
+      "note": "Worth buying the pattern if it's under about 13 gold — the shoes sell to vendors for much more.",
+      "alternatives": [
+        { "recipeId": "wicked-leather-gauntlets", "crafts": 36, "note": "If you can't get the Blue Suede Shoes pattern." }
+      ]
+    },
+    {
+      "kind": "craft",
+      "from": 265,
+      "to": 300,
+      "recipeId": "runic-leather-headband",
+      "crafts": 49,
+      "note": "Yellow from 285 and green from 295 — you may need a few more. Usually cheaper if the pattern is cheap on your auction house (each still starts with a few headbands): Chimeric Vest (Tribal only; 49 vests, 490 Chimera Leather), Tooled Leather Bracers (5 headbands, then 36 bracers), Blue Suede Bracers (10 headbands, then 27 bracers), Blue Suede Shoulders (31 shoulders to 290, then 27 headbands), or Blue Suede Hat (15 headbands, then 20 hats — needs a Sewing Machine placed by a Leatherworker at 300)."
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+[
+  {
+    "id": "runed-copper-rod",
+    "name": "Runed Copper Rod",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 1,
+    "materials": [
+      { "name": "Copper Rod", "qty": 1, "note": "vendor-sold (Enchanting or Trade Supplies)" },
+      { "name": "Mote of Magic", "qty": 1, "note": "vendor-sold by Enchanting Supplies vendors" }
+    ],
+    "source": { "kind": "trainer", "detail": "Learned with Apprentice Enchanting" },
+    "effect": "Keep it — the enchants up to 155 need it in your bags"
+  },
+  {
+    "id": "enchant-bracer-inferior-stamina",
+    "name": "Enchant Bracer - Inferior Stamina",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 1,
+    "materials": [{ "name": "Mote of Magic", "qty": 1 }],
+    "source": { "kind": "trainer", "detail": "Learned with Apprentice Enchanting" },
+    "note": "One wiki table lists it at skill 20; the leveling route and the recipe database both have it from the start."
+  },
+  {
+    "id": "enchant-chest-inferior-stamina",
+    "name": "Enchant Chest - Inferior Stamina",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 15,
+    "materials": [{ "name": "Strange Dust", "qty": 1, "note": "disenchanting, or the auction house" }],
+    "source": { "kind": "trainer", "detail": "Any Enchanting trainer" }
+  },
+  {
+    "id": "enchant-bracer-minor-stamina",
+    "name": "Enchant Bracer - Minor Stamina",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 50,
+    "materials": [{ "name": "Strange Dust", "qty": 2 }],
+    "source": { "kind": "trainer", "detail": "Any Enchanting trainer" }
+  },
+  {
+    "id": "enchant-cloak-minor-protection",
+    "name": "Enchant Cloak - Minor Protection",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 70,
+    "materials": [{ "name": "Strange Dust", "qty": 2 }],
+    "source": { "kind": "trainer", "detail": "Journeyman Enchanting trainers" }
+  },
+  {
+    "id": "runed-silver-rod",
+    "name": "Runed Silver Rod",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 100,
+    "materials": [
+      { "name": "Silver Rod", "qty": 1, "note": "made by Blacksmiths — auction house" },
+      { "name": "Strange Dust", "qty": 3 },
+      { "name": "Lesser Magic Essence", "qty": 4 },
+      { "name": "Shadowgem", "qty": 1 }
+    ],
+    "source": { "kind": "trainer", "detail": "Journeyman Enchanting trainers" },
+    "effect": "Replaces the copper rod for the enchants up to 155"
+  },
+  {
+    "id": "enchant-boots-minor-stamina",
+    "name": "Enchant Boots - Minor Stamina",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 125,
+    "materials": [{ "name": "Strange Dust", "qty": 4 }],
+    "source": { "kind": "trainer", "detail": "Journeyman Enchanting trainers" }
+  },
+  {
+    "id": "enchant-bracer-lesser-stamina",
+    "name": "Enchant Bracer - Lesser Stamina",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 130,
+    "materials": [{ "name": "Soul Dust", "qty": 1 }],
+    "source": { "kind": "trainer", "detail": "Journeyman Enchanting trainers" }
+  },
+  {
+    "id": "runed-golden-rod",
+    "name": "Runed Golden Rod",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 150,
+    "materials": [
+      { "name": "Golden Rod", "qty": 1, "note": "made by Blacksmiths — auction house" },
+      { "name": "Iridescent Pearl", "qty": 1 },
+      { "name": "Greater Astral Essence", "qty": 1 },
+      { "name": "Soul Dust", "qty": 1 }
+    ],
+    "source": { "kind": "trainer", "detail": "Expert Enchanting trainers" },
+    "effect": "Needed in your bags for the enchants up to 200"
+  },
+  {
+    "id": "minor-mana-oil",
+    "name": "Minor Mana Oil",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 150,
+    "materials": [
+      { "name": "Soul Dust", "qty": 1 },
+      { "name": "Maple Seed", "qty": 2, "note": "vendor-sold, e.g. Jeeda (Sun Rock Retreat), Dawn Brightstar (Tower of Azora), Hagatha Moorehead (Dalaran)" },
+      { "name": "Leaded Vial", "qty": 1, "note": "vendor-sold" }
+    ],
+    "source": { "kind": "vendor", "detail": "Formula sold by Enchanting Supplies vendors in the capitals: Kithas (Orgrimmar), Nata Dawnstrider (Thunder Bluff), Thaddeus Webb (Undercity), Vaean (Darnassus), Tilli Thistlefuzz (Ironforge), Jessara Cordell (Stormwind)" },
+    "note": "Oils don't stack — leave bag space."
+  },
+  {
+    "id": "enchant-boots-lesser-agility",
+    "name": "Enchant Boots - Lesser Agility",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 160,
+    "materials": [{ "name": "Soul Dust", "qty": 1 }],
+    "source": { "kind": "trainer", "detail": "Expert Enchanting trainers (not Journeyman ones)" }
+  },
+  {
+    "id": "runed-truesilver-rod",
+    "name": "Runed Truesilver Rod",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 200,
+    "materials": [
+      { "name": "Truesilver Rod", "qty": 1, "note": "made by Blacksmiths — auction house" },
+      { "name": "Black Pearl", "qty": 1 },
+      { "name": "Greater Mystic Essence", "qty": 1 },
+      { "name": "Vision Dust", "qty": 1 }
+    ],
+    "source": { "kind": "trainer", "detail": "Expert Enchanting trainers" },
+    "effect": "Needed in your bags for the enchants up to 290"
+  },
+  {
+    "id": "lesser-wizard-oil",
+    "name": "Lesser Wizard Oil",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 200,
+    "materials": [
+      { "name": "Vision Dust", "qty": 1 },
+      { "name": "Stranglethorn Seed", "qty": 2, "note": "vendor-sold, same vendors as Maple Seed" },
+      { "name": "Leaded Vial", "qty": 1 }
+    ],
+    "source": { "kind": "vendor", "detail": "Formula sold by the same Enchanting Supplies vendors as Minor Mana Oil" }
+  },
+  {
+    "id": "enchant-cloak-greater-defense",
+    "name": "Enchant Cloak - Greater Defense",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 205,
+    "materials": [{ "name": "Vision Dust", "qty": 1 }],
+    "source": { "kind": "trainer", "detail": "Expert Enchanting trainers" }
+  },
+  {
+    "id": "enchant-gloves-agility",
+    "name": "Enchant Gloves - Agility",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 210,
+    "materials": [{ "name": "Vision Dust", "qty": 1 }],
+    "source": { "kind": "trainer", "detail": "Expert Enchanting trainers" }
+  },
+  {
+    "id": "lesser-mana-oil",
+    "name": "Lesser Mana Oil",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 250,
+    "materials": [
+      { "name": "Dream Dust", "qty": 1 },
+      { "name": "Purple Lotus", "qty": 1 },
+      { "name": "Crystal Vial", "qty": 1, "note": "vendor-sold (Mishta in Silithus, or any Alchemy Supplies vendor)" }
+    ],
+    "source": { "kind": "vendor", "detail": "Formula sold by Kania, upstairs in the inn in Silithus" }
+  },
+  {
+    "id": "enchant-bracer-greater-strength",
+    "name": "Enchant Bracer - Greater Strength",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 240,
+    "materials": [
+      { "name": "Dream Dust", "qty": 1 },
+      { "name": "Lesser Nether Essence", "qty": 2 }
+    ],
+    "source": { "kind": "trainer", "detail": "Annora, Uldaman" }
+  },
+  {
+    "id": "enchant-shield-greater-stamina",
+    "name": "Enchant Shield - Greater Stamina",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 265,
+    "materials": [{ "name": "Dream Dust", "qty": 6 }],
+    "source": { "kind": "vendor", "detail": "Formula sold by Daniel Bartlett (Undercity, Horde) and Mythrin'dir (Darnassus, Alliance)" },
+    "note": "The formula binds when picked up — buy it on your enchanter, not an alt."
+  },
+  {
+    "id": "wizard-oil",
+    "name": "Wizard Oil",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 275,
+    "materials": [
+      { "name": "Illusion Dust", "qty": 3 },
+      { "name": "Firebloom", "qty": 2 },
+      { "name": "Crystal Vial", "qty": 1 }
+    ],
+    "source": { "kind": "vendor", "detail": "Formula sold by Kania, upstairs in the inn in Silithus" }
+  },
+  {
+    "id": "runed-arcanite-rod",
+    "name": "Runed Arcanite Rod",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 290,
+    "materials": [
+      { "name": "Illusion Dust", "qty": 10 },
+      { "name": "Greater Eternal Essence", "qty": 4 },
+      { "name": "Small Brilliant Shard", "qty": 4 },
+      { "name": "Large Brilliant Shard", "qty": 2 },
+      { "name": "Arcanite Rod", "qty": 1, "note": "made by Blacksmiths — auction house" },
+      { "name": "Golden Pearl", "qty": 1 }
+    ],
+    "source": { "kind": "vendor", "detail": "Formula sold by Lorelae Wintersong, Nighthaven, Moonglade" },
+    "note": "The formula binds when picked up.",
+    "effect": "Needed for some enchants from 290 and most at 300"
+  },
+  {
+    "id": "enchanted-lute",
+    "name": "Enchanted Lute",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 20,
+    "materials": [
+      { "name": "Simple Wood", "qty": 1 },
+      { "name": "Strange Dust", "qty": 1 }
+    ],
+    "source": { "kind": "trainer", "detail": "Any Enchanting trainer at skill 20, or the Camping 101: Enchanting quest in starting zones" },
+    "effect": "Camp item: stats and resistances buff like Mark of the Wild (doesn't stack with it)"
+  },
+  {
+    "id": "arcane-salvager",
+    "name": "Arcane Salvager",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 140,
+    "materials": [
+      { "name": "Vision Dust", "qty": 2 },
+      { "name": "Lesser Nether Essence", "qty": 1 }
+    ],
+    "source": { "kind": "dungeon-boss", "detail": "Blueprint drops from the Shade of the Archmage in the City of Dalaran dungeon; one guide also lists Rath'mael (Ruins of Lordaeron) and Charlga Razorflank (Razorfen Kraul)" },
+    "effect": "Camp item: improves disenchanting; also gives the Enchanted Lute buff"
+  },
+  {
+    "id": "arcane-forge",
+    "name": "Arcane Forge",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 300,
+    "materials": [
+      { "name": "Greater Eternal Essence", "qty": 4 },
+      { "name": "Large Brilliant Shard", "qty": 2 },
+      { "name": "Maker's Spark", "qty": 1 }
+    ],
+    "source": { "kind": "world-drop", "detail": "Blueprint drops from Nanaya at the Shaper's Terrace" },
+    "effect": "Camp item: workstation some Enchanting formulas need; also gives the Enchanted Lute buff"
+  }
+]

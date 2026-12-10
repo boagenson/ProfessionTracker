@@ -1,6 +1,13 @@
 import Link from "next/link";
 import { ProfessionCard } from "@/components/ProfessionCard";
 import { hasGuide, professions } from "@/lib/data";
+import type { ProfessionType } from "@/lib/types";
+
+const groups: { type: ProfessionType; title: string }[] = [
+  { type: "crafting", title: "Crafting" },
+  { type: "gathering", title: "Gathering" },
+  { type: "secondary", title: "Secondary" },
+];
 
 const stats = [
   "600+ new recipes",
@@ -48,9 +55,20 @@ export default function HomePage() {
 
       <section>
         <h2 className="section-title text-xl font-semibold text-gold-400">All professions</h2>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {professions.map((p) => (
-            <ProfessionCard key={p.id} profession={p} guided={hasGuide(p.id)} />
+        <div className="space-y-8">
+          {groups.map((g) => (
+            <div key={g.type}>
+              <h3 className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-ink-muted">
+                {g.title}
+              </h3>
+              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {professions
+                  .filter((p) => p.type === g.type)
+                  .map((p) => (
+                    <ProfessionCard key={p.id} profession={p} guided={hasGuide(p.id)} />
+                  ))}
+              </div>
+            </div>
           ))}
         </div>
       </section>

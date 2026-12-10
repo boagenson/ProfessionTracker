@@ -1,0 +1,146 @@
+{
+  "professionId": "alchemy",
+  "intro": "The cheapest trainer-and-vendor path to 300. Craft counts assume you don't have the Working Overtime Legacy talent — with it, yellow and green steps need fewer crafts. Once a recipe turns yellow you won't get a point every craft, so expect to make a few more or fewer than listed. Vials are sold by Alchemy and Trade Supplies vendors near most trainers. Pair Alchemy with Herbalism and you'll buy almost nothing but vials. In Forever, healing potions moved to First Aid, so they're not on this route.",
+  "steps": [
+    {
+      "kind": "craft",
+      "from": 1,
+      "to": 11,
+      "recipeId": "elixir-of-minor-force",
+      "crafts": 10,
+      "note": "Closest vial vendors: Algernon in Undercity (Horde), Narret Shadowgrove in Dolanaar (Alliance)."
+    },
+    {
+      "kind": "craft",
+      "from": 11,
+      "to": 56,
+      "recipeId": "elixir-of-minor-defense",
+      "crafts": 45
+    },
+    {
+      "kind": "milestone",
+      "at": 50,
+      "title": "Train Journeyman Alchemy",
+      "detail": "Needs skill 50 and character level 10. Without it you gain no skill past 75."
+    },
+    {
+      "kind": "craft",
+      "from": 56,
+      "to": 70,
+      "recipeId": "minor-mana-potion",
+      "crafts": 15
+    },
+    {
+      "kind": "craft",
+      "from": 70,
+      "to": 90,
+      "recipeId": "elixir-of-minor-fortitude",
+      "crafts": 23,
+      "alternatives": [
+        { "recipeId": "rage-potion", "crafts": 20, "note": "Orange all the way to 90, so fewer crafts — if you can get the limited-supply recipe." }
+      ]
+    },
+    {
+      "kind": "craft",
+      "from": 90,
+      "to": 120,
+      "recipeId": "elixir-of-wisdom",
+      "crafts": 30
+    },
+    {
+      "kind": "craft",
+      "from": 120,
+      "to": 130,
+      "recipeId": "lesser-mana-potion",
+      "crafts": 10,
+      "note": "It keeps giving points to 145, but Fire Oil from 130 is cheaper and the oil is needed next."
+    },
+    {
+      "kind": "milestone",
+      "at": 125,
+      "title": "Train Expert Alchemy",
+      "detail": "Needs skill 125 and character level 20. Train it before 150 — you gain no skill past 150 without it."
+    },
+    {
+      "kind": "craft",
+      "from": 130,
+      "to": 150,
+      "recipeId": "fire-oil",
+      "crafts": 20,
+      "note": "Keep 32 Fire Oil for the next step."
+    },
+    {
+      "kind": "craft",
+      "from": 150,
+      "to": 166,
+      "recipeId": "elixir-of-fire-power",
+      "crafts": 16
+    },
+    {
+      "kind": "craft",
+      "from": 166,
+      "to": 195,
+      "recipeId": "mana-potion",
+      "crafts": 35
+    },
+    {
+      "kind": "craft",
+      "from": 195,
+      "to": 225,
+      "recipeId": "nature-protection-potion",
+      "crafts": 36,
+      "note": "Buy the recipe from Alchemist Pestlezugg in Gadgetzan; if you're below level 35, buy it from Glyx Brewright in Booty Bay instead."
+    },
+    {
+      "kind": "milestone",
+      "at": 200,
+      "title": "Train Artisan Alchemy",
+      "detail": "Needs skill 200 and character level 35. Artisan trainers: Rogvar in Stonard, Swamp of Sorrows (Horde), Kylanna Windwhisper at Feathermoon Stronghold, Feralas (Alliance), or Master Mycologist Shurome at the Emerald Sanctuary, Felwood (both factions). Without it you gain no skill past 225."
+    },
+    {
+      "kind": "craft",
+      "from": 225,
+      "to": 235,
+      "recipeId": "nature-protection-potion",
+      "crafts": 31,
+      "note": "Green for the last 5 points but usually still the cheapest. Optional: Transmute: Iron to Gold and Transmute: Mithril to Truesilver from Pestlezugg each give a point per transmute (separate 1-hour cooldowns), and need a Philosopher's Stone."
+    },
+    {
+      "kind": "craft",
+      "from": 235,
+      "to": 240,
+      "recipeId": "elixir-of-greater-intellect",
+      "crafts": 5
+    },
+    {
+      "kind": "craft",
+      "from": 240,
+      "to": 250,
+      "recipeId": "elixir-of-greater-agility",
+      "crafts": 10
+    },
+    {
+      "kind": "craft",
+      "from": 250,
+      "to": 260,
+      "recipeId": "stonescale-oil",
+      "crafts": 47,
+      "note": "Keep every oil — the elixirs at 265 use 88 of them."
+    },
+    {
+      "kind": "craft",
+      "from": 260,
+      "to": 265,
+      "recipeId": "elixir-of-greater-agility",
+      "crafts": 9
+    },
+    {
+      "kind": "craft",
+      "from": 265,
+      "to": 300,
+      "recipeId": "elixir-of-greater-defense",
+      "crafts": 44,
+      "note": "Yellow from 280 — make a few more if you fall short. Transmute: Arcanite (Pestlezugg) unlocks at 275; it isn't needed for leveling but is worth learning."
+    }
+  ]
+}

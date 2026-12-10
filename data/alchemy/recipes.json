@@ -1,0 +1,241 @@
+[
+  {
+    "id": "elixir-of-minor-force",
+    "name": "Elixir of Minor Force",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 1,
+    "materials": [
+      { "name": "Silverleaf", "qty": 1, "note": "Herbalism, starting zones" },
+      { "name": "Empty Vial", "qty": 1, "note": "vendor-sold (Alchemy or Trade Supplies)" }
+    ],
+    "source": { "kind": "trainer", "detail": "Learned automatically with Alchemy" }
+  },
+  {
+    "id": "elixir-of-minor-defense",
+    "name": "Elixir of Minor Defense",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 1,
+    "materials": [
+      { "name": "Silverleaf", "qty": 1 },
+      { "name": "Peacebloom", "qty": 1, "note": "Herbalism, starting zones" },
+      { "name": "Empty Vial", "qty": 1 }
+    ],
+    "source": { "kind": "trainer", "detail": "Learned automatically with Alchemy" }
+  },
+  {
+    "id": "minor-mana-potion",
+    "name": "Minor Mana Potion",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 25,
+    "materials": [
+      { "name": "Mageroyal", "qty": 1 },
+      { "name": "Peacebloom", "qty": 1 },
+      { "name": "Empty Vial", "qty": 1 }
+    ],
+    "source": { "kind": "trainer", "detail": "Any Alchemy trainer" }
+  },
+  {
+    "id": "elixir-of-minor-fortitude",
+    "name": "Elixir of Minor Fortitude",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 50,
+    "materials": [
+      { "name": "Earthroot", "qty": 2 },
+      { "name": "Peacebloom", "qty": 1 },
+      { "name": "Empty Vial", "qty": 1 }
+    ],
+    "source": { "kind": "trainer", "detail": "Any Alchemy trainer" }
+  },
+  {
+    "id": "rage-potion",
+    "name": "Rage Potion",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 60,
+    "materials": [
+      { "name": "Sharp Claw", "qty": 1, "note": "drops from beasts" },
+      { "name": "Briarthorn", "qty": 1 },
+      { "name": "Empty Vial", "qty": 1 }
+    ],
+    "source": { "kind": "vendor", "detail": "Recipe sold by Hagrus (Orgrimmar, Horde), Ranik (Ratchet), and Xandar Goodbeard (Loch Modan, Alliance) — limited supply" }
+  },
+  {
+    "id": "elixir-of-wisdom",
+    "name": "Elixir of Wisdom",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 90,
+    "materials": [
+      { "name": "Mageroyal", "qty": 1 },
+      { "name": "Briarthorn", "qty": 2 },
+      { "name": "Empty Vial", "qty": 1 }
+    ],
+    "source": { "kind": "trainer", "detail": "Journeyman Alchemy trainers" }
+  },
+  {
+    "id": "lesser-mana-potion",
+    "name": "Lesser Mana Potion",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 120,
+    "materials": [
+      { "name": "Mageroyal", "qty": 1 },
+      { "name": "Stranglekelp", "qty": 1, "note": "grows underwater" },
+      { "name": "Empty Vial", "qty": 1 }
+    ],
+    "source": { "kind": "trainer", "detail": "Journeyman Alchemy trainers" }
+  },
+  {
+    "id": "fire-oil",
+    "name": "Fire Oil",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 130,
+    "produces": { "name": "Fire Oil", "qty": 2 },
+    "materials": [
+      { "name": "Firefin Snapper", "qty": 2, "note": "Fishing, or the auction house" },
+      { "name": "Empty Vial", "qty": 1 }
+    ],
+    "source": { "kind": "trainer", "detail": "Journeyman Alchemy trainers" },
+    "effect": "Each craft makes 2 Fire Oil"
+  },
+  {
+    "id": "elixir-of-fire-power",
+    "name": "Elixir of Fire Power",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 140,
+    "materials": [
+      { "name": "Fire Oil", "qty": 2 },
+      { "name": "Kingsblood", "qty": 1 },
+      { "name": "Leaded Vial", "qty": 1, "note": "vendor-sold (Alchemy Supplies)" }
+    ],
+    "source": { "kind": "trainer", "detail": "Expert Alchemy trainers" }
+  },
+  {
+    "id": "mana-potion",
+    "name": "Mana Potion",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 160,
+    "materials": [
+      { "name": "Stranglekelp", "qty": 1 },
+      { "name": "Kingsblood", "qty": 1 },
+      { "name": "Leaded Vial", "qty": 1 }
+    ],
+    "source": { "kind": "trainer", "detail": "Expert Alchemy trainers (Undercity, Darnassus, Felwood) — Journeyman trainers don't teach it" }
+  },
+  {
+    "id": "nature-protection-potion",
+    "name": "Nature Protection Potion",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 190,
+    "materials": [
+      { "name": "Liferoot", "qty": 1 },
+      { "name": "Stranglekelp", "qty": 1 },
+      { "name": "Leaded Vial", "qty": 1 }
+    ],
+    "source": { "kind": "vendor", "detail": "Recipe sold by Alchemist Pestlezugg (Gadgetzan, Tanaris), Glyx Brewright (Booty Bay), Logannas (Feathermoon Stronghold, Alliance), and Bronk (Camp Mojache, Horde)" },
+    "note": "Glyx Brewright's copy binds when picked up — buy it on your alchemist."
+  },
+  {
+    "id": "elixir-of-greater-intellect",
+    "name": "Elixir of Greater Intellect",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 235,
+    "materials": [
+      { "name": "Blindweed", "qty": 1 },
+      { "name": "Khadgar's Whisker", "qty": 1 },
+      { "name": "Crystal Vial", "qty": 1, "note": "vendor-sold (Alchemy Supplies)" }
+    ],
+    "source": { "kind": "trainer", "detail": "Artisan Alchemy trainers" }
+  },
+  {
+    "id": "elixir-of-greater-agility",
+    "name": "Elixir of Greater Agility",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 240,
+    "materials": [
+      { "name": "Sungrass", "qty": 1 },
+      { "name": "Goldthorn", "qty": 1 },
+      { "name": "Crystal Vial", "qty": 1 }
+    ],
+    "source": { "kind": "trainer", "detail": "Artisan Alchemy trainers" }
+  },
+  {
+    "id": "stonescale-oil",
+    "name": "Stonescale Oil",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 250,
+    "produces": { "name": "Stonescale Oil", "qty": 2 },
+    "materials": [
+      { "name": "Stonescale Eel", "qty": 1, "note": "Fishing, or the auction house" },
+      { "name": "Leaded Vial", "qty": 1 }
+    ],
+    "source": { "kind": "trainer", "detail": "Artisan Alchemy trainers" },
+    "effect": "Each craft makes 2 Stonescale Oil"
+  },
+  {
+    "id": "elixir-of-greater-defense",
+    "name": "Elixir of Greater Defense",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 265,
+    "materials": [
+      { "name": "Stonescale Oil", "qty": 2 },
+      { "name": "Sungrass", "qty": 1 },
+      { "name": "Crystal Vial", "qty": 1 }
+    ],
+    "source": { "kind": "vendor", "detail": "Taught by the recipe \"Elixir of Superior Defense\", sold by Kor'geld (Orgrimmar, Horde) and Soolie Berryfizz (Ironforge, Alliance)" },
+    "note": "The recipe's name doesn't match what it teaches — most likely a bug in Forever."
+  },
+  {
+    "id": "mana-well",
+    "name": "Mana Well",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 20,
+    "materials": [
+      { "name": "Peacebloom", "qty": 1 },
+      { "name": "Empty Vial", "qty": 1 }
+    ],
+    "source": { "kind": "trainer", "detail": "Any Alchemy trainer at skill 20, or the Camping 101: Alchemy quest in starting zones" },
+    "effect": "Camp item: mana regeneration buff like Blessing of Wisdom (doesn't stack with it)"
+  },
+  {
+    "id": "fermenter",
+    "name": "Fermenter",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 140,
+    "materials": [
+      { "name": "Leaded Vial", "qty": 1 },
+      { "name": "Kingsblood", "qty": 1 },
+      { "name": "Swiftthistle", "qty": 1 }
+    ],
+    "source": { "kind": "world-drop", "detail": "Blueprint drops from Rath'mael in the Ruins of Lordaeron" },
+    "effect": "Camp item: workstation some Alchemy reagents and recipes need; also gives the Mana Well buff"
+  },
+  {
+    "id": "alchemy-laboratory",
+    "name": "Alchemy Laboratory",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 300,
+    "materials": [
+      { "name": "Dreamfoil", "qty": 2 },
+      { "name": "Lich's Index Finger", "qty": 1 },
+      { "name": "Crystal Vial", "qty": 1 }
+    ],
+    "source": { "kind": "dungeon-boss", "detail": "Blueprint drops from Ras Frostwhisper, Scholomance" },
+    "effect": "Camp item: workstation some Alchemy recipes need; also gives the Mana Well buff"
+  }
+]

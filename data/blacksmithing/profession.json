@@ -1,0 +1,60 @@
+{
+  "id": "blacksmithing",
+  "name": "Blacksmithing",
+  "type": "crafting",
+  "overview": [
+    "Blacksmithing turns metal bars and stone into plate and mail armor, weapons, sharpening and weight stones, and the rods enchanters need. It pairs naturally with Mining — the route uses a lot of stone and bars, and miners at 165 can smelt their own Steel.",
+    "The route below sticks to trainer recipes and Derotain Mudsipper's Imperial Plate quests, so it works without any auction-house plans. Where a plan you can buy makes a stretch cheaper (Mithril Spurs, Thorium Leggings, the Radiant set), the step notes say so.",
+    "WoW: Forever added a lot of new plate and mail sets, camp items (Sharpening Wheel, Anvil, Master Forge), and new world-drop plans like the bind-on-pickup Blessed Plate set."
+  ],
+  "foreverNotes": [
+    "Camp items placed next to a campfire: Sharpening Wheel (skill 20, trainer or the Camping 101: Blacksmithing quest), Anvil (140, blueprint from Gilnid in The Deadmines), and Master Forge (300, blueprint from Golem Lord Argelmach in Blackrock Depths). All three give a Strength buff like Strength of Earth Totem.",
+    "Apprentice Blacksmithing has no level requirement. Journeyman needs character level 10, Expert level 20, and Artisan level 35.",
+    "Only Brikk Keencraft in Booty Bay teaches Artisan Blacksmithing, for both factions. The Orgrimmar and Ironforge trainers don't teach every Artisan recipe.",
+    "Expert recipes such as Green Iron Bracers come only from the Expert trainers, Saru Steelfury (Orgrimmar) and Bengus Deepforge (Ironforge).",
+    "Blessed Plate plans (Pauldrons, Boots, Gauntlet, Bracers, Leggings, Belt, Helm, Chest — skill 240 to 280) are bind-on-pickup world drops, about a 2% drop rate each, from mobs in Azshara, Searing Gorge, Felwood, Winterspring, the Eastern and Western Plaguelands, and Mount Hyjal. They're new in Forever; worth crafting and selling if you find one.",
+    "At skill 200 and character level 40 you can specialize in Armorsmithing or Weaponsmithing. It's optional and can be done later. Specialization trainers: Grumnus Steelshaper and Ironus Coldsteel (The Great Forge, Ironforge), Okothos Ironrager and Borgosh Corebender (Valley of Honor, Orgrimmar).",
+    "Every capital has a Blacksmithing trainer except Darnassus. Zephras Isle has trainers in Valanaar and Shen'dar Village."
+  ],
+  "tiers": [
+    { "rank": "Apprentice", "skillRange": [1, 75], "unlock": "Learn from any Blacksmithing trainer. No level requirement. Buy a Blacksmith Hammer too — most recipes need it." },
+    { "rank": "Journeyman", "skillRange": [75, 150], "unlock": "Train at skill 50 and character level 10." },
+    { "rank": "Expert", "skillRange": [150, 225], "unlock": "Train at skill 125 and character level 20, from Saru Steelfury (Orgrimmar), Bengus Deepforge (Ironforge), or Alard Schmied (Dalaran)." },
+    { "rank": "Artisan", "skillRange": [225, 300], "unlock": "Train at skill 200 and character level 35, from Brikk Keencraft in Booty Bay (both factions)." }
+  ],
+  "trainers": {
+    "alliance": [
+      { "name": "Brikk Keencraft", "location": "Booty Bay, Stranglethorn Vale — behind the shops: head toward the cave out of town, take the right-hand trail, and he's in the house at the end (Artisan — up to 300; both factions)" },
+      { "name": "Bengus Deepforge", "location": "The Great Forge, Ironforge — center of the forge (Expert — up to 225)" },
+      { "name": "Alard Schmied", "location": "Violet Plates and Framing, Dalaran, Alterac Mountains (up to Expert)" },
+      { "name": "Rotgath Stonebeard", "location": "The Great Forge, Ironforge — center of the forge (Journeyman — up to 150)" },
+      { "name": "Therum Deepforge", "location": "Dwarven District, Stormwind City (Journeyman — up to 150)" },
+      { "name": "Clarise Gnarltree", "location": "Darkshire, Duskwood (Journeyman — up to 150)" },
+      { "name": "Groum Stonebeard", "location": "The Great Forge, Ironforge — center of the forge (Apprentice — up to 75)" },
+      { "name": "Dane Lindgren", "location": "Dwarven District, Stormwind City (Apprentice — up to 75)" },
+      { "name": "Delfrum Flintbeard", "location": "Auberdine, Darkshore — outside near the forge in the north of town (Apprentice — up to 75; closest to Teldrassil)" },
+      { "name": "Tognus Flintfire", "location": "Kharanos, Dun Morogh — across from the Thunderbrew Distillery (Apprentice — up to 75)" },
+      { "name": "Smith Argus", "location": "Goldshire, Elwynn Forest — across from the inn (Apprentice — up to 75)" },
+      { "name": "Alphonse Dumas", "location": "Farholde Keep, Riverglades (Apprentice — up to 75)" },
+      { "name": "Daeann Steelwind", "location": "Valanaar, Zephras Isle (up to Journeyman)" },
+      { "name": "Aedi Thriceforged", "location": "Shen'dar Village, Zephras Isle (Apprentice — up to 75)" }
+    ],
+    "horde": [
+      { "name": "Brikk Keencraft", "location": "Booty Bay, Stranglethorn Vale — behind the shops: head toward the cave out of town, take the right-hand trail, and he's in the house at the end (Artisan — up to 300; both factions)" },
+      { "name": "Saru Steelfury", "location": "Burning Anvil, Valley of Honor, Orgrimmar (Expert — up to 225)" },
+      { "name": "Snarl", "location": "Outside the Burning Anvil, Valley of Honor, Orgrimmar (Journeyman — up to 150)" },
+      { "name": "Karn Stonehoof", "location": "Karn's Smithy, lower rise, Thunder Bluff (Journeyman — up to 150)" },
+      { "name": "James Van Brunt", "location": "War Quarter, Undercity (Journeyman — up to 150)" },
+      { "name": "Traugh", "location": "The Crossroads, The Barrens (Journeyman — up to 150)" },
+      { "name": "Angus Hammerhand", "location": "Bandarion Keep, Tirisfal Glades — outside, left of the keep's front (up to Journeyman). Nobody nearby sells a Blacksmith Hammer: buy one first from Walter Mason (Deathknell) or Abigail Shiel (Brill)." },
+      { "name": "Ug'thok", "location": "Valley of Honor, Orgrimmar (Apprentice — up to 75)" },
+      { "name": "Thrag Stonehoof", "location": "Karn's Smithy, lower rise, Thunder Bluff (Apprentice — up to 75; closest to Mulgore)" },
+      { "name": "Basil Frye", "location": "War Quarter, Undercity (Apprentice — up to 75)" },
+      { "name": "Dwukk", "location": "Razor Hill, Durotar — near the forge in the north-west corner (Apprentice — up to 75)" },
+      { "name": "Gur'dok", "location": "Rog'mar, Riverglades (Apprentice — up to 75)" },
+      { "name": "Guillaume Sorouy", "location": "The Sepulcher, Silverpine Forest — inside the crypt, down the stairs (Apprentice — up to 75)" },
+      { "name": "Daeann Steelwind", "location": "Valanaar, Zephras Isle (up to Journeyman)" },
+      { "name": "Aedi Thriceforged", "location": "Shen'dar Village, Zephras Isle (Apprentice — up to 75)" }
+    ]
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "professionId": "tailoring",
+  "intro": "The cheapest trainer-and-vendor path to 300. Craft counts assume you don't have the Working Overtime Legacy talent — with it, yellow and green steps need a few fewer crafts. Once a recipe turns yellow you won't get a point every craft, so expect to make a few more or fewer than listed. Keep every bolt you weave: the later steps use them, and the shopping list already counts the extra bolts you'll need. Thread and dye are vendor-sold at the Tailoring Supplies vendor near most trainers (Shift-click to buy up to 20 at a time).",
+  "steps": [
+    {
+      "kind": "craft",
+      "from": 1,
+      "to": 30,
+      "recipeId": "bolt-of-linen-cloth",
+      "crafts": 30,
+      "note": "Keep the bolts — the belts use them."
+    },
+    {
+      "kind": "craft",
+      "from": 30,
+      "to": 55,
+      "recipeId": "linen-belt",
+      "crafts": 28,
+      "note": "Horde in Tirisfal: there's no supply vendor by the trainer — buy Coarse Thread from Abigail Shiel in Brill."
+    },
+    {
+      "kind": "milestone",
+      "at": 50,
+      "title": "Train Journeyman Tailoring",
+      "detail": "Needs skill 50 and character level 10. Without it you gain no skill past 75."
+    },
+    {
+      "kind": "craft",
+      "from": 55,
+      "to": 80,
+      "recipeId": "bolt-of-woolen-cloth",
+      "crafts": 37,
+      "note": "Keep the bolts for the capes and shoulders."
+    },
+    {
+      "kind": "craft",
+      "from": 80,
+      "to": 95,
+      "recipeId": "woolen-cape",
+      "crafts": 22,
+      "note": "If the bolts already took you past 80, just make capes until 95."
+    },
+    {
+      "kind": "craft",
+      "from": 95,
+      "to": 100,
+      "recipeId": "double-stitched-woolen-shoulders",
+      "crafts": 5
+    },
+    {
+      "kind": "craft",
+      "from": 100,
+      "to": 120,
+      "recipeId": "bolt-of-silk-cloth",
+      "crafts": 55,
+      "note": "You need 203 Bolts of Silk Cloth in total up to 185, so you can weave all of them now — the first 55 are the ones that give points."
+    },
+    {
+      "kind": "craft",
+      "from": 120,
+      "to": 125,
+      "recipeId": "azure-silk-hood",
+      "crafts": 5
+    },
+    {
+      "kind": "milestone",
+      "at": 125,
+      "title": "Train Expert Tailoring",
+      "detail": "Needs skill 125 and character level 20. Expert trainers: Georgio Bolero (Stormwind) or Josef Gregorian (Undercity). Train it before 150 — you gain no skill past 150 without it, and Bolt of Mageweave at 140 is only taught by Expert trainers."
+    },
+    {
+      "kind": "craft",
+      "from": 125,
+      "to": 140,
+      "recipeId": "small-silk-pack",
+      "crafts": 15
+    },
+    {
+      "kind": "craft",
+      "from": 140,
+      "to": 150,
+      "recipeId": "bolt-of-mageweave",
+      "crafts": 23,
+      "note": "You need 144 Bolts of Mageweave in total up to 225, so you can weave all of them now."
+    },
+    {
+      "kind": "craft",
+      "from": 150,
+      "to": 171,
+      "recipeId": "crimson-silk-vest",
+      "crafts": 21,
+      "alternatives": [
+        {
+          "recipeId": "azure-silk-cloak",
+          "crafts": 26,
+          "note": "Cheaper, but you have to travel for the pattern — only worth it if you're high enough level or passing by anyway."
+        }
+      ]
+    },
+    {
+      "kind": "craft",
+      "from": 171,
+      "to": 185,
+      "recipeId": "crimson-silk-pantaloons",
+      "crafts": 16
+    },
+    {
+      "kind": "craft",
+      "from": 185,
+      "to": 200,
+      "recipeId": "black-mageweave-leggings",
+      "crafts": 22,
+      "note": "Yellow the whole way — if you don't reach 200, make a few more."
+    },
+    {
+      "kind": "milestone",
+      "at": 200,
+      "title": "Train Artisan Tailoring",
+      "detail": "Needs skill 200 and character level 35. Only two trainers teach it: Daryl Stack in Tarren Mill, Hillsbrad Foothills (Horde) and Timothy Worthington on Theramore Isle, Dustwallow Marsh (Alliance). They're also the only ones who teach Black Mageweave Shoulders, the next step. Alliance: buy Rune Thread before you go — it isn't sold in Theramore."
+    },
+    {
+      "kind": "craft",
+      "from": 200,
+      "to": 205,
+      "recipeId": "black-mageweave-shoulders",
+      "crafts": 5
+    },
+    {
+      "kind": "craft",
+      "from": 205,
+      "to": 215,
+      "recipeId": "bolt-of-runecloth",
+      "crafts": 23,
+      "note": "You need 311 Bolts of Runecloth in total up to 280 (717 to 300), so weave as many as you can now."
+    },
+    {
+      "kind": "craft",
+      "from": 215,
+      "to": 225,
+      "recipeId": "red-mageweave-bag",
+      "crafts": 17,
+      "note": "Yellow the whole way — if you don't reach 225, start the Runecloth Belts early. The bags are worth keeping, selling, or gifting.",
+      "alternatives": [
+        { "recipeId": "runecloth-belt", "crafts": 10, "note": "If you don't want the bags." }
+      ]
+    },
+    {
+      "kind": "craft",
+      "from": 225,
+      "to": 240,
+      "recipeId": "runecloth-belt",
+      "crafts": 24
+    },
+    {
+      "kind": "milestone",
+      "at": 230,
+      "title": "Buy patterns from Qia in Winterspring",
+      "detail": "Buy Pattern: Runecloth Gloves (needed at 240) and Pattern: Mooncloth. Mooncloth unlocks at 230: 2 Felcloth makes 1 Mooncloth at a Moonwell, on a roughly 4-day cooldown — start it early, it's a steady gold-maker."
+    },
+    {
+      "kind": "craft",
+      "from": 240,
+      "to": 250,
+      "recipeId": "runecloth-gloves",
+      "crafts": 11,
+      "alternatives": [
+        { "recipeId": "brightcloth-cloak", "crafts": 11, "note": "If the Brightcloth Cloak pattern is cheap on your auction house." }
+      ]
+    },
+    {
+      "kind": "craft",
+      "from": 250,
+      "to": 280,
+      "recipeId": "runecloth-cuffs",
+      "crafts": 39,
+      "note": "Can't get the Cuffs pattern? Buy Pattern: Runecloth Shoulders instead and make 19 Runecloth Gloves to 260, then 21 Runecloth Shoulders to 280 — a little more expensive."
+    },
+    {
+      "kind": "craft",
+      "from": 280,
+      "to": 300,
+      "recipeId": "runecloth-shoulders",
+      "crafts": 58,
+      "note": "Green from 280 — at 290 Shoulders give a point about half the time, Cuffs only about 1 in 6. From 285, the Loom patterns from Mishta in Silithus (Venomspew or Swarmtender's gloves, cord, and footpads; Cenarion Circle Friendly/Honored) also give points, but each craft needs a Loom placed at your camp.",
+      "alternatives": [
+        { "recipeId": "wizardweave-turban", "crafts": 58, "note": "If you find the rare pattern on the auction house." }
+      ]
+    }
+  ]
+}

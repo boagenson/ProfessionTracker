@@ -1,0 +1,54 @@
+{
+  "id": "engineering",
+  "name": "Engineering",
+  "type": "crafting",
+  "overview": [
+    "Engineering builds bombs, gadgets, scopes, ammunition, goggles, and trinkets nobody else can make. It pairs naturally with Mining — the whole route runs on stone and bars.",
+    "The route below sticks to trainer recipes plus one vendor schematic and one auction-house schematic. Nearly every early craft is a part for a later one (powders, bolts, contacts, cores, casings, triggers), so the shopping list nets those out for you.",
+    "WoW: Forever added a lot to Engineering: SAF-T and EZ-Thro gadgets, satchels of bombs, new goggles and belts, rocket clusters, field transporters, and camp items — the Reagent Bot, Repair Bot, and Anarchist's Workbench."
+  ],
+  "foreverNotes": [
+    "Camp items placed next to a campfire: Reagent Bot (skill 20, trainer or the Camping 101: Engineering quest), Repair Bot (140, blueprint from Sneed in The Deadmines), and Anarchist's Workbench (300, blueprint from Ezra Grimm in Stratholme). Unlike other professions' camp items, they give no buff — the bots are vendors and repairers, the Workbench is a crafting station.",
+    "Gnomes no longer get a +15 Engineering bonus.",
+    "Apprentice Engineering has no level requirement. Journeyman needs character level 10, Expert level 20, and Artisan level 35.",
+    "At skill 200 and character level 30 you can choose Gnomish or Goblin Engineering. Some items need a specific specialization to use; most specialization recipes can be used by both. Gnomish trainers: Tinkmaster Overspark (Tinker Town, Ironforge) and Oglethorpe Obnoticus (Booty Bay). Goblin trainers: Nixx Sprocketspring (Gadgetzan), Vazario Linkgrease (Ratchet), and Melbin Powderfuse (Powderfuse Port, Riverglades).",
+    "Schematic: Thorium Tube now binds when picked up.",
+    "There are no Engineering trainers in Thunder Bluff, Darnassus, Elwynn Forest, Teldrassil, or Tirisfal Glades."
+  ],
+  "tiers": [
+    { "rank": "Apprentice", "skillRange": [1, 75], "unlock": "Learn from any Engineering trainer. No level requirement." },
+    { "rank": "Journeyman", "skillRange": [75, 150], "unlock": "Train at skill 50 and character level 10." },
+    { "rank": "Expert", "skillRange": [150, 225], "unlock": "Train at skill 125 and character level 20, from Roxxik (Orgrimmar), Springspindle Fizzlegear (Ironforge), or Kaylaena Springwhisper (Mount Hyjal)." },
+    { "rank": "Artisan", "skillRange": [225, 300], "unlock": "Train at skill 200 and character level 35, from Buzzek Bracketswing (Gadgetzan) or Kaylaena Springwhisper (Mount Hyjal)." }
+  ],
+  "trainers": {
+    "alliance": [
+      { "name": "Buzzek Bracketswing", "location": "Gadgetzan, Tanaris — right outside the inn on the left, by the mailbox (Artisan — up to 300)" },
+      { "name": "Kaylaena Springwhisper", "location": "Mount Hyjal (all ranks)" },
+      { "name": "Springspindle Fizzlegear", "location": "Springspindle's Gadgets, Tinker Town, Ironforge (Expert — up to 225)" },
+      { "name": "Trixie Quikswitch", "location": "Springspindle's Gadgets, Tinker Town, Ironforge (Journeyman — up to 150)" },
+      { "name": "Lilliam Sparkspindle", "location": "Dwarven District, Stormwind City — towards the back (Journeyman — up to 150)" },
+      { "name": "Finbus Geargrind", "location": "Darkshire, Duskwood (Journeyman — up to 150)" },
+      { "name": "Jemma Quikswitch", "location": "Springspindle's Gadgets, Tinker Town, Ironforge (Apprentice — up to 75)" },
+      { "name": "Sprite Jumpsprocket", "location": "Dwarven District, Stormwind City — towards the back (Apprentice — up to 75)" },
+      { "name": "Jenna Lemkenilli", "location": "Auberdine, Darkshore — outside near the forge in the north of town (Apprentice — up to 75)" },
+      { "name": "Bronk Guzzlegear", "location": "Steelgrill's Depot, Dun Morogh — downstairs, north-east of Kharanos (Apprentice — up to 75)" },
+      { "name": "Deek Fizzlebizz", "location": "Stonewrought Dam, Loch Modan (Apprentice — up to 75)" },
+      { "name": "Tinkerwiz", "location": "Ratchet, The Barrens — small hut behind the bank (Apprentice — up to 75)" },
+      { "name": "Strange Hermit", "location": "Shadowgale Forest, Zephras Isle — talk to him briefly each visit to open training (Apprentice — up to 75)" }
+    ],
+    "horde": [
+      { "name": "Buzzek Bracketswing", "location": "Gadgetzan, Tanaris — right outside the inn on the left, by the mailbox (Artisan — up to 300)" },
+      { "name": "Kaylaena Springwhisper", "location": "Mount Hyjal (all ranks)" },
+      { "name": "Roxxik", "location": "Valley of Honor, Orgrimmar (Expert — up to 225)" },
+      { "name": "Nogg", "location": "Valley of Honor, Orgrimmar (Journeyman — up to 150)" },
+      { "name": "Franklin Lloyd", "location": "Rogues' Quarter, Undercity (Journeyman — up to 150)" },
+      { "name": "Thund", "location": "Valley of Honor, Orgrimmar (Apprentice — up to 75)" },
+      { "name": "Graham Van Talen", "location": "Rogues' Quarter, Undercity (Apprentice — up to 75)" },
+      { "name": "Mukdrak", "location": "Razor Hill, Durotar — near the forge by the road to Orgrimmar (Apprentice — up to 75)" },
+      { "name": "Twizwick Sprocketgrind", "location": "A plateau in Mulgore reached only through the Venture Co. Mine (level 8–9 mobs) — no anvil or hammer vendor nearby; Thund in Orgrimmar is easier (Apprentice — up to 75)" },
+      { "name": "Tinkerwiz", "location": "Ratchet, The Barrens — small hut behind the bank (Apprentice — up to 75)" },
+      { "name": "Strange Hermit", "location": "Shadowgale Forest, Zephras Isle — talk to him briefly each visit to open training (Apprentice — up to 75)" }
+    ]
+  }
+}

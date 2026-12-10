@@ -1,0 +1,98 @@
+{
+  "professionId": "fishing",
+  "intro": "Fishing levels by catching fish — every catch can give a point, no matter where you fish. Each zone has a minimum skill to cast and a skill at which you stop getting empty casts; until you reach that, a lure on your pole helps a lot. Fishing costs only a pole and some lures, and its catch feeds Cooking — the two level well together.",
+  "steps": [
+    {
+      "kind": "gather",
+      "from": 1,
+      "to": 75,
+      "what": "Fish in your starting zone",
+      "nodes": "Water you can cast in from skill 1; no more empty casts from 25",
+      "zones": [
+        {
+          "name": "Durotar · Mulgore · Tirisfal Glades",
+          "note": "Horde"
+        },
+        {
+          "name": "Elwynn Forest · Dun Morogh · Teldrassil",
+          "note": "Alliance"
+        },
+        {
+          "name": "Zephras Isle",
+          "note": "both factions"
+        }
+      ],
+      "note": "Buy a Fishing Pole and Shiny Baubles from a Fishing or Trade Supplies vendor — capitals have one next to the trainer. Every fish you catch can give skill, wherever you fish. Pools (Floating Debris) only last a few casts."
+    },
+    {
+      "kind": "milestone",
+      "at": 50,
+      "title": "Train Journeyman Fishing",
+      "detail": "At any Fishing trainer, once you reach skill 50 and character level 10 (Warcraft Tavern lists no level requirement)."
+    },
+    {
+      "kind": "gather",
+      "from": 75,
+      "to": 150,
+      "what": "Fish in a capital city",
+      "nodes": "Same easy water as 1–75; fish get away less with a lure",
+      "zones": [
+        {
+          "name": "Orgrimmar · Undercity · Thunder Bluff",
+          "note": "Horde"
+        },
+        {
+          "name": "Stormwind City · Darnassus",
+          "note": "Alliance"
+        },
+        {
+          "name": "The Barrens · Silverpine Forest · Darkshore · Loch Modan · Westfall · Ironforge",
+          "note": "also fine"
+        }
+      ],
+      "note": "If fish keep getting away, buy Nightcrawlers from a Fishing Supplies vendor."
+    },
+    {
+      "kind": "milestone",
+      "at": 125,
+      "title": "Learn Expert Fishing",
+      "detail": "No trainer teaches it: buy the book Expert Fishing - The Bass and You (1 gold) from Old Man Heming at the very bottom of Booty Bay, Stranglethorn Vale, near a fishing sign — or from the auction house. Needs skill 125 and character level 20. Stock up on his Bright Baubles while you're there."
+    },
+    {
+      "kind": "gather",
+      "from": 150,
+      "to": 225,
+      "what": "Fish in Dustwallow Marsh with Bright Baubles",
+      "nodes": "Zones you can cast in from 126; no more empty casts from 225",
+      "zones": [
+        {
+          "name": "Dustwallow Marsh",
+          "note": "recommended — the Artisan quest starts here"
+        },
+        {
+          "name": "Alterac Mountains · Arathi Highlands · Desolace · Stranglethorn Vale · Swamp of Sorrows · Thousand Needles",
+          "note": "alternatives"
+        }
+      ]
+    },
+    {
+      "kind": "milestone",
+      "at": 225,
+      "title": "Artisan Fishing: Nat Pagle, Angler Extreme",
+      "detail": "Needs skill 225 and character level 35. Nat Pagle is on a small island in Tidefury Cove, Dustwallow Marsh, south-west of Theramore. Catch and turn in one of each: Savage Coast Blue Sailfin (Stranglethorn Vale's west coast — move if you only catch trout and catfish), Sar'theris Striker (Desolace coast), Misty Reed Mahi Mahi (Misty Reed Strand, Swamp of Sorrows — you can fish from the small islands), and Feralas Ahi (Verdantis River just west of the main road bridge, Feralas — needs a lure). You gain no skill past 225 until it's done."
+    },
+    {
+      "kind": "gather",
+      "from": 225,
+      "to": 300,
+      "what": "Fish high-level zones with Bright Baubles",
+      "nodes": "Zones you can cast in from 201; no more empty casts from 300",
+      "zones": [
+        {
+          "name": "Felwood · Feralas · The Hinterlands · Tanaris · Un'Goro Crater · Western Plaguelands"
+        }
+      ],
+      "note": "Keep a Bright Bauble on your pole, or many fish get away."
+    }
+  ]
+}

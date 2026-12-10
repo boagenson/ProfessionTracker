@@ -1,72 +1,147 @@
 /**
- * Core data model for the WoW: Forever Profession Planner.
- * All money values are copper integers (1g = 100s = 10000c).
+ * Data model for the WoW: Forever profession guides.
+ * Everything a guide page renders comes from JSON files shaped like this —
+ * see SCHEMAS.md for the documented schemas with examples.
  */
 
-export type ProfessionKind = "crafting" | "gathering";
-export type ProfessionTier = "primary" | "secondary";
+/** Gathering professions collect, crafting professions make, secondary ones are free for everyone. */
+export type ProfessionType = "gathering" | "crafting" | "secondary";
 
-export interface Profession {
+/** One entry in data/professions.json — the site-wide profession registry. */
+export interface ProfessionSummary {
   id: string;
   name: string;
-  kind: ProfessionKind;
-  tier: ProfessionTier;
-  /** Only enabled professions are plannable; the rest show as "coming soon". */
-  enabled: boolean;
+  type: ProfessionType;
+  /** One-liner for the home-page card. */
+  summary: string;
 }
 
-export type ItemSource = "vendor" | "gathered" | "crafted" | "drop";
+export interface Trainer {
+  name: string;
+  location: string;
+}
 
-export interface Item {
+export interface SkillTier {
+  rank: string;
+  /** [min, max] skill covered by this rank. */
+  skillRange: [number, number];
+  /** How the rank is unlocked (trainer, book, quest…). */
+  unlock: string;
+}
+
+/** data/<profession>/profession.json — metadata for one guided profession. */
+export interface ProfessionDetail {
   id: string;
   name: string;
-  source: ItemSource;
-  /** Price at a vendor, in copper. Only for vendor-sold items. */
-  vendorPriceCopper?: number;
+  type: ProfessionType;
+  overview: string[];
+  /** What WoW: Forever changed for this profession. */
+  foreverNotes: string[];
+  tiers: SkillTier[];
+  trainers: {
+    alliance: Trainer[];
+    horde: Trainer[];
+  };
 }
 
-export type RecipeLearnKind = "trainer" | "vendor" | "drop" | "blueprint" | "campsite";
-
-export interface RecipeMaterial {
-  itemId: string;
+export interface Material {
+  name: string;
   qty: number;
+  /** Where to get it, for display in material lists. */
+  note?: string;
 }
 
+export type RecipeSourceKind =
+  | "trainer"
+  | "vendor"
+  | "world-drop"
+  | "dungeon-boss"
+  | "quest";
+
+/**
+ * Skill levels at which the recipe's difficulty color changes.
+ * orange: first craftable (guaranteed skill-up), yellow/green: falling
+ * skill-up chance, gray: no skill-ups at or above this value.
+ */
+export interface Thresholds {
+  orange: number;
+  yellow: number;
+  green: number;
+  gray: number;
+}
+
+/** One entry in data/<profession>/recipes.json. */
 export interface Recipe {
   id: string;
-  professionId: string;
   name: string;
-  outputItemId: string;
-  outputQty: number;
-  materials: RecipeMaterial[];
-  /** Skill at which the recipe can first be crafted (= start of orange). */
-  skillRequired: number;
-  /** Colour thresholds. Orange below yellow; grey at `grey` and above. */
-  thresholds: {
-    yellow: number;
-    green: number;
-    grey: number;
-  };
-  learnedFrom: {
-    kind: RecipeLearnKind;
-    /** Free text: which trainer/vendor/boss, for display and verification. */
-    detail?: string;
-    /** Cost to learn (vendor recipe price, training fee), in copper. */
-    costCopper?: number;
-  };
-  /** False until someone has checked every field in-game in WoW: Forever. */
+  /** Added by WoW: Forever (not in Classic) — rendered with a badge. */
+  newInForever: boolean;
+  /** False until every field has been checked in game on Forever 1.60. */
   verified: boolean;
-  sourceNote: string;
+  skillLearned: number;
+  /** Omitted when not yet documented. */
+  thresholds?: Thresholds;
+  /** Empty array = materials not yet documented (only valid when verified is false). */
+  materials: Material[];
+  source: {
+    kind: RecipeSourceKind;
+    detail?: string;
+    cost?: string;
+  };
+  /** Buff / use text, e.g. "Well fed: +20 Stamina". */
+  effect?: string;
+  note?: string;
 }
 
-/** Rank training gates: skill cannot pass these values without training. */
-export const RANK_GATES = [
-  { atSkill: 75, rank: "Journeyman" },
-  { atSkill: 150, rank: "Expert" },
-  { atSkill: 225, rank: "Artisan" },
-] as const;
+/** "From skill X to Y, craft N of [recipe]" — one row of the leveling route. */
+export interface CraftStep {
+  kind: "craft";
+  from: number;
+  to: number;
+  recipeId: string;
+  crafts: number;
+  note?: string;
+  /** Ruleset-specific advice (the spec's per-step Hardcore note). */
+  hardcoreNote?: string;
+  /** Each alternative replaces the whole step. Excluded from the shopping list. */
+  alternatives?: { recipeId: string; crafts: number; note?: string }[];
+}
+
+/** A non-craft waypoint: train a rank, buy a book, do a quest. */
+export interface MilestoneStep {
+  kind: "milestone";
+  at: number;
+  title: string;
+  detail: string;
+  /** Hand-in items etc. — these DO count toward the shopping list. */
+  materials?: Material[];
+  hardcoreNote?: string;
+}
+
+export type RouteStep = CraftStep | MilestoneStep;
+
+/** data/<profession>/route.json. */
+export interface LevelingRoute {
+  professionId: string;
+  intro?: string;
+  steps: RouteStep[];
+}
+
+/** Everything the guide template needs for one profession. */
+export interface GuideData {
+  profession: ProfessionDetail;
+  recipes: Recipe[];
+  route: LevelingRoute;
+}
 
 export const SKILL_CAP = 300;
 
-/** User-set prices in copper, keyed by item id. Overrides vendor prices. */
-export type PriceMap = Record<string, number>;
+export type SkillColor = "orange" | "yellow" | "green" | "gray";
+
+/** Difficulty color of a recipe at a given skill level. */
+export function skillColorAt(t: Thresholds, skill: number): SkillColor {
+  if (skill >= t.gray) return "gray";
+  if (skill >= t.green) return "green";
+  if (skill >= t.yellow) return "yellow";
+  return "orange";
+}

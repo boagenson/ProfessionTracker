@@ -1,0 +1,46 @@
+{
+  "id": "cooking",
+  "name": "Cooking",
+  "type": "secondary",
+  "overview": [
+    "Cooking is a secondary profession in WoW: Forever — it does not use one of your two profession slots, so every character can (and should) learn it. Forever reworked crafted food: cooked meals now grant an experience buff on top of their health regen, and higher-end dishes carry 'well fed' stat bonuses, which makes Cooking genuinely worth leveling while you quest instead of a vanity skill.",
+    "This route is the cheapest reliable path from 1 to 300. It leans on fish because raw fish are a single-ingredient material you can catch yourself with Fishing or buy in bulk cheaply off the auction house. Pair Cooking with Fishing and the whole route costs little more than a few recipes and vendor spices.",
+    "Forever also ties Cooking to the new camping system: campfires are now craftable items (Campfire Kits) that you learn alongside Cooking and place straight from your bags, so you can stock up before heading out."
+  ],
+  "foreverNotes": [
+    "Cooked food grants an experience buff while leveling (exact numbers not yet documented — see the data notes in the About page).",
+    "Campfires are items now: the Basic Campfire Kit is learned automatically with Cooking and crafted from Simple Wood. Higher-rank kits drop in dungeons.",
+    "Artisan Cooking (needed past skill 225) comes from the Clamlette Surprise quest in Gadgetzan, not a trainer.",
+    "Expert Cooking (needed past skill 150) comes from the Expert Cookbook, a purchasable item usable at skill 125.",
+    "Zephyr's Isle, the new Forever zone, has Cooking trainers and campfire vendors for both factions.",
+    "600+ new recipes landed across professions in Forever; Cooking's additions include teas, smoothies, and feasts, several of them from specific dungeon bosses."
+  ],
+  "tiers": [
+    { "rank": "Apprentice", "skillRange": [1, 75], "unlock": "Learn from any Cooking trainer." },
+    { "rank": "Journeyman", "skillRange": [75, 150], "unlock": "Train at any Cooking trainer once you reach skill 50. Do it before 75 or you will stop gaining skill points." },
+    { "rank": "Expert", "skillRange": [150, 225], "unlock": "Buy the Expert Cookbook (usable at skill 125, costs about 1 gold) — Horde: Wulan in Shadowprey Village, Desolace; Alliance: Shandrina at Mystral Lake, Ashenvale. Check the auction house first; it is often listed." },
+    { "rank": "Artisan", "skillRange": [225, 300], "unlock": "Complete the quest Clamlette Surprise from Dirge Quikcleave in Gadgetzan, Tanaris (requires character level 35 and Cooking 225). Bring 12 Giant Egg, 10 Zesty Clam Meat, and 20 Alterac Swiss." }
+  ],
+  "trainers": {
+    "alliance": [
+      { "name": "Stephen Ryback", "location": "Stormwind City" },
+      { "name": "Daryl Riknussun", "location": "Ironforge" },
+      { "name": "Alegorn", "location": "Darnassus" },
+      { "name": "Tomas", "location": "Goldshire inn kitchen, Elwynn Forest" },
+      { "name": "Gremlock Pilsnor", "location": "Thunderbrew Distillery, Kharanos, Dun Morogh" },
+      { "name": "Zarrin", "location": "Dolanaar, Teldrassil" },
+      { "name": "Nyalah Brightfire", "location": "Valanaar, Zephyr's Isle (new in Forever)" },
+      { "name": "Zerril Softbreeze", "location": "Shen'dar Village, Zephyr's Isle (new in Forever)" }
+    ],
+    "horde": [
+      { "name": "Zamja", "location": "Orgrimmar" },
+      { "name": "Eunice Burch", "location": "Undercity" },
+      { "name": "Aska Mistrunner", "location": "Thunder Bluff" },
+      { "name": "Cook Torka", "location": "Razor Hill, Durotar" },
+      { "name": "Pyall Silentstride", "location": "Bloodhoof Village, Mulgore" },
+      { "name": "William Pickman", "location": "Brill inn, Tirisfal Glades" },
+      { "name": "Nyalah Brightfire", "location": "Valanaar, Zephyr's Isle (new in Forever)" },
+      { "name": "Zerril Softbreeze", "location": "Shen'dar Village, Zephyr's Isle (new in Forever)" }
+    ]
+  }
+}

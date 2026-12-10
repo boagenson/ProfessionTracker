@@ -1,0 +1,99 @@
+{
+  "professionId": "cooking",
+  "intro": "The cheapest 1–300 path. Craft counts include slack for yellow/green skill-ups, so expect a few leftovers. Every alternative replaces its whole step — buy whichever fish is cheaper on your auction house.",
+  "steps": [
+    {
+      "kind": "craft",
+      "from": 1,
+      "to": 50,
+      "recipeId": "brilliant-smallfish",
+      "crafts": 55,
+      "alternatives": [
+        { "recipeId": "slitherskin-mackerel", "crafts": 55, "note": "Same cost — use whichever fish is local to your starting zone." }
+      ]
+    },
+    {
+      "kind": "milestone",
+      "at": 50,
+      "title": "Train Journeyman Cooking",
+      "detail": "Visit any Cooking trainer at skill 50. Without it you stop gaining skill points at 75."
+    },
+    {
+      "kind": "craft",
+      "from": 50,
+      "to": 100,
+      "recipeId": "longjaw-mud-snapper",
+      "crafts": 55,
+      "alternatives": [
+        { "recipeId": "rainbow-fin-albacore", "crafts": 55, "note": "Alliance-friendly: the recipe is sold in Stormwind." }
+      ]
+    },
+    {
+      "kind": "craft",
+      "from": 100,
+      "to": 150,
+      "recipeId": "bristle-whisker-catfish",
+      "crafts": 53
+    },
+    {
+      "kind": "milestone",
+      "at": 125,
+      "title": "Buy the Expert Cookbook",
+      "detail": "Usable at skill 125, about 1 gold. Horde: Wulan, Shadowprey Village, Desolace. Alliance: Shandrina, Mystral Lake, Ashenvale. Check the auction house before making the trip.",
+      "hardcoreNote": "Both vendors sit in contested territory. On Hardcore, buy the book off the auction house if it's close in price — the detour is not worth a death."
+    },
+    {
+      "kind": "craft",
+      "from": 150,
+      "to": 175,
+      "recipeId": "goblin-deviled-clams",
+      "crafts": 28,
+      "note": "Trainer-taught, so no recipe hunting. Tangy Clam Meat comes from coastal clams and is usually cheap.",
+      "alternatives": [
+        { "recipeId": "curiously-tasty-omelet", "crafts": 27, "note": "If Raptor Eggs are cheaper than clam meat on your realm." }
+      ]
+    },
+    {
+      "kind": "craft",
+      "from": 175,
+      "to": 225,
+      "recipeId": "roast-raptor",
+      "crafts": 55,
+      "note": "Usually the cheaper option of the two.",
+      "hardcoreNote": "The Roast Raptor recipe vendors sit in contested zones (Arathi, Dustwallow, Stranglethorn). On Hardcore, Mithril Head Trout is the safer pick — fish it yourself and skip the travel.",
+      "alternatives": [
+        { "recipeId": "mithril-head-trout", "crafts": 55, "note": "Single-ingredient fish alternative; recipe from Kelsey Yance in Booty Bay." }
+      ]
+    },
+    {
+      "kind": "milestone",
+      "at": 225,
+      "title": "Complete Clamlette Surprise (Artisan Cooking)",
+      "detail": "Dirge Quikcleave in Gadgetzan, Tanaris teaches Artisan Cooking through this quest. Requires character level 35 and Cooking 225. Hand in 12 Giant Egg, 10 Zesty Clam Meat, and 20 Alterac Swiss (Alterac Swiss is innkeeper-sold — Freewind Post, Dustwallow, or Stormwind). While in Tanaris, buy the Spotted Yellowtail and Nightfin Soup recipes from Gikkix in Steamwheedle Port.",
+      "materials": [
+        { "name": "Giant Egg", "qty": 12, "note": "drops from roc and owlbeast-type giants; auction house" },
+        { "name": "Zesty Clam Meat", "qty": 10, "note": "from high-level coastal clams" },
+        { "name": "Alterac Swiss", "qty": 20, "note": "innkeeper-sold" }
+      ],
+      "hardcoreNote": "Gather everything before traveling — Gadgetzan's auction house is the pricier neutral one. Make the Tanaris trip once, at level 35+, by flight path."
+    },
+    {
+      "kind": "craft",
+      "from": 225,
+      "to": 285,
+      "recipeId": "spotted-yellowtail",
+      "crafts": 72,
+      "alternatives": [
+        { "recipeId": "filet-of-redgill", "crafts": 72, "note": "Buy whichever raw fish is cheaper." }
+      ]
+    },
+    {
+      "kind": "craft",
+      "from": 285,
+      "to": 300,
+      "recipeId": "nightfin-soup",
+      "crafts": 18,
+      "note": "If you fish your own Raw Redgill, staying on Filet of Redgill to 300 also works and skips the Nightfin Snapper."
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+[
+  {
+    "id": "brilliant-smallfish",
+    "name": "Brilliant Smallfish",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 1,
+    "thresholds": { "orange": 1, "yellow": 45, "green": 62, "gray": 80 },
+    "materials": [{ "name": "Raw Brilliant Smallfish", "qty": 1, "note": "fished in starting zones" }],
+    "source": { "kind": "vendor", "detail": "Recipe sold by city cooking-supply vendors (Catherine Leland, Stormwind; Sewa/Naal Mistrunner, Thunder Bluff; Lizbeth Cromwell/Ronald Burch, Undercity)", "cost": "40c" },
+    "note": "Skill-up thresholds are Classic-era estimates, not yet confirmed for Forever 1.60."
+  },
+  {
+    "id": "slitherskin-mackerel",
+    "name": "Slitherskin Mackerel",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 1,
+    "thresholds": { "orange": 1, "yellow": 45, "green": 62, "gray": 80 },
+    "materials": [{ "name": "Raw Slitherskin Mackerel", "qty": 1, "note": "fished in coastal starting zones" }],
+    "source": { "kind": "vendor", "detail": "Recipe sold by city cooking-supply vendors", "cost": "40c" },
+    "note": "Skill-up thresholds are Classic-era estimates, not yet confirmed for Forever 1.60."
+  },
+  {
+    "id": "longjaw-mud-snapper",
+    "name": "Longjaw Mud Snapper",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 50,
+    "thresholds": { "orange": 50, "yellow": 80, "green": 95, "gray": 110 },
+    "materials": [{ "name": "Raw Longjaw Mud Snapper", "qty": 1, "note": "fished in inland waters" }],
+    "source": { "kind": "vendor", "detail": "Recipe sold by Tharynn Bouden (Elwynn Forest) and city vendors; Horde: Naal Mistrunner (Thunder Bluff), Ronald Burch (Undercity)", "cost": "4s" },
+    "note": "Skill-up thresholds are Classic-era estimates, not yet confirmed for Forever 1.60."
+  },
+  {
+    "id": "rainbow-fin-albacore",
+    "name": "Rainbow Fin Albacore",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 50,
+    "thresholds": { "orange": 50, "yellow": 80, "green": 95, "gray": 110 },
+    "materials": [{ "name": "Raw Rainbow Fin Albacore", "qty": 1, "note": "fished in coastal waters" }],
+    "source": { "kind": "vendor", "detail": "Recipe sold by Catherine Leland, Stormwind City canals", "cost": "4s" },
+    "note": "Skill-up thresholds are Classic-era estimates, not yet confirmed for Forever 1.60."
+  },
+  {
+    "id": "bristle-whisker-catfish",
+    "name": "Bristle Whisker Catfish",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 100,
+    "thresholds": { "orange": 100, "yellow": 140, "green": 160, "gray": 180 },
+    "materials": [{ "name": "Raw Bristle Whisker Catfish", "qty": 1, "note": "fished in inland waters (Barrens, Wetlands, rivers)" }],
+    "source": { "kind": "vendor", "detail": "Recipe sold by Catherine Leland (Stormwind); Naal Mistrunner (Thunder Bluff); Ronald Burch (Undercity); Kilxx (the Barrens)", "cost": "12s" },
+    "note": "Skill-up thresholds are Classic-era estimates, not yet confirmed for Forever 1.60."
+  },
+  {
+    "id": "goblin-deviled-clams",
+    "name": "Goblin Deviled Clams",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 125,
+    "thresholds": { "orange": 125, "yellow": 155, "green": 170, "gray": 185 },
+    "materials": [
+      { "name": "Tangy Clam Meat", "qty": 1, "note": "from clams in Stranglethorn, Desolace, the Barrens coast" },
+      { "name": "Hot Spices", "qty": 1, "note": "vendor-sold by cooking suppliers" }
+    ],
+    "source": { "kind": "trainer", "detail": "Any Cooking trainer" },
+    "note": "Skill-up thresholds are Classic-era estimates, not yet confirmed for Forever 1.60."
+  },
+  {
+    "id": "curiously-tasty-omelet",
+    "name": "Curiously Tasty Omelet",
+    "newInForever": false,
+    "verified": false,
+    "skillLearned": 130,
+    "thresholds": { "orange": 130, "yellow": 160, "green": 175, "gray": 190 },
+    "materials": [
+      { "name": "Raptor Egg", "qty": 1, "note": "drops from raptors" },
+      { "name": "Hot Spices", "qty": 1, "note": "vendor-sold" }
+    ],
+    "source": { "kind": "vendor", "detail": "Recipe sold by regional cooking-supply vendors" },
+    "note": "Guides disagree on this recipe's Forever placement and materials; unverified until checked in game."
+  },
+  {
+    "id": "roast-raptor",
+    "name": "Roast Raptor",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 175,
+    "thresholds": { "orange": 175, "yellow": 205, "green": 220, "gray": 235 },
+    "materials": [
+      { "name": "Raptor Flesh", "qty": 1, "note": "drops from raptors in Arathi, Dustwallow, Stranglethorn" },
+      { "name": "Hot Spices", "qty": 1, "note": "vendor-sold" }
+    ],
+    "source": { "kind": "vendor", "detail": "Recipe (binds when picked up) — Horde: Keena (Arathi Highlands), Ogg'marr (Dustwallow Marsh), Nerrist (Stranglethorn Vale); Alliance: Hammon Karwn (Arathi Highlands), Helenia Olden (Dustwallow Marsh)", "cost": "50s" },
+    "note": "Skill-up thresholds are Classic-era estimates, not yet confirmed for Forever 1.60."
+  },
+  {
+    "id": "mithril-head-trout",
+    "name": "Mithril Head Trout",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 175,
+    "thresholds": { "orange": 175, "yellow": 205, "green": 220, "gray": 235 },
+    "materials": [{ "name": "Raw Mithril Head Trout", "qty": 1, "note": "fished in mid-level inland waters" }],
+    "source": { "kind": "vendor", "detail": "Recipe sold by Kelsey Yance, Booty Bay, Stranglethorn Vale" },
+    "note": "Skill-up thresholds are Classic-era estimates, not yet confirmed for Forever 1.60."
+  },
+  {
+    "id": "spotted-yellowtail",
+    "name": "Spotted Yellowtail",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 225,
+    "thresholds": { "orange": 225, "yellow": 255, "green": 272, "gray": 290 },
+    "materials": [{ "name": "Raw Spotted Yellowtail", "qty": 1, "note": "fished along Tanaris, Feralas, Azshara coasts" }],
+    "source": { "kind": "vendor", "detail": "Recipe sold by Gikkix, Steamwheedle Port, Tanaris — buy it while you're there for the Artisan quest", "cost": "see vendor" },
+    "effect": "Well fed: +22 Spell Power (reported for Paladins)",
+    "note": "Skill-up thresholds are Classic-era estimates, not yet confirmed for Forever 1.60."
+  },
+  {
+    "id": "filet-of-redgill",
+    "name": "Filet of Redgill",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 225,
+    "thresholds": { "orange": 225, "yellow": 255, "green": 272, "gray": 290 },
+    "materials": [{ "name": "Raw Redgill", "qty": 1, "note": "fished in high-level inland waters" }],
+    "source": { "kind": "vendor", "detail": "Recipe sold by Kelsey Yance, Booty Bay, Stranglethorn Vale" },
+    "effect": "Well fed: +18 Fishing",
+    "note": "Skill-up thresholds are Classic-era estimates, not yet confirmed for Forever 1.60."
+  },
+  {
+    "id": "nightfin-soup",
+    "name": "Nightfin Soup",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 250,
+    "thresholds": { "orange": 250, "yellow": 280, "green": 295, "gray": 310 },
+    "materials": [
+      { "name": "Raw Nightfin Snapper", "qty": 1, "note": "fished at night in high-level waters" },
+      { "name": "Refreshing Spring Water", "qty": 1, "note": "vendor-sold" }
+    ],
+    "source": { "kind": "vendor", "detail": "Recipe sold by Gikkix, Steamwheedle Port, Tanaris", "cost": "see vendor" },
+    "note": "Skill-up thresholds are Classic-era estimates, not yet confirmed for Forever 1.60."
+  },
+  {
+    "id": "basic-campfire-kit",
+    "name": "Basic Campfire Kit",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 1,
+    "materials": [{ "name": "Simple Wood", "qty": 1, "note": "vendor-sold" }],
+    "source": { "kind": "trainer", "detail": "Learned automatically with Cooking" },
+    "effect": "Places a campfire from your bags — campfires are items in Forever's camping system",
+    "note": "Craft a stack before heading out; Flint and Tinder can stay in the bank."
+  },
+  {
+    "id": "peace-tea",
+    "name": "Peace Tea",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 25,
+    "thresholds": { "orange": 25, "yellow": 30, "green": 37, "gray": 45 },
+    "materials": [
+      { "name": "Refreshing Spring Water", "qty": 1, "note": "vendor-sold" },
+      { "name": "Peacebloom", "qty": 2, "note": "herb — gathered or auction house" }
+    ],
+    "source": { "kind": "world-drop", "detail": "Drops from Frostmane Seer, Dun Morogh" }
+  },
+  {
+    "id": "tasty-raptor-bites",
+    "name": "Tasty Raptor Bites",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 25,
+    "thresholds": { "orange": 25, "yellow": 35, "green": 55, "gray": 75 },
+    "materials": [
+      { "name": "Raptor Egg", "qty": 1, "note": "drops from raptors" },
+      { "name": "Mild Spices", "qty": 4, "note": "vendor-sold" }
+    ],
+    "source": { "kind": "world-drop", "detail": "Drops from multiple creatures" }
+  },
+  {
+    "id": "twice-spiced-raptor-slice",
+    "name": "Twice-Spiced Raptor Slice",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 75,
+    "thresholds": { "orange": 75, "yellow": 115, "green": 132, "gray": 150 },
+    "materials": [
+      { "name": "Raptor Flesh", "qty": 1, "note": "drops from raptors" },
+      { "name": "Mild Spices", "qty": 2, "note": "vendor-sold" }
+    ],
+    "source": { "kind": "quest", "detail": "Reward from the quest Changing Tastes; also drops from Young Stranglethorn Raptors" }
+  },
+  {
+    "id": "journeyman-campfire-kit",
+    "name": "Journeyman Campfire Kit",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 90,
+    "thresholds": { "orange": 90, "yellow": 95, "green": 100, "gray": 105 },
+    "materials": [{ "name": "Star Wood", "qty": 1 }],
+    "source": { "kind": "dungeon-boss", "detail": "Drops from Lord Serpentis, Wailing Caverns" },
+    "effect": "An upgraded placeable campfire for the camping system"
+  },
+  {
+    "id": "royal-tea",
+    "name": "Royal Tea",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 100,
+    "thresholds": { "orange": 100, "yellow": 105, "green": 115, "gray": 125 },
+    "materials": [
+      { "name": "Ice Cold Milk", "qty": 1, "note": "vendor-sold" },
+      { "name": "Mageroyal", "qty": 2, "note": "herb — gathered or auction house" }
+    ],
+    "source": { "kind": "world-drop", "detail": "Drops from Windshear Geomancer, Stonetalon Mountains" }
+  },
+  {
+    "id": "cookies-feast",
+    "name": "Cookie's Feast",
+    "newInForever": true,
+    "verified": false,
+    "skillLearned": 140,
+    "materials": [],
+    "source": { "kind": "dungeon-boss", "detail": "Reported to drop from Cookie, The Deadmines" },
+    "note": "Materials and exact source not yet documented — unverified."
+  },
+  {
+    "id": "expert-campfire-kit",
+    "name": "Expert Campfire Kit",
+    "newInForever": true,
+    "verified": false,
+    "skillLearned": 200,
+    "materials": [{ "name": "Thick Logs", "qty": 1 }],
+    "source": { "kind": "world-drop", "detail": "Source not yet documented" },
+    "note": "Unverified — reported skill level and material only."
+  },
+  {
+    "id": "plated-armorfish",
+    "name": "Plated Armorfish",
+    "newInForever": true,
+    "verified": false,
+    "skillLearned": 225,
+    "materials": [],
+    "source": { "kind": "world-drop", "detail": "Source not yet documented" },
+    "effect": "Well fed: +150 Armor",
+    "note": "Materials and source not yet documented — unverified."
+  },
+  {
+    "id": "sages-tea",
+    "name": "Sage's Tea",
+    "newInForever": true,
+    "verified": false,
+    "skillLearned": 250,
+    "materials": [],
+    "source": { "kind": "world-drop", "detail": "Source not yet documented" },
+    "effect": "Well fed: +44 Healing Power",
+    "note": "Materials and source not yet documented — unverified."
+  },
+  {
+    "id": "savory-turtle-stew",
+    "name": "Savory Turtle Stew",
+    "newInForever": true,
+    "verified": false,
+    "skillLearned": 275,
+    "materials": [],
+    "source": { "kind": "world-drop", "detail": "Source not yet documented" },
+    "effect": "Well fed: +20 Stamina",
+    "note": "Materials and source not yet documented — unverified."
+  },
+  {
+    "id": "grand-lobster-banquet",
+    "name": "Grand Lobster Banquet",
+    "newInForever": true,
+    "verified": false,
+    "skillLearned": 280,
+    "materials": [],
+    "source": { "kind": "world-drop", "detail": "Source not yet documented" },
+    "effect": "A shareable feast",
+    "note": "Materials and source not yet documented — unverified."
+  }
+]

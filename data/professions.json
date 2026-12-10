@@ -1,0 +1,14 @@
+[
+  { "id": "alchemy", "name": "Alchemy", "kind": "crafting", "tier": "primary", "enabled": false },
+  { "id": "blacksmithing", "name": "Blacksmithing", "kind": "crafting", "tier": "primary", "enabled": false },
+  { "id": "enchanting", "name": "Enchanting", "kind": "crafting", "tier": "primary", "enabled": false },
+  { "id": "engineering", "name": "Engineering", "kind": "crafting", "tier": "primary", "enabled": false },
+  { "id": "herbalism", "name": "Herbalism", "kind": "gathering", "tier": "primary", "enabled": false },
+  { "id": "leatherworking", "name": "Leatherworking", "kind": "crafting", "tier": "primary", "enabled": false },
+  { "id": "mining", "name": "Mining", "kind": "gathering", "tier": "primary", "enabled": false },
+  { "id": "skinning", "name": "Skinning", "kind": "gathering", "tier": "primary", "enabled": false },
+  { "id": "tailoring", "name": "Tailoring", "kind": "crafting", "tier": "primary", "enabled": true },
+  { "id": "cooking", "name": "Cooking", "kind": "crafting", "tier": "secondary", "enabled": false },
+  { "id": "first-aid", "name": "First Aid", "kind": "crafting", "tier": "secondary", "enabled": false },
+  { "id": "fishing", "name": "Fishing", "kind": "gathering", "tier": "secondary", "enabled": false }
+]

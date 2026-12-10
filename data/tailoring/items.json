@@ -1,0 +1,38 @@
+[
+  { "id": "linen-cloth", "name": "Linen Cloth", "source": "drop" },
+  { "id": "wool-cloth", "name": "Wool Cloth", "source": "drop" },
+  { "id": "silk-cloth", "name": "Silk Cloth", "source": "drop" },
+  { "id": "mageweave-cloth", "name": "Mageweave Cloth", "source": "drop" },
+  { "id": "runecloth", "name": "Runecloth", "source": "drop" },
+
+  { "id": "coarse-thread", "name": "Coarse Thread", "source": "vendor", "vendorPriceCopper": 10 },
+  { "id": "fine-thread", "name": "Fine Thread", "source": "vendor", "vendorPriceCopper": 100 },
+  { "id": "silken-thread", "name": "Silken Thread", "source": "vendor", "vendorPriceCopper": 500 },
+  { "id": "rune-thread", "name": "Rune Thread", "source": "vendor", "vendorPriceCopper": 5000 },
+  { "id": "red-dye", "name": "Red Dye", "source": "vendor", "vendorPriceCopper": 50 },
+  { "id": "blue-dye", "name": "Blue Dye", "source": "vendor", "vendorPriceCopper": 50 },
+  { "id": "black-dye", "name": "Black Dye", "source": "vendor", "vendorPriceCopper": 1000 },
+  { "id": "bleach", "name": "Bleach", "source": "vendor", "vendorPriceCopper": 25 },
+
+  { "id": "bolt-of-linen-cloth", "name": "Bolt of Linen Cloth", "source": "crafted" },
+  { "id": "bolt-of-woolen-cloth", "name": "Bolt of Woolen Cloth", "source": "crafted" },
+  { "id": "bolt-of-silk-cloth", "name": "Bolt of Silk Cloth", "source": "crafted" },
+  { "id": "bolt-of-mageweave", "name": "Bolt of Mageweave", "source": "crafted" },
+  { "id": "bolt-of-runecloth", "name": "Bolt of Runecloth", "source": "crafted" },
+
+  { "id": "linen-belt", "name": "Linen Belt", "source": "crafted" },
+  { "id": "linen-bag", "name": "Linen Bag", "source": "crafted" },
+  { "id": "reinforced-linen-cape", "name": "Reinforced Linen Cape", "source": "crafted" },
+  { "id": "woolen-bag", "name": "Woolen Bag", "source": "crafted" },
+  { "id": "double-stitched-woolen-shoulders", "name": "Double-stitched Woolen Shoulders", "source": "crafted" },
+  { "id": "azure-silk-hood", "name": "Azure Silk Hood", "source": "crafted" },
+  { "id": "silk-headband", "name": "Silk Headband", "source": "crafted" },
+  { "id": "formal-white-shirt", "name": "Formal White Shirt", "source": "crafted" },
+  { "id": "crimson-silk-vest", "name": "Crimson Silk Vest", "source": "crafted" },
+  { "id": "black-mageweave-leggings", "name": "Black Mageweave Leggings", "source": "crafted" },
+  { "id": "campfire-stitched-cloak", "name": "Campfire-stitched Cloak", "source": "crafted" },
+  { "id": "shadoweave-pants", "name": "Shadoweave Pants", "source": "crafted" },
+  { "id": "runecloth-belt", "name": "Runecloth Belt", "source": "crafted" },
+  { "id": "runecloth-bag", "name": "Runecloth Bag", "source": "crafted" },
+  { "id": "travelers-spun-satchel", "name": "Traveler's Spun Satchel", "source": "crafted" }
+]

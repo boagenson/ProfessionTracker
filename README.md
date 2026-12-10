@@ -75,6 +75,14 @@ shopping list all follow from the data.
   — estimated from Classic values and route craft counts — and a few of the
   newest Forever recipes whose sources aren't documented yet.)
 
+## Profession tracker
+
+`/track/` has a sign-in form that creates **local character profiles**
+(name, faction, ruleset) and tracks profession skill 1–300 with tier
+progress bars. It is browser-only: profiles live in `localStorage`, there
+is no server account and no password, and nothing leaves the device. This
+is the only page that ships client JavaScript.
+
 ## Out of scope for Phase 1
 
 Search, accounts, comments, auction-house price feeds, interactive

@@ -44,6 +44,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/professions/" className="transition-colors hover:text-gold-300">
                 Professions
               </Link>
+              <Link href="/track/" className="transition-colors hover:text-gold-300">
+                Tracker
+              </Link>
               <Link href="/about/" className="transition-colors hover:text-gold-300">
                 About
               </Link>

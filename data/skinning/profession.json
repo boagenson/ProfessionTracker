@@ -1,0 +1,57 @@
+{
+  "id": "skinning",
+  "name": "Skinning",
+  "type": "gathering",
+  "overview": [
+    "Skinning turns the beasts you kill anyway into leather, hides, and scales for Leatherworking. There are no nodes to race for: kill a skinnable creature (mostly Beasts and Dragonkin, plus some Worgen, Yetis, and Owlbears), loot it completely, then skin it. All you need is a Skinning Knife in your bags — it doesn't have to be equipped.",
+    "What you can skin depends on the creature's level. Creatures of level 1–10 need skill 1; from level 11 to 19 the requirement climbs 10 per level (level 11 needs 10, level 15 needs 50, level 19 needs 90); from level 20 up it is 5× the creature's level. The route below simply moves you to the next pack of beasts each time the current one stops giving points.",
+    "In WoW: Forever, Skinning also ties into the camping system. Skinners make three camp items — the Camp Chair, Field Guide, and Trapper's Workbench — that are placed next to a campfire and grant a Critical Strike buff."
+  ],
+  "foreverNotes": [
+    "Every starting area has a Junior Skinning trainer who teaches Apprentice (up to skill 75) only — go to a full trainer for Journeyman.",
+    "New camp items: Camp Chair (skill 20, trainer or the Camping 101: Skinning quest), Field Guide (140, blueprint), and Trapper's Workbench (300, blueprint). Each gives 2% Critical Strike at your camp.",
+    "New materials come off skinned creatures: Fel Hide, Fel Leather, Pristine Scale, Pristine Leather, and Pristine Hide.",
+    "The Legacy System's Professions talent Bountiful Harvest increases the Scarce materials you gather from Skinning (and Mining and Herbalism) by 20% per rank, up to 100%.",
+    "Zephras Isle has Skinning trainers for both factions, and the quest Harvesting Windstones in Thendal Village rewards Pelt Collecting for Beginners, which teaches Skinning without a trainer.",
+    "Horde: the Barrens quest Unwelcome Guests rewards the Keen Skinning Knife (+3 Skinning, and it counts as your skinning knife).",
+    "Other skill bonuses: Enchant Gloves – Skinning (+5), Enchant Gloves – Advanced Skinning (+10), and Cartilage Shapers (+4). Every 5 bonus skill lets you skin creatures one level higher.",
+    "Ranks train early: Journeyman at skill 50, Expert at 125, Artisan at 200 — so the rank caps never need to stop you."
+  ],
+  "tiers": [
+    { "rank": "Apprentice", "skillRange": [1, 75], "unlock": "Learn from any Skinning trainer — every starting area has a Junior trainer, but those teach Apprentice only." },
+    { "rank": "Journeyman", "skillRange": [75, 150], "unlock": "Train at any full Skinning trainer once you reach skill 50." },
+    { "rank": "Expert", "skillRange": [150, 225], "unlock": "Train at skill 125." },
+    { "rank": "Artisan", "skillRange": [225, 300], "unlock": "Train at skill 200 — earlier than crafting professions, so grab it the moment it's available." }
+  ],
+  "trainers": {
+    "alliance": [
+      { "name": "Maris Granger", "location": "Old Town, Stormwind City" },
+      { "name": "Balthus Stoneflayer", "location": "The Great Forge, Ironforge (inside Finespindle's Leather Goods)" },
+      { "name": "Eladriel", "location": "Craftsmen's Terrace, Darnassus (upstairs)" },
+      { "name": "Helene Peltskinner", "location": "Goldshire, Elwynn Forest" },
+      { "name": "Wilma Ranthal", "location": "Redridge Mountains" },
+      { "name": "Jayla", "location": "Silverwind Refuge, Ashenvale" },
+      { "name": "Radnaal Maneweaver", "location": "Teldrassil (near the road to Darnassus, north-west of Ban'ethil Hollow)" },
+      { "name": "Riley Peltskinner", "location": "Northshire Valley, Elwynn Forest (Junior — up to 75 only)" },
+      { "name": "Brighid Stormflayer", "location": "Dun Morogh (Junior — up to 75 only)" },
+      { "name": "Terunne Bearshaper", "location": "Aldrassil, Shadowglen, Teldrassil (Junior — up to 75 only)" },
+      { "name": "Ishlee Breezewhisper", "location": "Valanaar, Zephras Isle (new in Forever)" },
+      { "name": "Mendalass Tattermend", "location": "Shen'dar Village, Zephras Isle — inside the inn (new in Forever)" }
+    ],
+    "horde": [
+      { "name": "Thuwd", "location": "The Drag, Orgrimmar" },
+      { "name": "Killian Hagey", "location": "Rogues' Quarter, Undercity" },
+      { "name": "Mooranta", "location": "Thunder Bluff" },
+      { "name": "Yonn Deepcut", "location": "Bloodhoof Village, Mulgore (inside the Great Tent)" },
+      { "name": "Rand Rhobart", "location": "Death's Watch Waystation, south-east of Brill, Tirisfal Glades" },
+      { "name": "Dranh", "location": "Camp Taurajo, The Barrens" },
+      { "name": "Malux", "location": "Shadowprey Village, Desolace" },
+      { "name": "Kulleg Stonehorn", "location": "Camp Mojache, Feralas" },
+      { "name": "Kagil", "location": "The Den, Valley of Trials, Durotar (Junior — up to 75 only)" },
+      { "name": "Nawka Wildsong", "location": "Camp Narache, Mulgore (Junior — up to 75 only)" },
+      { "name": "Margaret Weaver", "location": "Deathknell, Tirisfal Glades (Junior — up to 75 only)" },
+      { "name": "Ishlee Breezewhisper", "location": "Valanaar, Zephras Isle (new in Forever)" },
+      { "name": "Mendalass Tattermend", "location": "Shen'dar Village, Zephras Isle — inside the inn (new in Forever)" }
+    ]
+  }
+}

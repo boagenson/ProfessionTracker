@@ -1,0 +1,188 @@
+{
+  "professionId": "enchanting",
+  "intro": "The Strange Dust path to 300 — the cheapest route for most realms. Craft counts assume you don't have the Working Overtime Legacy talent — with it, yellow and green steps need fewer crafts. Once a recipe turns yellow you won't get a point every craft, so expect to make a few more or fewer than listed. Disenchanting also gives skill points (every time until 20, then less often until about 60), so disenchant your green items first and you'll need fewer crafts. In Forever, Disenchant isn't in your spellbook — it's in the Enchanting section of the Professions window. Keep each runed rod you make: the enchants that follow need it in your bags. Silver, Golden, Truesilver, and Arcanite Rods are made by Blacksmiths, so buy them on the auction house.",
+  "steps": [
+    {
+      "kind": "craft",
+      "from": 1,
+      "to": 2,
+      "recipeId": "runed-copper-rod",
+      "crafts": 1,
+      "note": "Buy the Copper Rod and Mote of Magic from the Enchanting Supplies vendor next to your trainer. In the starting zones only the Zephras Isle and Tirisfal Glades trainers have a vendor selling Motes."
+    },
+    {
+      "kind": "craft",
+      "from": 2,
+      "to": 21,
+      "recipeId": "enchant-bracer-inferior-stamina",
+      "crafts": 19
+    },
+    {
+      "kind": "craft",
+      "from": 21,
+      "to": 70,
+      "recipeId": "enchant-chest-inferior-stamina",
+      "crafts": 49,
+      "note": "If Lesser Magic Essence is cheaper than Strange Dust on your realm, the wow-professions.com guide has an essence-based path from here to 150 instead."
+    },
+    {
+      "kind": "milestone",
+      "at": 50,
+      "title": "Train Journeyman Enchanting",
+      "detail": "Needs skill 50 and character level 10. Without it you gain no skill past 75."
+    },
+    {
+      "kind": "craft",
+      "from": 70,
+      "to": 85,
+      "recipeId": "enchant-chest-inferior-stamina",
+      "crafts": 21
+    },
+    {
+      "kind": "craft",
+      "from": 85,
+      "to": 100,
+      "recipeId": "enchant-bracer-minor-stamina",
+      "crafts": 15
+    },
+    {
+      "kind": "craft",
+      "from": 100,
+      "to": 109,
+      "recipeId": "enchant-cloak-minor-protection",
+      "crafts": 9
+    },
+    {
+      "kind": "craft",
+      "from": 109,
+      "to": 110,
+      "recipeId": "runed-silver-rod",
+      "crafts": 1
+    },
+    {
+      "kind": "craft",
+      "from": 110,
+      "to": 130,
+      "recipeId": "enchant-cloak-minor-protection",
+      "crafts": 29,
+      "note": "All yellow. If you don't reach 130, start the boots from the next step."
+    },
+    {
+      "kind": "milestone",
+      "at": 125,
+      "title": "Train Expert Enchanting",
+      "detail": "Needs skill 125 and character level 20. Expert trainers: Horde — Hgarth (Sun Rock Retreat, Stonetalon Mountains); Alliance — Kitta Firewind (Tower of Azora, Elwynn Forest), Melanie Sable (Farholde Keep, Riverglades), or Vanessa Sellers (Dalaran). Without it you gain no skill past 150. Before you leave a capital, also buy the Minor Mana Oil and Lesser Wizard Oil formulas — you need them at 151 and 200."
+    },
+    {
+      "kind": "craft",
+      "from": 130,
+      "to": 150,
+      "recipeId": "enchant-boots-minor-stamina",
+      "crafts": 20,
+      "alternatives": [
+        { "recipeId": "enchant-bracer-lesser-stamina", "crafts": 20, "note": "If 20 Soul Dust costs less than 80 Strange Dust." }
+      ]
+    },
+    {
+      "kind": "craft",
+      "from": 150,
+      "to": 151,
+      "recipeId": "runed-golden-rod",
+      "crafts": 1
+    },
+    {
+      "kind": "craft",
+      "from": 151,
+      "to": 165,
+      "recipeId": "minor-mana-oil",
+      "crafts": 16
+    },
+    {
+      "kind": "craft",
+      "from": 165,
+      "to": 200,
+      "recipeId": "enchant-boots-lesser-agility",
+      "crafts": 44,
+      "note": "Yellow from 180. If 2 Vision Dust cost less than 3 Soul Dust, stop at 185 and make 15 Enchant Bracer - Strength (1 Vision Dust each) instead."
+    },
+    {
+      "kind": "milestone",
+      "at": 200,
+      "title": "Train Artisan Enchanting",
+      "detail": "Needs skill 200 and character level 35. Only Annora teaches it, deep inside Uldaman in the Badlands (use the back entrance). She appears only after you clear every mob in her area, and you can't solo it at 35 — bring a group or a level-60 friend. Learning everything she sells costs around 12 gold. Without it you gain no skill past 225."
+    },
+    {
+      "kind": "craft",
+      "from": 200,
+      "to": 201,
+      "recipeId": "runed-truesilver-rod",
+      "crafts": 1
+    },
+    {
+      "kind": "craft",
+      "from": 201,
+      "to": 220,
+      "recipeId": "lesser-wizard-oil",
+      "crafts": 25
+    },
+    {
+      "kind": "craft",
+      "from": 220,
+      "to": 225,
+      "recipeId": "enchant-cloak-greater-defense",
+      "crafts": 5
+    },
+    {
+      "kind": "craft",
+      "from": 225,
+      "to": 250,
+      "recipeId": "enchant-gloves-agility",
+      "crafts": 37,
+      "note": "Yellow from 230."
+    },
+    {
+      "kind": "craft",
+      "from": 250,
+      "to": 270,
+      "recipeId": "lesser-mana-oil",
+      "crafts": 26,
+      "note": "Buy the Wizard Oil formula from Kania at the same time — you need it at 275.",
+      "alternatives": [
+        { "recipeId": "enchant-bracer-greater-strength", "crafts": 23, "note": "If you can't get Purple Lotus." }
+      ]
+    },
+    {
+      "kind": "craft",
+      "from": 270,
+      "to": 275,
+      "recipeId": "enchant-shield-greater-stamina",
+      "crafts": 5
+    },
+    {
+      "kind": "craft",
+      "from": 275,
+      "to": 295,
+      "recipeId": "wizard-oil",
+      "crafts": 26,
+      "alternatives": [
+        { "recipeId": "enchant-shield-greater-stamina", "crafts": 23, "note": "If Illusion Dust is expensive." }
+      ]
+    },
+    {
+      "kind": "craft",
+      "from": 295,
+      "to": 299,
+      "recipeId": "enchant-shield-greater-stamina",
+      "crafts": 8,
+      "note": "If Wizard Oil sells well on your realm, keep making oils instead (around 15)."
+    },
+    {
+      "kind": "craft",
+      "from": 299,
+      "to": 300,
+      "recipeId": "runed-arcanite-rod",
+      "crafts": 1,
+      "note": "If you don't need the rod yet, make one more shield for the last point and make the rod later."
+    }
+  ]
+}

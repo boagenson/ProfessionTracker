@@ -1,0 +1,55 @@
+{
+  "id": "enchanting",
+  "name": "Enchanting",
+  "type": "crafting",
+  "overview": [
+    "Enchanting adds permanent stats to gear and makes wands, oils, and rods. Its materials come from disenchanting uncommon and better items, so it pairs well with Tailoring (which makes cheap greens to disenchant) or with no partner at all if you buy dust and essences.",
+    "The route below uses the Strange Dust path through 150, then Soul, Vision, Dream, and Illusion Dust. Each tier needs a runed rod in your bags; the rods are crafted from Blacksmith-made rods you buy on the auction house.",
+    "WoW: Forever added cheap low-level recipes, a lot of new enchants and caster off-hands, and three camp items: the Enchanted Lute, Arcane Salvager, and Arcane Forge."
+  ],
+  "foreverNotes": [
+    "Disenchant isn't in your spellbook any more — use it from the Enchanting section of the Professions window.",
+    "Camp items placed next to a campfire: Enchanted Lute (skill 20, trainer or the Camping 101: Enchanting quest), Arcane Salvager (140, blueprint from the Shade of the Archmage in the City of Dalaran dungeon), and Arcane Forge (300, blueprint from Nanaya at the Shaper's Terrace). All three give a stats-and-resistances buff like Mark of the Wild.",
+    "New recipes include Dust to Motes and Novice's Practice Wand (both skill 1), necklace enchants at 210, and dozens of new enchants, wands, idols, librams, and totems at 280–300.",
+    "Apprentice Enchanting has no level requirement. Journeyman needs character level 10, Expert level 20, and Artisan level 35.",
+    "Only Annora in Uldaman teaches Artisan Enchanting. She appears only after her area is cleared, and you can't solo it at level 35."
+  ],
+  "tiers": [
+    { "rank": "Apprentice", "skillRange": [1, 75], "unlock": "Learn from any Enchanting trainer. No level requirement." },
+    { "rank": "Journeyman", "skillRange": [75, 150], "unlock": "Train at skill 50 and character level 10." },
+    { "rank": "Expert", "skillRange": [150, 225], "unlock": "Train at skill 125 and character level 20, from Hgarth (Sun Rock Retreat), Kitta Firewind (Tower of Azora), Melanie Sable (Farholde Keep), or Vanessa Sellers (Dalaran)." },
+    { "rank": "Artisan", "skillRange": [225, 300], "unlock": "Train at skill 200 and character level 35, from Annora inside Uldaman, Badlands (both factions)." }
+  ],
+  "trainers": {
+    "alliance": [
+      { "name": "Annora", "location": "Uldaman, Badlands — deep inside; appears after her area is cleared (Artisan — up to 300; both factions)" },
+      { "name": "Kitta Firewind", "location": "Tower of Azora, Elwynn Forest — top level (Expert — up to 225)" },
+      { "name": "Melanie Sable", "location": "Farholde Keep, Riverglades (Expert — up to 225)" },
+      { "name": "Vanessa Sellers", "location": "Trade District, Dalaran, Alterac Mountains (up to Expert)" },
+      { "name": "Taladan", "location": "Craftsmen's Terrace, Darnassus (Journeyman — up to 150)" },
+      { "name": "Gimble Thistlefuzz", "location": "The Great Forge, Ironforge — upstairs in the Enchanting shop by the gryphon master (Journeyman — up to 150)" },
+      { "name": "Lucan Cordell", "location": "Cordell's Enchanting, The Canals, Stormwind City (Journeyman — up to 150)" },
+      { "name": "Xylinnia Starshine", "location": "Feathermoon Stronghold, Feralas (Journeyman — up to 150)" },
+      { "name": "Lalina Summermoon", "location": "Craftsmen's Terrace, Darnassus (Apprentice — up to 75)" },
+      { "name": "Thonys Pillarstone", "location": "The Great Forge, Ironforge — in the Enchanting shop by the gryphon master (Apprentice — up to 75)" },
+      { "name": "Betty Quin", "location": "Cordell's Enchanting, The Canals, Stormwind City (Apprentice — up to 75)" },
+      { "name": "Alanna Raveneye", "location": "The Oracle Glade, Teldrassil (Apprentice — up to 75)" },
+      { "name": "Eaysaa Brightgust", "location": "Valanaar, Zephras Isle (Apprentice — up to 75)" },
+      { "name": "Nasalanna Windsinger", "location": "Shen'dar Village, Zephras Isle — inside the inn (Apprentice — up to 75)" }
+    ],
+    "horde": [
+      { "name": "Annora", "location": "Uldaman, Badlands — deep inside; appears after her area is cleared (Artisan — up to 300; both factions)" },
+      { "name": "Hgarth", "location": "Sun Rock Retreat, Stonetalon Mountains — on the cliff above the retreat, up the steep path east-north-east of the largest tent (Expert — up to 225)" },
+      { "name": "Godan", "location": "Godan's Runeworks, The Drag, Orgrimmar (Journeyman — up to 150)" },
+      { "name": "Teg Dawnstrider", "location": "Dawnstrider Enchanters, Thunder Bluff (Journeyman — up to 150)" },
+      { "name": "Lavinia Crowe", "location": "The Apothecarium, Undercity (Journeyman — up to 150)" },
+      { "name": "Jhag", "location": "Godan's Runeworks, The Drag, Orgrimmar (Apprentice — up to 75)" },
+      { "name": "Mot Dawnstrider", "location": "Outside Dawnstrider Enchanters, middle rise, Thunder Bluff (Apprentice — up to 75)" },
+      { "name": "Malcomb Wynn", "location": "The Apothecarium, Undercity (Apprentice — up to 75)" },
+      { "name": "Pa'zula", "location": "Sen'jin Village, Durotar — inside the big building on the right (Apprentice — up to 75)" },
+      { "name": "Vance Undergloom", "location": "Gallows' End Tavern, Brill, Tirisfal Glades — upstairs (Apprentice — up to 75)" },
+      { "name": "Eaysaa Brightgust", "location": "Valanaar, Zephras Isle (Apprentice — up to 75)" },
+      { "name": "Nasalanna Windsinger", "location": "Shen'dar Village, Zephras Isle — inside the inn (Apprentice — up to 75)" }
+    ]
+  }
+}

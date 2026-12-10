@@ -1,0 +1,120 @@
+{
+  "professionId": "first-aid",
+  "intro": "The bandage path to 300 — cheapest if you've saved the cloth you looted while leveling. Craft counts are estimates; once a recipe turns yellow you won't get a point every craft, so you may need a few more. In Forever, First Aid also makes the healing potions that used to be Alchemy recipes; where a potion path is cheaper (if you have to buy everything), the step notes say so. Bring about 90 Mageweave Cloth and 70 Runecloth for the last stretch.",
+  "steps": [
+    {
+      "kind": "craft",
+      "from": 1,
+      "to": 40,
+      "recipeId": "linen-bandage",
+      "crafts": 50,
+      "note": "Alternative: 86 Minor Healing Potions take you from 1 to 75 instead of the linen bandages — use whichever is cheaper for you."
+    },
+    {
+      "kind": "craft",
+      "from": 40,
+      "to": 75,
+      "recipeId": "heavy-linen-bandage",
+      "crafts": 49
+    },
+    {
+      "kind": "milestone",
+      "at": 50,
+      "title": "Train Journeyman First Aid",
+      "detail": "At any First Aid trainer, once you reach skill 50. No level requirement."
+    },
+    {
+      "kind": "craft",
+      "from": 75,
+      "to": 80,
+      "recipeId": "heavy-linen-bandage",
+      "crafts": 16
+    },
+    {
+      "kind": "craft",
+      "from": 80,
+      "to": 90,
+      "recipeId": "wool-bandage",
+      "crafts": 12
+    },
+    {
+      "kind": "craft",
+      "from": 90,
+      "to": 115,
+      "recipeId": "wool-bandage",
+      "crafts": 43,
+      "note": "Potion path instead: 54 Simple Poultices from 90 to 125, then 31 Healing Potions to 150. Starting-zone vendors don't sell Hot Spices or Leaded Vials — buy them in a capital."
+    },
+    {
+      "kind": "craft",
+      "from": 115,
+      "to": 150,
+      "recipeId": "heavy-wool-bandage",
+      "crafts": 54,
+      "note": "Learn Silk Bandage from your trainer before you leave — it's the last recipe trainers teach."
+    },
+    {
+      "kind": "milestone",
+      "at": 125,
+      "title": "Learn Expert First Aid",
+      "detail": "No trainer teaches it: buy the book Expert First Aid - Under Wraps from Balai Lok'Wein (Brackenwall Village, Dustwallow Marsh — Horde) or Deneb Walker (Stromgarde Keep, Arathi Highlands — Alliance), or the auction house. Needs skill 125, no level requirement. Buy Manual: Heavy Silk Bandage and Manual: Mageweave Bandage there too."
+    },
+    {
+      "kind": "craft",
+      "from": 150,
+      "to": 180,
+      "recipeId": "silk-bandage",
+      "crafts": 47
+    },
+    {
+      "kind": "craft",
+      "from": 180,
+      "to": 210,
+      "recipeId": "heavy-silk-bandage",
+      "crafts": 47
+    },
+    {
+      "kind": "craft",
+      "from": 210,
+      "to": 225,
+      "recipeId": "mageweave-bandage",
+      "crafts": 19
+    },
+    {
+      "kind": "milestone",
+      "at": 225,
+      "title": "Artisan First Aid: the Triage quest",
+      "detail": "Needs skill 225 and character level 35. Horde: Doctor Gregory Victor in Hammerfall, Arathi Highlands (quest 6622). Alliance: Doctor Gustaf VanHowzen in Theramore Isle, Dustwallow Marsh — corner room of the main keep (quest 6624). Save 15 patients with the Triage Bandages he gives you (not your own), healing the critical ones first, and turn it in right away. If he doesn't offer the quest, another player may be on it — wait and talk to him again. The doctor then teaches the bandages past 225."
+    },
+    {
+      "kind": "craft",
+      "from": 225,
+      "to": 240,
+      "recipeId": "mageweave-bandage",
+      "crafts": 29
+    },
+    {
+      "kind": "craft",
+      "from": 240,
+      "to": 260,
+      "recipeId": "heavy-mageweave-bandage",
+      "crafts": 30,
+      "note": "With Mageweave left over, you can keep making these until 270."
+    },
+    {
+      "kind": "craft",
+      "from": 260,
+      "to": 290,
+      "recipeId": "runecloth-bandage",
+      "crafts": 47,
+      "note": "Potion path instead: stop at 275 and make 30 Major Healing Potions to 300, if the manual is under about 8 gold."
+    },
+    {
+      "kind": "craft",
+      "from": 290,
+      "to": 300,
+      "recipeId": "heavy-runecloth-bandage",
+      "crafts": 12
+    }
+  ]
+}

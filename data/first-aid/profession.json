@@ -1,0 +1,137 @@
+{
+  "id": "first-aid",
+  "name": "First Aid",
+  "type": "secondary",
+  "overview": [
+    "First Aid makes bandages — cheap, fast self-healing for every class — and, in WoW: Forever, the healing potions that used to belong to Alchemy. Every class benefits from it, and it doesn't use one of your two main profession slots.",
+    "The route below is the bandage path, which costs almost nothing if you've kept the cloth you looted while leveling. Expert comes from a book and Artisan from the Triage quest, not from trainers.",
+    "WoW: Forever added healing potions, new curatives (poultices and tourniquets that cure bleeds and diseases), and three camp items: the First Aid Kit, Toxin Study, and Plague Doctor's Laboratory."
+  ],
+  "foreverNotes": [
+    "Healing potions (Minor, Lesser, Healing, Greater, Superior, Major) are First Aid recipes now. They use an herb, vendor spices, and a vial.",
+    "New Curatives section in the First Aid window: poultices (Simple, Clever, Superior, Powerful) and tourniquets (Woolen, Leather, Surgical) that cure bleeds and diseases. They can't be used in combat.",
+    "Camp items placed next to a campfire: First Aid Kit (skill 20, trainer or the Camping 101: First Aid quest), Toxin Study (140, blueprint from Commander Springvale in Shadowfang Keep), and Plague Doctor's Laboratory (300, blueprint from Doctor Theolen Krastinov in Scholomance). All three give a Stamina buff that doesn't stack with Power Word: Fortitude.",
+    "New at 300: Dense Runecloth Bandage (vendor).",
+    "Journeyman First Aid has no level requirement; Expert (the book) has none either. The Artisan quest Triage needs character level 35."
+  ],
+  "tiers": [
+    {
+      "rank": "Apprentice",
+      "skillRange": [
+        1,
+        75
+      ],
+      "unlock": "Learn from any First Aid trainer. No level requirement."
+    },
+    {
+      "rank": "Journeyman",
+      "skillRange": [
+        75,
+        150
+      ],
+      "unlock": "Train at any First Aid trainer at skill 50."
+    },
+    {
+      "rank": "Expert",
+      "skillRange": [
+        150,
+        225
+      ],
+      "unlock": "Read the book Expert First Aid - Under Wraps (skill 125), sold by Balai Lok'Wein (Brackenwall Village, Dustwallow Marsh — Horde) or Deneb Walker (Stromgarde Keep, Arathi Highlands — Alliance)."
+    },
+    {
+      "rank": "Artisan",
+      "skillRange": [
+        225,
+        300
+      ],
+      "unlock": "Complete the Triage quest at skill 225 and character level 35, from Doctor Gregory Victor (Hammerfall, Arathi Highlands — Horde) or Doctor Gustaf VanHowzen (Theramore Isle, Dustwallow Marsh — Alliance)."
+    }
+  ],
+  "trainers": {
+    "alliance": [
+      {
+        "name": "Doctor Gustaf VanHowzen",
+        "location": "Theramore Isle, Dustwallow Marsh — corner room of the main keep, not the tower (Artisan, after the Triage quest)"
+      },
+      {
+        "name": "Dannelor",
+        "location": "Craftsmen's Terrace, Darnassus — north-west side"
+      },
+      {
+        "name": "Nissa Firestone",
+        "location": "The Great Forge, Ironforge — second floor of the herbalist's shop"
+      },
+      {
+        "name": "Shaina Fuller",
+        "location": "Cathedral of Light, Stormwind City — first room on the right"
+      },
+      {
+        "name": "Angelique Butler",
+        "location": "First to your Aid, Dalaran, Alterac Mountains"
+      },
+      {
+        "name": "Thamner Pol",
+        "location": "Thunderbrew Distillery, Dun Morogh"
+      },
+      {
+        "name": "Michelle Belle",
+        "location": "Goldshire inn, Elwynn Forest — upstairs"
+      },
+      {
+        "name": "Byancie",
+        "location": "Dolanaar, Teldrassil — building north of the inn, with the priest trainer"
+      },
+      {
+        "name": "Fremal Doohickey",
+        "location": "Deepwater Tavern, Menethil Harbor, Wetlands — upstairs"
+      },
+      {
+        "name": "Melasa Fairmend",
+        "location": "Valanaar, Zephras Isle"
+      },
+      {
+        "name": "Naleeia Tattermend",
+        "location": "Shen'dar Village, Zephras Isle"
+      }
+    ],
+    "horde": [
+      {
+        "name": "Doctor Gregory Victor",
+        "location": "Hammerfall, Arathi Highlands — building on the left past the entrance (Artisan, after the Triage quest)"
+      },
+      {
+        "name": "Arnok",
+        "location": "Valley of Spirits, Orgrimmar"
+      },
+      {
+        "name": "Pand Stonebinder",
+        "location": "Spirit Rise, Thunder Bluff"
+      },
+      {
+        "name": "Mary Edras",
+        "location": "Rogues' Quarter, Undercity"
+      },
+      {
+        "name": "Rawrk",
+        "location": "Razor Hill Barracks, Durotar"
+      },
+      {
+        "name": "Vira Younghoof",
+        "location": "Bloodhoof Village inn, Mulgore"
+      },
+      {
+        "name": "Nurse Neela",
+        "location": "Gallows' End Tavern, Brill, Tirisfal Glades — first NPC inside"
+      },
+      {
+        "name": "Melasa Fairmend",
+        "location": "Valanaar, Zephras Isle"
+      },
+      {
+        "name": "Naleeia Tattermend",
+        "location": "Shen'dar Village, Zephras Isle"
+      }
+    ]
+  }
+}

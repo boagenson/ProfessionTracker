@@ -1,0 +1,78 @@
+[
+  {
+    "id": "fish-bowl",
+    "name": "Fish Bowl",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 20,
+    "materials": [
+      {
+        "name": "Raw Brilliant Smallfish",
+        "qty": 1
+      },
+      {
+        "name": "Empty Vial",
+        "qty": 1,
+        "note": "vendor-sold"
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Any Fishing trainer at skill 20, or the Camping 101: Fishing quest in starting zones"
+    },
+    "effect": "Camp item: all-stats buff like Blessing of Kings (doesn't stack with it)"
+  },
+  {
+    "id": "fishing-rack",
+    "name": "Fishing Rack",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 140,
+    "materials": [
+      {
+        "name": "Simple Wood",
+        "qty": 2
+      },
+      {
+        "name": "Raw Mithril Head Trout",
+        "qty": 2
+      },
+      {
+        "name": "Crystal Vial",
+        "qty": 1,
+        "note": "vendor-sold"
+      }
+    ],
+    "source": {
+      "kind": "dungeon-boss",
+      "detail": "Blueprint drops from Gelihast, Blackfathom Deeps (Warcraft Tavern says it can also be fished up from pools)"
+    },
+    "effect": "Camp item: helps nearby anglers catch Uncommon fish with lures; also gives the Fish Bowl buff"
+  },
+  {
+    "id": "fishing-hut",
+    "name": "Fishing Hut",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 300,
+    "materials": [
+      {
+        "name": "Simple Wood",
+        "qty": 5
+      },
+      {
+        "name": "Bolt of Runecloth",
+        "qty": 2
+      },
+      {
+        "name": "Seasonal Fish Steaks",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "dungeon-boss",
+      "detail": "Blueprint drops from Jammal'an the Prophet, Temple of Atal'Hakkar (Sunken Temple)"
+    },
+    "effect": "Camp item: helps nearby anglers catch Rare fish with lures; also gives the Fish Bowl buff"
+  }
+]

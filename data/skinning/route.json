@@ -1,0 +1,130 @@
+{
+  "professionId": "skinning",
+  "intro": "Skinning levels by skinning: kill a beast, loot it completely, skin it. Buy a Skinning Knife from a Leatherworking Supply or General Goods vendor before you start — you can't skin without one in your bags. The creature levels in each row tell you the skill needed: level 1–10 needs skill 1, level 11–19 needs 10 per level above 10, and level 20+ needs 5× the creature's level.",
+  "steps": [
+    {
+      "kind": "gather",
+      "from": 1,
+      "to": 75,
+      "what": "Skin beasts in your starting zone",
+      "nodes": "Any beast of level 1–10 (skill 1); level 11–19 beasts need 10 skill per level above 10",
+      "zones": [
+        { "name": "Durotar", "note": "Horde — Mottled Boars (1–2) in the Valley of Trials" },
+        { "name": "Elwynn Forest", "note": "Alliance — Young Wolves and Timber Wolves (1–2) in Northshire Valley" },
+        { "name": "Mulgore · Tirisfal Glades", "note": "Horde" },
+        { "name": "Dun Morogh · Teldrassil", "note": "Alliance" },
+        { "name": "Zephras Isle", "note": "both factions" }
+      ],
+      "note": "Any starting zone works — skin everything you kill while questing and move on to higher-level beasts as you level. You don't need a specific spot until around character level 10."
+    },
+    {
+      "kind": "milestone",
+      "at": 50,
+      "title": "Train Journeyman Skinning",
+      "detail": "Available at skill 50 from any full Skinning trainer (the Junior starting-area trainers can't teach it). Do it before you hit the 75 cap."
+    },
+    {
+      "kind": "gather",
+      "from": 75,
+      "to": 130,
+      "what": "Skin boars and bears in Loch Modan, or raptors in the Barrens",
+      "nodes": "Elder Mountain Boar, Black Bear Patriarch (16–17); Sunscale Scytheclaw, Zhevra Charger, Ornery Plainstrider (16–18)",
+      "zones": [
+        { "name": "Loch Modan", "note": "Loch Crocolisks along the shore are skinnable too" },
+        { "name": "The Barrens", "note": "small raptor camp west of Northwatch Hold — skin the level 16–17 beasts until 80, level 18 ones from 80" }
+      ],
+      "note": "Stay until 130 — most Wetlands raptors can't be skinned before then."
+    },
+    {
+      "kind": "milestone",
+      "at": 125,
+      "title": "Train Expert Skinning",
+      "detail": "Available at skill 125 from any full Skinning trainer. Train it before you reach the 150 cap."
+    },
+    {
+      "kind": "gather",
+      "from": 130,
+      "to": 150,
+      "what": "Skin raptors in the Wetlands",
+      "nodes": "Mottled Scytheclaw, Mottled Razormaw (25–27)",
+      "zones": [
+        { "name": "Wetlands", "note": "Whelgar's Excavation Site" },
+        { "name": "The Barrens", "note": "alternative: stay at the raptor camp west of Northwatch Hold — the last 10 points are green, but respawns are fast" }
+      ]
+    },
+    {
+      "kind": "gather",
+      "from": 150,
+      "to": 160,
+      "what": "Skin bears and mountain lions in Hillsbrad Foothills",
+      "nodes": "Vicious Gray Bear, Starving Mountain Lion (22–24)",
+      "zones": [
+        { "name": "Hillsbrad Foothills", "note": "in front of the yeti cave (Foothill Caverns)" },
+        { "name": "Thousand Needles", "note": "west side — Highperch Wyverns and Consorts (28–29) are skinnable at 150, level 31 Patriarchs from 155" },
+        { "name": "Duskwood", "note": "Nightbane worgen (26–29) at Roland's Doom, then the Rotting Orchard while they respawn; Grom'gol is close for Horde" }
+      ],
+      "note": "At 150 only the level 30 Cave Yetis inside the cave are skinnable — stay outside until 160."
+    },
+    {
+      "kind": "gather",
+      "from": 160,
+      "to": 200,
+      "what": "Skin yetis in Foothill Caverns",
+      "nodes": "Cave Yeti, Ferocious Yeti (30–32)",
+      "zones": [
+        { "name": "Hillsbrad Foothills", "note": "Foothill Caverns — the yetis respawn fast, so you can stay inside" },
+        { "name": "Thousand Needles", "note": "alternative: Highperch Wyvern, Consort, and Patriarch (28–31) on the west side" },
+        { "name": "Duskwood", "note": "alternative: Nightbane Worgen, Shadow Weaver, and Dark Runner (26–29)" }
+      ],
+      "hardcoreNote": "Fast respawns cut both ways in a cave — clear from the entrance inward and keep your exit path empty."
+    },
+    {
+      "kind": "milestone",
+      "at": 200,
+      "title": "Train Artisan Skinning",
+      "detail": "Available at skill 200 — earlier than crafting professions. Train it now so the 225 cap never stops you."
+    },
+    {
+      "kind": "gather",
+      "from": 200,
+      "to": 225,
+      "what": "Keep skinning yetis in Foothill Caverns",
+      "nodes": "Cave Yeti, Ferocious Yeti (30–32)",
+      "zones": [
+        { "name": "Hillsbrad Foothills", "note": "Foothill Caverns" }
+      ]
+    },
+    {
+      "kind": "gather",
+      "from": 225,
+      "to": 250,
+      "what": "Skin yetis and hippogryphs in Feralas",
+      "nodes": "Feral Scar Yeti, Enraged Feral Scar, Hulking Feral Scar (43–46); Frayfeather Hippogryph, Stagwing, Skystormer, Patriarch (43–47)",
+      "zones": [
+        { "name": "Feralas", "note": "the yeti cave at Feral Scar Vale in the south; move to the hippogryphs south of the cave whenever it's empty" }
+      ],
+      "note": "Level 46 creatures are skinnable from 230, level 47 from 235."
+    },
+    {
+      "kind": "gather",
+      "from": 250,
+      "to": 280,
+      "what": "Skin ravasaurs in Un'Goro Crater",
+      "nodes": "Ravasaur, Ravasaur Runner, Ravasaur Hunter, Venomhide Ravasaur (48–51)",
+      "zones": [
+        { "name": "Un'Goro Crater", "note": "eastern part of the crater" }
+      ],
+      "note": "Level 51 Venomhide Ravasaurs are skinnable from 255."
+    },
+    {
+      "kind": "gather",
+      "from": 280,
+      "to": 300,
+      "what": "Skin diemetradons and pterrordaxes in Un'Goro Crater",
+      "nodes": "Elder Diemetradon, Frenzied Pterrordax (52–55)",
+      "zones": [
+        { "name": "Un'Goro Crater", "note": "north-western part of the crater, as well as the eastern ravasaur area" }
+      ]
+    }
+  ]
+}

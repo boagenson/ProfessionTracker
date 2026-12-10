@@ -1,0 +1,319 @@
+[
+  {
+    "id": "bolt-of-linen-cloth",
+    "name": "Bolt of Linen Cloth",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 1,
+    "thresholds": { "orange": 1, "yellow": 25, "green": 38, "gray": 50 },
+    "produces": { "name": "Bolt of Linen Cloth", "qty": 1 },
+    "materials": [{ "name": "Linen Cloth", "qty": 2, "note": "drops from level 1–19 humanoids" }],
+    "source": { "kind": "trainer", "detail": "Learned automatically with Apprentice Tailoring" }
+  },
+  {
+    "id": "linen-belt",
+    "name": "Linen Belt",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 15,
+    "thresholds": { "orange": 15, "yellow": 50, "green": 68, "gray": 85 },
+    "materials": [
+      { "name": "Bolt of Linen Cloth", "qty": 1 },
+      { "name": "Coarse Thread", "qty": 1, "note": "vendor-sold (Tailoring Supplies)" }
+    ],
+    "source": { "kind": "trainer", "detail": "Any Tailoring trainer" }
+  },
+  {
+    "id": "bolt-of-woolen-cloth",
+    "name": "Bolt of Woolen Cloth",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 55,
+    "produces": { "name": "Bolt of Woolen Cloth", "qty": 1 },
+    "materials": [{ "name": "Wool Cloth", "qty": 3, "note": "drops from level 15–30 humanoids" }],
+    "source": { "kind": "trainer", "detail": "Any Tailoring trainer" }
+  },
+  {
+    "id": "woolen-cape",
+    "name": "Woolen Cape",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 55,
+    "materials": [
+      { "name": "Bolt of Woolen Cloth", "qty": 1 },
+      { "name": "Fine Thread", "qty": 1, "note": "vendor-sold (Tailoring Supplies)" }
+    ],
+    "source": { "kind": "trainer", "detail": "Any Tailoring trainer" }
+  },
+  {
+    "id": "double-stitched-woolen-shoulders",
+    "name": "Double-stitched Woolen Shoulders",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 85,
+    "thresholds": { "orange": 85, "yellow": 110, "green": 128, "gray": 145 },
+    "materials": [
+      { "name": "Bolt of Woolen Cloth", "qty": 3 },
+      { "name": "Fine Thread", "qty": 2 }
+    ],
+    "source": { "kind": "trainer", "detail": "Any Tailoring trainer" },
+    "note": "Forever added a spell-power variant of this recipe."
+  },
+  {
+    "id": "bolt-of-silk-cloth",
+    "name": "Bolt of Silk Cloth",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 100,
+    "thresholds": { "orange": 100, "yellow": 110, "green": 115, "gray": 120 },
+    "produces": { "name": "Bolt of Silk Cloth", "qty": 1 },
+    "materials": [{ "name": "Silk Cloth", "qty": 4, "note": "drops from level 26–40 humanoids" }],
+    "source": { "kind": "trainer", "detail": "Any Tailoring trainer" }
+  },
+  {
+    "id": "azure-silk-hood",
+    "name": "Azure Silk Hood",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 120,
+    "materials": [
+      { "name": "Bolt of Silk Cloth", "qty": 2 },
+      { "name": "Blue Dye", "qty": 2, "note": "vendor-sold (Tailoring Supplies)" },
+      { "name": "Fine Thread", "qty": 1 }
+    ],
+    "source": { "kind": "trainer", "detail": "Any Tailoring trainer" },
+    "note": "Forever added a spell-power variant of this recipe."
+  },
+  {
+    "id": "small-silk-pack",
+    "name": "Small Silk Pack",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 125,
+    "materials": [
+      { "name": "Bolt of Silk Cloth", "qty": 3 },
+      { "name": "Heavy Leather", "qty": 2, "note": "Skinning, or the auction house" },
+      { "name": "Fine Thread", "qty": 3 }
+    ],
+    "source": { "kind": "trainer", "detail": "Any Tailoring trainer" }
+  },
+  {
+    "id": "bolt-of-mageweave",
+    "name": "Bolt of Mageweave",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 140,
+    "produces": { "name": "Bolt of Mageweave", "qty": 1 },
+    "materials": [{ "name": "Mageweave Cloth", "qty": 5, "note": "drops from level 41–50 humanoids" }],
+    "source": { "kind": "trainer", "detail": "Expert Tailoring trainers (Journeyman trainers don't teach it)" }
+  },
+  {
+    "id": "crimson-silk-vest",
+    "name": "Crimson Silk Vest",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 150,
+    "materials": [
+      { "name": "Bolt of Silk Cloth", "qty": 4 },
+      { "name": "Red Dye", "qty": 2, "note": "vendor-sold (Tailoring Supplies)" },
+      { "name": "Fine Thread", "qty": 2 }
+    ],
+    "source": { "kind": "trainer", "detail": "Expert Tailoring trainers" }
+  },
+  {
+    "id": "azure-silk-cloak",
+    "name": "Azure Silk Cloak",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 140,
+    "materials": [
+      { "name": "Bolt of Silk Cloth", "qty": 3 },
+      { "name": "Blue Dye", "qty": 2 },
+      { "name": "Fine Thread", "qty": 2 }
+    ],
+    "source": { "kind": "vendor", "detail": "Pattern sold by Jun'ha, Hammerfall, Arathi Highlands (Horde) and Norvin Alderman, Dalaran, Alterac Mountains (Alliance) — binds when picked up" }
+  },
+  {
+    "id": "crimson-silk-pantaloons",
+    "name": "Crimson Silk Pantaloons",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 160,
+    "materials": [
+      { "name": "Bolt of Silk Cloth", "qty": 4 },
+      { "name": "Red Dye", "qty": 2 },
+      { "name": "Silken Thread", "qty": 2, "note": "vendor-sold (Tailoring Supplies)" }
+    ],
+    "source": { "kind": "trainer", "detail": "Expert Tailoring trainers" }
+  },
+  {
+    "id": "black-mageweave-leggings",
+    "name": "Black Mageweave Leggings",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 170,
+    "materials": [
+      { "name": "Bolt of Mageweave", "qty": 2 },
+      { "name": "Silken Thread", "qty": 3 }
+    ],
+    "source": { "kind": "trainer", "detail": "Expert Tailoring trainers" },
+    "note": "One wiki table also lists this recipe at skill 205; the route crafts it from 185, consistent with 170."
+  },
+  {
+    "id": "black-mageweave-shoulders",
+    "name": "Black Mageweave Shoulders",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 190,
+    "materials": [
+      { "name": "Bolt of Mageweave", "qty": 3 },
+      { "name": "Heavy Silken Thread", "qty": 2, "note": "vendor-sold (Tailoring Supplies)" }
+    ],
+    "source": { "kind": "trainer", "detail": "Artisan Tailoring trainers only (Daryl Stack, Tarren Mill; Timothy Worthington, Theramore)" }
+  },
+  {
+    "id": "bolt-of-runecloth",
+    "name": "Bolt of Runecloth",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 205,
+    "produces": { "name": "Bolt of Runecloth", "qty": 1 },
+    "materials": [{ "name": "Runecloth", "qty": 5, "note": "drops from level 51–60 humanoids" }],
+    "source": { "kind": "trainer", "detail": "Artisan Tailoring trainers" }
+  },
+  {
+    "id": "red-mageweave-bag",
+    "name": "Red Mageweave Bag",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 195,
+    "materials": [
+      { "name": "Bolt of Mageweave", "qty": 5 },
+      { "name": "Red Dye", "qty": 2 },
+      { "name": "Heavy Silken Thread", "qty": 2 }
+    ],
+    "source": { "kind": "trainer", "detail": "Artisan Tailoring trainers" }
+  },
+  {
+    "id": "runecloth-belt",
+    "name": "Runecloth Belt",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 210,
+    "materials": [
+      { "name": "Bolt of Runecloth", "qty": 3 },
+      { "name": "Rune Thread", "qty": 1, "note": "vendor-sold — Alliance can't buy it in Theramore, so stock up first" }
+    ],
+    "source": { "kind": "trainer", "detail": "Artisan Tailoring trainers" }
+  },
+  {
+    "id": "runecloth-gloves",
+    "name": "Runecloth Gloves",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 230,
+    "materials": [
+      { "name": "Bolt of Runecloth", "qty": 4 },
+      { "name": "Rugged Leather", "qty": 4, "note": "Skinning, or the auction house" },
+      { "name": "Rune Thread", "qty": 1 }
+    ],
+    "source": { "kind": "vendor", "detail": "Pattern sold by Qia, Winterspring — binds when picked up, so buy it on your tailor" }
+  },
+  {
+    "id": "brightcloth-cloak",
+    "name": "Brightcloth Cloak",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 230,
+    "materials": [
+      { "name": "Bolt of Runecloth", "qty": 4 },
+      { "name": "Gold Bar", "qty": 2 },
+      { "name": "Rune Thread", "qty": 1 }
+    ],
+    "source": { "kind": "world-drop", "detail": "Pattern: Brightcloth Cloak — world drop, check the auction house" }
+  },
+  {
+    "id": "runecloth-cuffs",
+    "name": "Runecloth Cuffs",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 250,
+    "materials": [
+      { "name": "Bolt of Runecloth", "qty": 5 },
+      { "name": "Ironweb Spider Silk", "qty": 1, "note": "drops from high-level spiders, or the auction house" },
+      { "name": "Rune Thread", "qty": 1 }
+    ],
+    "source": { "kind": "vendor", "detail": "Pattern sold by Pexmit in Mount Hyjal (hard to find); Horde can also earn it from the quest Threading a Solution" },
+    "note": "Threading a Solution is given by Kal'tinzan in Elderwild, Mount Hyjal — level 54, tailors only, needs 6 Bolt of Runecloth, after the quests Final Death and Blight No More. The pattern binds when picked up."
+  },
+  {
+    "id": "runecloth-shoulders",
+    "name": "Runecloth Shoulders",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 260,
+    "materials": [
+      { "name": "Bolt of Runecloth", "qty": 7 },
+      { "name": "Ironweb Spider Silk", "qty": 2 },
+      { "name": "Rugged Leather", "qty": 4 },
+      { "name": "Rune Thread", "qty": 1 }
+    ],
+    "source": { "kind": "world-drop", "detail": "Pattern: Runecloth Shoulders — world drop, check the auction house" }
+  },
+  {
+    "id": "wizardweave-turban",
+    "name": "Wizardweave Turban",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 260,
+    "materials": [
+      { "name": "Bolt of Runecloth", "qty": 6 },
+      { "name": "Dream Dust", "qty": 4 },
+      { "name": "Star Ruby", "qty": 1 },
+      { "name": "Rune Thread", "qty": 1 }
+    ],
+    "source": { "kind": "world-drop", "detail": "Pattern: Wizardweave Turban — rare world drop, check the auction house" }
+  },
+  {
+    "id": "faction-banner",
+    "name": "Faction Banner",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 20,
+    "materials": [
+      { "name": "Bolt of Linen Cloth", "qty": 1 },
+      { "name": "Coarse Thread", "qty": 1 }
+    ],
+    "source": { "kind": "trainer", "detail": "Any Tailoring trainer at skill 20, or the Camping 101: Tailoring quest in starting zones" },
+    "effect": "Camp item: a banner for your faction with a Spirit buff like Divine Spirit (doesn't stack with it)"
+  },
+  {
+    "id": "spinning-wheel",
+    "name": "Spinning Wheel",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 140,
+    "materials": [
+      { "name": "Bolt of Silk Cloth", "qty": 5 },
+      { "name": "Fine Thread", "qty": 3 },
+      { "name": "Simple Wood", "qty": 2, "note": "vendor-sold" }
+    ],
+    "source": { "kind": "world-drop", "detail": "Blueprint drops from the Unstable Sentinel in the City of Dalaran dungeon" },
+    "effect": "Camp item: a Tailoring workstation required to make some Tailoring materials; also gives the Faction Banner buff"
+  },
+  {
+    "id": "loom",
+    "name": "Loom",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 300,
+    "materials": [
+      { "name": "Bolt of Runecloth", "qty": 4 },
+      { "name": "Simple Wood", "qty": 4, "note": "vendor-sold" },
+      { "name": "Bottled Screams", "qty": 1 }
+    ],
+    "source": { "kind": "dungeon-boss", "detail": "Blueprint drops from Baroness Anastari, Stratholme" },
+    "effect": "Camp item: the workstation 22 high-end patterns need (from skill 285); anyone at the camp can use it for 15 minutes. Also gives the Faction Banner buff",
+    "note": "Each Loom is used up when placed and needs Tailoring 300 to place — other tailors sell them on the auction house."
+  }
+]

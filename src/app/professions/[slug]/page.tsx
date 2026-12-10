@@ -132,7 +132,11 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       </Section>
 
       <Section id="route" title="Leveling route 1–300">
-        <RouteTable route={route} recipes={recipes} />
+        <RouteTable
+          route={route}
+          recipes={recipes}
+          gatherIcon={professionIcons[profession.id]}
+        />
       </Section>
 
       <Section id="forever" title={`Notable Forever-new ${profession.name} recipes`}>
@@ -142,7 +146,9 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       <Section id="shopping" title="Total shopping list">
         <p className="mb-4 text-sm text-ink-muted">
           Summed automatically from the route above (primary recipes and quest hand-ins;
-          alternatives replace a step, so buy for one or the other).
+          alternatives replace a step, so buy for one or the other). Bolts, bars, and other
+          intermediates you make along the route are netted out — any extra you need is
+          counted as the raw cloth or ore.
         </p>
         <ShoppingList lines={shopping} />
       </Section>

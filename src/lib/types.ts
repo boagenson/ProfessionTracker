@@ -88,6 +88,20 @@ export interface Recipe {
     detail?: string;
     cost?: string;
   };
+  /**
+   * What one craft makes, when another recipe consumes it (bolts, bars).
+   * Lets the shopping list net out intermediates you craft along the route.
+   */
+  produces?: {
+    name: string;
+    qty: number;
+    /**
+     * What the shopping list does when later steps need more than the route
+     * crafts: "craft" (default) expands the extra into this recipe's
+     * materials; "buy" lists the extra as the item itself (e.g. leather).
+     */
+    shortfall?: "craft" | "buy";
+  };
   /** Buff / use text, e.g. "Well fed: +20 Stamina". */
   effect?: string;
   note?: string;
@@ -105,6 +119,12 @@ export interface CraftStep {
   hardcoreNote?: string;
   /** Each alternative replaces the whole step. Excluded from the shopping list. */
   alternatives?: { recipeId: string; crafts: number; note?: string }[];
+  /**
+   * Further recipes crafted within the same skill range, after the primary one
+   * (e.g. "3× Gold Power Core, then 5× Gyrochronatom"). Counted in the
+   * shopping list.
+   */
+  also?: { recipeId: string; crafts: number; note?: string }[];
 }
 
 /**

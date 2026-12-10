@@ -1,0 +1,297 @@
+[
+  {
+    "id": "rough-sharpening-stone",
+    "name": "Rough Sharpening Stone",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 1,
+    "materials": [{ "name": "Rough Stone", "qty": 1, "note": "Mining, or the auction house" }],
+    "source": { "kind": "trainer", "detail": "Learned with Apprentice Blacksmithing" }
+  },
+  {
+    "id": "rough-grinding-stone",
+    "name": "Rough Grinding Stone",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 25,
+    "materials": [{ "name": "Rough Stone", "qty": 2 }],
+    "source": { "kind": "trainer", "detail": "Any Blacksmithing trainer" }
+  },
+  {
+    "id": "coarse-grinding-stone",
+    "name": "Coarse Grinding Stone",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 50,
+    "produces": { "name": "Coarse Grinding Stone", "qty": 1 },
+    "materials": [{ "name": "Coarse Stone", "qty": 2 }],
+    "source": { "kind": "trainer", "detail": "Any Blacksmithing trainer" }
+  },
+  {
+    "id": "rough-bronze-leggings",
+    "name": "Rough Bronze Leggings",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 80,
+    "materials": [{ "name": "Bronze Bar", "qty": 6, "note": "Mining (smelt Copper + Tin), or the auction house" }],
+    "source": { "kind": "trainer", "detail": "Journeyman Blacksmithing trainers" }
+  },
+  {
+    "id": "patterned-bronze-bracers",
+    "name": "Patterned Bronze Bracers",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 95,
+    "materials": [
+      { "name": "Bronze Bar", "qty": 5 },
+      { "name": "Coarse Grinding Stone", "qty": 2 }
+    ],
+    "source": { "kind": "trainer", "detail": "Journeyman Blacksmithing trainers" }
+  },
+  {
+    "id": "heavy-grinding-stone",
+    "name": "Heavy Grinding Stone",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 100,
+    "produces": { "name": "Heavy Grinding Stone", "qty": 1 },
+    "materials": [{ "name": "Heavy Stone", "qty": 3 }],
+    "source": { "kind": "trainer", "detail": "Journeyman Blacksmithing trainers" }
+  },
+  {
+    "id": "silvered-bronze-boots",
+    "name": "Silvered Bronze Boots",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 105,
+    "materials": [
+      { "name": "Bronze Bar", "qty": 6 },
+      { "name": "Silver Bar", "qty": 1 },
+      { "name": "Coarse Grinding Stone", "qty": 2 }
+    ],
+    "source": { "kind": "trainer", "detail": "Journeyman Blacksmithing trainers" }
+  },
+  {
+    "id": "silvered-bronze-gauntlets",
+    "name": "Silvered Bronze Gauntlets",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 110,
+    "materials": [
+      { "name": "Bronze Bar", "qty": 8 },
+      { "name": "Silver Bar", "qty": 1 },
+      { "name": "Coarse Grinding Stone", "qty": 2 }
+    ],
+    "source": { "kind": "trainer", "detail": "Journeyman Blacksmithing trainers" }
+  },
+  {
+    "id": "green-iron-bracers",
+    "name": "Green Iron Bracers",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 140,
+    "materials": [
+      { "name": "Iron Bar", "qty": 6 },
+      { "name": "Green Dye", "qty": 1, "note": "vendor-sold (Leatherworking Supplies, e.g. Tamar in Orgrimmar, Bombus Finespindle in Ironforge)" }
+    ],
+    "source": { "kind": "trainer", "detail": "Expert trainers only: Saru Steelfury (Orgrimmar) or Bengus Deepforge (Ironforge)" }
+  },
+  {
+    "id": "solid-grinding-stone",
+    "name": "Solid Grinding Stone",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 175,
+    "produces": { "name": "Solid Grinding Stone", "qty": 1 },
+    "materials": [{ "name": "Solid Stone", "qty": 4 }],
+    "source": { "kind": "trainer", "detail": "Expert Blacksmithing trainers" }
+  },
+  {
+    "id": "solid-sharpening-stone",
+    "name": "Solid Sharpening Stone",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 175,
+    "materials": [{ "name": "Solid Stone", "qty": 1 }],
+    "source": { "kind": "trainer", "detail": "Expert Blacksmithing trainers" }
+  },
+  {
+    "id": "golden-scale-bracers",
+    "name": "Golden Scale Bracers",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 160,
+    "thresholds": { "orange": 160, "yellow": 185, "green": 198, "gray": 210 },
+    "materials": [
+      { "name": "Steel Bar", "qty": 5, "note": "with Mining 165, smelt from Iron Bar + Coal" },
+      { "name": "Heavy Grinding Stone", "qty": 2 }
+    ],
+    "source": { "kind": "trainer", "detail": "Expert Blacksmithing trainers" }
+  },
+  {
+    "id": "mithril-plate-pants",
+    "name": "Mithril Plate Pants",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 185,
+    "materials": [{ "name": "Mithril Bar", "qty": 12 }],
+    "source": { "kind": "trainer", "detail": "Expert Blacksmithing trainers" }
+  },
+  {
+    "id": "heavy-mithril-axe",
+    "name": "Heavy Mithril Axe",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 185,
+    "materials": [
+      { "name": "Mithril Bar", "qty": 12 },
+      { "name": "Citrine", "qty": 2 },
+      { "name": "Solid Grinding Stone", "qty": 1 },
+      { "name": "Heavy Leather", "qty": 4 }
+    ],
+    "source": { "kind": "trainer", "detail": "Expert Blacksmithing trainers" }
+  },
+  {
+    "id": "mithril-coif",
+    "name": "Mithril Coif",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 205,
+    "materials": [
+      { "name": "Mithril Bar", "qty": 10 },
+      { "name": "Mageweave Cloth", "qty": 6 }
+    ],
+    "source": { "kind": "trainer", "detail": "Only Brikk Keencraft in Booty Bay — the Orgrimmar and Ironforge trainers don't teach it" }
+  },
+  {
+    "id": "dense-sharpening-stone",
+    "name": "Dense Sharpening Stone",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 225,
+    "materials": [{ "name": "Dense Stone", "qty": 1 }],
+    "source": { "kind": "trainer", "detail": "Artisan trainer (Brikk Keencraft, Booty Bay)" }
+  },
+  {
+    "id": "big-black-mace",
+    "name": "Big Black Mace",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 205,
+    "materials": [
+      { "name": "Mithril Bar", "qty": 16 },
+      { "name": "Shadowgem", "qty": 4 },
+      { "name": "Thick Leather", "qty": 2 },
+      { "name": "Black Pearl", "qty": 1 },
+      { "name": "Solid Grinding Stone", "qty": 1 }
+    ],
+    "source": { "kind": "trainer", "detail": "Artisan trainer (Brikk Keencraft, Booty Bay)" }
+  },
+  {
+    "id": "heavy-mithril-boots",
+    "name": "Heavy Mithril Boots",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 210,
+    "materials": [
+      { "name": "Mithril Bar", "qty": 14 },
+      { "name": "Thick Leather", "qty": 4 }
+    ],
+    "source": { "kind": "trainer", "detail": "Artisan trainer (Brikk Keencraft, Booty Bay)" }
+  },
+  {
+    "id": "imperial-plate-belt",
+    "name": "Imperial Plate Belt",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 240,
+    "materials": [
+      { "name": "Thorium Bar", "qty": 22 },
+      { "name": "Rugged Leather", "qty": 6 },
+      { "name": "Aquamarine", "qty": 1 }
+    ],
+    "source": { "kind": "quest", "detail": "Quest Imperial Plate Belt from Derotain Mudsipper, Tanaris (level 50; do A Blue Light Bargain first)" },
+    "note": "One wiki table lists this plan at 265; the recipe database and the leveling route both put it at 240."
+  },
+  {
+    "id": "imperial-plate-bracers",
+    "name": "Imperial Plate Bracers",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 245,
+    "materials": [
+      { "name": "Thorium Bar", "qty": 20 },
+      { "name": "Star Ruby", "qty": 1 }
+    ],
+    "source": { "kind": "quest", "detail": "Quest Imperial Plate Bracer from Derotain Mudsipper, Tanaris (level 50)" },
+    "note": "One wiki table lists this plan at 270; the recipe database and the leveling route both put it at 245."
+  },
+  {
+    "id": "imperial-plate-boots",
+    "name": "Imperial Plate Boots",
+    "newInForever": false,
+    "verified": false,
+    "skillLearned": 270,
+    "materials": [
+      { "name": "Thorium Bar", "qty": 34 },
+      { "name": "Star Ruby", "qty": 1 },
+      { "name": "Aquamarine", "qty": 1 }
+    ],
+    "source": { "kind": "quest", "detail": "Quest Imperial Plate Boots from Derotain Mudsipper, Tanaris" },
+    "note": "Learn skill comes from the leveling route (crafted from 270); a wiki table lists 295. Not yet confirmed."
+  },
+  {
+    "id": "imperial-plate-leggings",
+    "name": "Imperial Plate Leggings",
+    "newInForever": false,
+    "verified": false,
+    "skillLearned": 290,
+    "materials": [
+      { "name": "Thorium Bar", "qty": 44 },
+      { "name": "Star Ruby", "qty": 2 }
+    ],
+    "source": { "kind": "quest", "detail": "Quest Imperial Plate Leggings from Derotain Mudsipper, Tanaris" },
+    "note": "Learn skill comes from the leveling route (crafted from 290); a wiki table lists 300. Not yet confirmed."
+  },
+  {
+    "id": "sharpening-wheel",
+    "name": "Sharpening Wheel",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 20,
+    "materials": [
+      { "name": "Rough Stone", "qty": 1 },
+      { "name": "Copper Bar", "qty": 1 }
+    ],
+    "source": { "kind": "trainer", "detail": "Any Blacksmithing trainer at skill 20, or the Camping 101: Blacksmithing quest in starting zones" },
+    "effect": "Camp item: Strength buff like Strength of Earth Totem (doesn't stack with it)"
+  },
+  {
+    "id": "anvil",
+    "name": "Anvil",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 140,
+    "materials": [
+      { "name": "Bronze Bar", "qty": 5 },
+      { "name": "Coarse Grinding Stone", "qty": 2 },
+      { "name": "Medium Leather", "qty": 2 }
+    ],
+    "source": { "kind": "dungeon-boss", "detail": "Blueprint drops from Gilnid, The Deadmines" },
+    "effect": "Camp item: an anvil at your camp, so you can craft plans that need one; also gives the Sharpening Wheel buff"
+  },
+  {
+    "id": "master-forge",
+    "name": "Master Forge",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 300,
+    "materials": [
+      { "name": "Thorium Bar", "qty": 5 },
+      { "name": "Rugged Leather", "qty": 2 },
+      { "name": "Golem Heart", "qty": 1 }
+    ],
+    "source": { "kind": "dungeon-boss", "detail": "Blueprint drops from Golem Lord Argelmach, Blackrock Depths" },
+    "effect": "Camp item: workstation some Blacksmithing plans need; also gives the Sharpening Wheel buff"
+  }
+]

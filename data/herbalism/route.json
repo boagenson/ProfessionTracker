@@ -1,0 +1,106 @@
+{
+  "professionId": "herbalism",
+  "intro": "Herbalism levels by picking: walk a loop with Find Herbs on and pick everything you pass. Find Herbs starts switched off — enable it in the Professions window, and again after every death. Herbs respawn fast, so on foot a small loop beats a long one. The number after each herb is the skill it needs.",
+  "steps": [
+    {
+      "kind": "gather",
+      "from": 1,
+      "to": 70,
+      "what": "Pick herbs in your starting zone",
+      "nodes": "Peacebloom (1), Silverleaf (1), Earthroot (15)",
+      "zones": [
+        { "name": "Durotar · Mulgore · Tirisfal Glades", "note": "Horde" },
+        { "name": "Elwynn Forest · Dun Morogh · Teldrassil", "note": "Alliance" },
+        { "name": "Zephras Isle", "note": "both factions — the Harvesting Windstones quest in Thendal Village rewards Wild Harvest, which teaches Herbalism" }
+      ],
+      "note": "Herbs respawn so fast here that on foot you often can't finish a lap — run small circles and pick what you see. Earthroot grows on ledges and hillsides."
+    },
+    {
+      "kind": "milestone",
+      "at": 50,
+      "title": "Train Journeyman Herbalism",
+      "detail": "Available at skill 50 from any full Herbalism trainer. Do it before you leave the starting zones — the Junior trainers there stop at 75."
+    },
+    {
+      "kind": "gather",
+      "from": 70,
+      "to": 115,
+      "what": "Pick Mageroyal and Briarthorn",
+      "nodes": "Mageroyal (50), Briarthorn (70), Stranglekelp (85)",
+      "zones": [
+        { "name": "Silverpine Forest", "note": "Horde — the lower part respawns fast enough for small circles" },
+        { "name": "Loch Modan", "note": "Alliance — Kali Healtouch in Thelsamar trains Journeyman, so no trip back to Ironforge" },
+        { "name": "Darkshore", "note": "Alliance — herbs everywhere; extend the loop into the upper part of the zone" }
+      ],
+      "note": "Stranglekelp grows only underwater."
+    },
+    {
+      "kind": "gather",
+      "from": 115,
+      "to": 170,
+      "what": "Pick Bruiseweed, Wild Steelbloom, and Kingsblood",
+      "nodes": "Bruiseweed (100), Wild Steelbloom (115), Kingsblood (125), Liferoot (150)",
+      "zones": [
+        { "name": "Hillsbrad Foothills", "note": "Horde can train Expert from Aranae Venomblood in Tarren Mill" },
+        { "name": "Stonetalon Mountains" }
+      ],
+      "note": "Bonus skill lets you pick early — with +5, Kingsblood is pickable from 120."
+    },
+    {
+      "kind": "milestone",
+      "at": 125,
+      "title": "Train Expert Herbalism",
+      "detail": "Available at skill 125. Train it before 150 — you get no skill-ups past 150 without it."
+    },
+    {
+      "kind": "gather",
+      "from": 170,
+      "to": 205,
+      "what": "Pick Fadeleaf, Goldthorn, and Khadgar's Whisker",
+      "nodes": "Kingsblood (125), Liferoot (150), Fadeleaf (160), Goldthorn (170), Khadgar's Whisker (185)",
+      "zones": [
+        { "name": "Stranglethorn Vale", "note": "two trainers in the zone: Flora Silverwind in Booty Bay (both factions) and Angrun at Grom'gol (Horde)" },
+        { "name": "Arathi Highlands", "note": "no Herbalism trainer here" }
+      ]
+    },
+    {
+      "kind": "milestone",
+      "at": 200,
+      "title": "Train Artisan Herbalism",
+      "detail": "Available at skill 200. Train it before moving on — Tanaris and Searing Gorge have no Herbalism trainer, so skipping it means flying back at 225."
+    },
+    {
+      "kind": "gather",
+      "from": 205,
+      "to": 230,
+      "what": "Pick Firebloom and Purple Lotus",
+      "nodes": "Firebloom (205), Purple Lotus (210)",
+      "zones": [
+        { "name": "Tanaris" },
+        { "name": "Searing Gorge" }
+      ]
+    },
+    {
+      "kind": "gather",
+      "from": 230,
+      "to": 270,
+      "what": "Pick Sungrass and Golden Sansam",
+      "nodes": "Purple Lotus (210), Sungrass (230), Ghost Mushroom (245), Golden Sansam (260)",
+      "zones": [
+        { "name": "The Hinterlands", "note": "compact zone; a cave holds many Ghost Mushrooms once you reach 245" }
+      ]
+    },
+    {
+      "kind": "gather",
+      "from": 270,
+      "to": 300,
+      "what": "Pick Dreamfoil, Mountain Silversage, and Plaguebloom",
+      "nodes": "Sungrass (230), Gromsblood (250), Golden Sansam (260), Dreamfoil (270), Mountain Silversage (280), Plaguebloom (285)",
+      "zones": [
+        { "name": "Felwood" },
+        { "name": "Un'Goro Crater", "note": "or any level 50–60 zone" }
+      ],
+      "note": "Goldthorn Tea (+15 Herbalism) helps on this last stretch."
+    }
+  ]
+}

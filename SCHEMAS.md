@@ -63,6 +63,12 @@ profession index; professions without a guide render as "coming soon".
   (`orange` = first craftable = `skillLearned`; `gray` = no more skill-ups).
   Omit the whole object when undocumented.
 - `materials: []` is allowed only with `verified: false` (enforced by tests).
+- `produces` — optional `{ "name": "Bolt of Linen Cloth", "qty": 1 }`: what one craft
+  makes, for intermediates other recipes consume (bolts, bars). The shopping list
+  subtracts what the route's own craft steps produce and expands any shortfall into
+  this recipe's materials. Add `"shortfall": "buy"` when the extra should be listed as
+  the item itself instead (e.g. Light Leather — you buy or skin it, you don't craft it
+  from scraps).
 - `source.kind`: `"trainer" | "vendor" | "world-drop" | "dungeon-boss" | "quest"`.
 
 ## `data/<id>/route.json` — leveling route
@@ -82,6 +88,9 @@ and `milestone`.
       "hardcoreNote": "Optional per-step Hardcore advice.",
       "alternatives": [
         { "recipeId": "mithril-head-trout", "crafts": 55, "note": "Optional." }
+      ],
+      "also": [
+        { "recipeId": "another-recipe", "crafts": 5, "note": "Optional." }
       ]
     },
     {
@@ -115,10 +124,14 @@ Rules (enforced by `npm test`):
 - `recipeId` (and every alternative's) must exist in `recipes.json`, be learnable
   at or below `from`, and not be gray before `to`.
 - An **alternative replaces its whole step** and is excluded from the shopping list.
+- `also` lists further recipes crafted in the same range after the primary one
+  ("3× Gold Power Core, then 5× Gyrochronatom"). They **are** on the shopping list,
+  and the primary's crafts plus all `also` crafts must cover `to − from`.
 - Milestone `materials` (quest hand-ins) **are** added to the shopping list.
 
 ## The shopping list is computed
 
 `computeShoppingList` ([src/lib/shopping.ts](src/lib/shopping.ts)) sums
-`crafts × materials` over craft steps plus milestone hand-ins. It is never
+`crafts × materials` over craft steps plus milestone hand-ins, then nets out
+intermediates the route crafts itself (see `produces`). It is never
 written by hand; change the route and the list follows.

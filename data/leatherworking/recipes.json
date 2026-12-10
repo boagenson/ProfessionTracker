@@ -1,0 +1,582 @@
+[
+  {
+    "id": "light-leather",
+    "name": "Light Leather",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 1,
+    "produces": {
+      "name": "Light Leather",
+      "qty": 1,
+      "shortfall": "buy"
+    },
+    "materials": [
+      {
+        "name": "Ruined Leather Scraps",
+        "qty": 3,
+        "note": "Skinning, or the auction house"
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Learned with Apprentice Leatherworking"
+    }
+  },
+  {
+    "id": "cured-light-hide",
+    "name": "Cured Light Hide",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 30,
+    "produces": {
+      "name": "Cured Light Hide",
+      "qty": 1
+    },
+    "materials": [
+      {
+        "name": "Light Hide",
+        "qty": 1
+      },
+      {
+        "name": "Salt",
+        "qty": 1,
+        "note": "vendor-sold (Leatherworking Supplies)"
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Any Leatherworking trainer"
+    }
+  },
+  {
+    "id": "light-armor-kit",
+    "name": "Light Armor Kit",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 1,
+    "materials": [
+      {
+        "name": "Light Leather",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Learned with Apprentice Leatherworking"
+    }
+  },
+  {
+    "id": "embossed-leather-gloves",
+    "name": "Embossed Leather Gloves",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 40,
+    "materials": [
+      {
+        "name": "Light Leather",
+        "qty": 3
+      },
+      {
+        "name": "Coarse Thread",
+        "qty": 2,
+        "note": "vendor-sold (Leatherworking Supplies)"
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Any Leatherworking trainer"
+    }
+  },
+  {
+    "id": "embossed-leather-pants",
+    "name": "Embossed Leather Pants",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 50,
+    "materials": [
+      {
+        "name": "Light Leather",
+        "qty": 6
+      },
+      {
+        "name": "Coarse Thread",
+        "qty": 2
+      },
+      {
+        "name": "Cured Light Hide",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Any Leatherworking trainer"
+    }
+  },
+  {
+    "id": "cured-medium-hide",
+    "name": "Cured Medium Hide",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 75,
+    "produces": {
+      "name": "Cured Medium Hide",
+      "qty": 1
+    },
+    "materials": [
+      {
+        "name": "Medium Hide",
+        "qty": 1
+      },
+      {
+        "name": "Salt",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Journeyman Leatherworking trainers"
+    }
+  },
+  {
+    "id": "fine-leather-belt",
+    "name": "Fine Leather Belt",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 55,
+    "produces": {
+      "name": "Fine Leather Belt",
+      "qty": 1
+    },
+    "materials": [
+      {
+        "name": "Light Leather",
+        "qty": 6
+      },
+      {
+        "name": "Coarse Thread",
+        "qty": 2
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Any Leatherworking trainer"
+    }
+  },
+  {
+    "id": "dark-leather-belt",
+    "name": "Dark Leather Belt",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 100,
+    "materials": [
+      {
+        "name": "Fine Thread",
+        "qty": 2,
+        "note": "vendor-sold (Leatherworking Supplies)"
+      },
+      {
+        "name": "Fine Leather Belt",
+        "qty": 1
+      },
+      {
+        "name": "Cured Medium Hide",
+        "qty": 1
+      },
+      {
+        "name": "Gray Dye",
+        "qty": 1,
+        "note": "vendor-sold (Leatherworking Supplies)"
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Journeyman Leatherworking trainers"
+    }
+  },
+  {
+    "id": "heavy-leather",
+    "name": "Heavy Leather",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 125,
+    "produces": {
+      "name": "Heavy Leather",
+      "qty": 1,
+      "shortfall": "buy"
+    },
+    "materials": [
+      {
+        "name": "Medium Leather",
+        "qty": 5
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Journeyman Leatherworking trainers"
+    }
+  },
+  {
+    "id": "cured-heavy-hide",
+    "name": "Cured Heavy Hide",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 125,
+    "produces": {
+      "name": "Cured Heavy Hide",
+      "qty": 1
+    },
+    "materials": [
+      {
+        "name": "Heavy Hide",
+        "qty": 1
+      },
+      {
+        "name": "Salt",
+        "qty": 3
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Journeyman Leatherworking trainers"
+    }
+  },
+  {
+    "id": "hillmans-leather-gloves",
+    "name": "Hillman's Leather Gloves",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 120,
+    "materials": [
+      {
+        "name": "Medium Leather",
+        "qty": 14
+      },
+      {
+        "name": "Fine Thread",
+        "qty": 4
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Journeyman Leatherworking trainers"
+    }
+  },
+  {
+    "id": "barbaric-shoulders",
+    "name": "Barbaric Shoulders",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 150,
+    "materials": [
+      {
+        "name": "Heavy Leather",
+        "qty": 8
+      },
+      {
+        "name": "Fine Thread",
+        "qty": 2
+      },
+      {
+        "name": "Cured Heavy Hide",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Expert trainers: Una (Thunder Bluff) or Telonis (Darnassus) — the Journeyman trainers don't teach it"
+    }
+  },
+  {
+    "id": "barbaric-leggings",
+    "name": "Barbaric Leggings",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 145,
+    "materials": [
+      {
+        "name": "Heavy Leather",
+        "qty": 10
+      },
+      {
+        "name": "Fine Thread",
+        "qty": 2
+      },
+      {
+        "name": "Moss Agate",
+        "qty": 1,
+        "note": "auction house"
+      }
+    ],
+    "source": {
+      "kind": "vendor",
+      "detail": "Pattern sold by Jandia (Freewind Post, Thousand Needles — Horde) and Lardan (Astranaar, Ashenvale — Alliance)"
+    },
+    "note": "The pattern binds when picked up."
+  },
+  {
+    "id": "guardian-gloves",
+    "name": "Guardian Gloves",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 165,
+    "materials": [
+      {
+        "name": "Heavy Leather",
+        "qty": 4
+      },
+      {
+        "name": "Cured Heavy Hide",
+        "qty": 1
+      },
+      {
+        "name": "Silken Thread",
+        "qty": 1,
+        "note": "vendor-sold (Leatherworking Supplies)"
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Expert trainers: Una (Thunder Bluff) or Telonis (Darnassus) — the Journeyman trainers don't teach it"
+    }
+  },
+  {
+    "id": "barbaric-harness",
+    "name": "Barbaric Harness",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 165,
+    "materials": [
+      {
+        "name": "Heavy Leather",
+        "qty": 14
+      },
+      {
+        "name": "Fine Thread",
+        "qty": 2
+      },
+      {
+        "name": "Iron Buckle",
+        "qty": 1,
+        "note": "made by Blacksmiths — auction house"
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Expert trainers: Una (Thunder Bluff) or Telonis (Darnassus) — the Journeyman trainers don't teach it"
+    }
+  },
+  {
+    "id": "thick-armor-kit",
+    "name": "Thick Armor Kit",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 175,
+    "materials": [
+      {
+        "name": "Thick Leather",
+        "qty": 5
+      },
+      {
+        "name": "Silken Thread",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Expert trainers: Una (Thunder Bluff) or Telonis (Darnassus) — the Journeyman trainers don't teach it"
+    }
+  },
+  {
+    "id": "nightscape-headband",
+    "name": "Nightscape Headband",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 180,
+    "materials": [
+      {
+        "name": "Thick Leather",
+        "qty": 5
+      },
+      {
+        "name": "Silken Thread",
+        "qty": 2
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Expert trainers: Una (Thunder Bluff) or Telonis (Darnassus) — the Journeyman trainers don't teach it"
+    }
+  },
+  {
+    "id": "nightscape-pants",
+    "name": "Nightscape Pants",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 205,
+    "materials": [
+      {
+        "name": "Thick Leather",
+        "qty": 14
+      },
+      {
+        "name": "Silken Thread",
+        "qty": 4
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Artisan trainers only: Hahrana Ironhide (Camp Mojache, Feralas) or Drakk Stonehand (Aerie Peak, The Hinterlands) — Una and Telonis don't teach it"
+    }
+  },
+  {
+    "id": "blue-suede-shoes",
+    "name": "Blue Suede Shoes",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 235,
+    "materials": [
+      {
+        "name": "Rugged Leather",
+        "qty": 8
+      },
+      {
+        "name": "Blue Dye",
+        "qty": 1,
+        "note": "vendor-sold (Leatherworking Supplies)"
+      },
+      {
+        "name": "Rune Thread",
+        "qty": 1,
+        "note": "vendor-sold (Leatherworking Supplies)"
+      }
+    ],
+    "source": {
+      "kind": "world-drop",
+      "detail": "Pattern: Blue Suede Shoes — buy it on the auction house (the wiki lists no source)"
+    }
+  },
+  {
+    "id": "wicked-leather-gauntlets",
+    "name": "Wicked Leather Gauntlets",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 235,
+    "materials": [
+      {
+        "name": "Rugged Leather",
+        "qty": 8
+      },
+      {
+        "name": "Black Dye",
+        "qty": 1,
+        "note": "vendor-sold (Leatherworking Supplies)"
+      },
+      {
+        "name": "Rune Thread",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "vendor",
+      "detail": "Pattern sold by Werg Thickblade (Tirisfal Glades, Horde) and Leonard Porter (Western Plaguelands, Alliance)"
+    },
+    "note": "The pattern binds when picked up."
+  },
+  {
+    "id": "runic-leather-headband",
+    "name": "Runic Leather Headband",
+    "newInForever": false,
+    "verified": true,
+    "skillLearned": 265,
+    "materials": [
+      {
+        "name": "Rugged Leather",
+        "qty": 14
+      },
+      {
+        "name": "Runecloth",
+        "qty": 10
+      },
+      {
+        "name": "Rune Thread",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "vendor",
+      "detail": "Pattern sold by Jase Farlane, Light's Hope Chapel, Eastern Plaguelands"
+    },
+    "note": "The pattern binds when picked up."
+  },
+  {
+    "id": "camp-tent",
+    "name": "Camp Tent",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 20,
+    "materials": [
+      {
+        "name": "Light Leather",
+        "qty": 5
+      }
+    ],
+    "source": {
+      "kind": "trainer",
+      "detail": "Any Leatherworking trainer at skill 20, or the Camping 101: Leatherworking quest in starting zones"
+    },
+    "effect": "Camp item: if you have no rested XP, grants rested XP worth 5% of a level; the Boosted Rest debuff then blocks it for an hour"
+  },
+  {
+    "id": "tanning-rack",
+    "name": "Tanning Rack",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 140,
+    "materials": [
+      {
+        "name": "Medium Leather",
+        "qty": 5
+      },
+      {
+        "name": "Fine Thread",
+        "qty": 3
+      },
+      {
+        "name": "Simple Wood",
+        "qty": 2
+      }
+    ],
+    "source": {
+      "kind": "dungeon-boss",
+      "detail": "Blueprint drops from Razorclaw the Butcher, Shadowfang Keep"
+    },
+    "note": "Sources disagree on the skill: 140 (wiki, Warcraft Tavern) or 125 (wow-professions.com).",
+    "effect": "Camp item: workstation certain materials need; also gives the Camp Tent bonus"
+  },
+  {
+    "id": "sewing-machine",
+    "name": "Sewing Machine",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 300,
+    "materials": [
+      {
+        "name": "Rugged Leather",
+        "qty": 5
+      },
+      {
+        "name": "Undeath Engine",
+        "qty": 1
+      },
+      {
+        "name": "Rune Thread",
+        "qty": 1
+      }
+    ],
+    "source": {
+      "kind": "dungeon-boss",
+      "detail": "Blueprint drops from Vectus, Scholomance"
+    },
+    "effect": "Camp item: workstation some patterns need (such as Blue Suede Hat); also gives the Camp Tent bonus. You can't place one before Leatherworking 300, even if you own it."
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "id": "alchemy",
+  "name": "Alchemy",
+  "type": "crafting",
+  "overview": [
+    "Alchemy turns herbs into elixirs, potions, oils, and transmutes. It pairs naturally with Herbalism — with both, the whole route costs little more than vendor vials.",
+    "The route below sticks to trainer recipes plus two cheap vendor recipes. Most steps take one herb pair and a vial, so it's easy to plan: gather or buy the herbs for a section, craft until the recipe goes green, move on.",
+    "WoW: Forever reshaped Alchemy: healing potions now belong to First Aid, dozens of new elixirs and potions arrived (many bought with Merchant's Favor), and alchemists get camp items — the Mana Well, Fermenter, and Alchemy Laboratory."
+  ],
+  "foreverNotes": [
+    "Healing potions (Minor through Major Healing Potion) are now First Aid recipes, not Alchemy.",
+    "New starter recipe: Elixir of Minor Force, learned automatically with the profession.",
+    "Camp items placed next to a campfire: Mana Well (skill 20, trainer or the Camping 101: Alchemy quest), Fermenter (140, blueprint from Rath'mael in the Ruins of Lordaeron), and Alchemy Laboratory (300, blueprint from Ras Frostwhisper in Scholomance). All three give a mana-regeneration buff like Blessing of Wisdom.",
+    "Many new elixirs and potions — Mender's, Spellblasting, Frenzy, Cleric's, Mageblood, and more — come from drops and from vendors that take Merchant's Favor.",
+    "New transmute: Transmute: Legionite (skill 275, a drop).",
+    "Apprentice Alchemy has no level requirement. Journeyman needs character level 10, Expert level 20, and Artisan level 35.",
+    "Master Mycologist Shurome at the Emerald Sanctuary in Felwood teaches every rank to both factions — and, unlike other Artisan trainers, talks to you before skill 200, so a level-35 alchemist can level from 150 to 300 right next to him. This may be an oversight that gets changed.",
+    "The Elixir of Greater Defense is taught by a recipe named \"Elixir of Superior Defense\" — most likely a bug."
+  ],
+  "tiers": [
+    { "rank": "Apprentice", "skillRange": [1, 75], "unlock": "Learn from any Alchemy trainer. No level requirement." },
+    { "rank": "Journeyman", "skillRange": [75, 150], "unlock": "Train at skill 50 and character level 10." },
+    { "rank": "Expert", "skillRange": [150, 225], "unlock": "Train at skill 125 and character level 20." },
+    { "rank": "Artisan", "skillRange": [225, 300], "unlock": "Train at skill 200 and character level 35, from Rogvar (Stonard), Kylanna Windwhisper (Feathermoon Stronghold), or Master Mycologist Shurome (Felwood)." }
+  ],
+  "trainers": {
+    "alliance": [
+      { "name": "Kylanna Windwhisper", "location": "Feathermoon Stronghold, Feralas — base of the treehouse, north-east corner of the isle (Artisan — up to 300)" },
+      { "name": "Ainethil", "location": "Craftsmen's Terrace, Darnassus — bottom floor (Expert — up to 225)" },
+      { "name": "Linzy Blackbolt", "location": "The Agronomical Apothecary, Dalaran, Alterac Mountains (up to Expert)" },
+      { "name": "Lilyssia Nightbreeze", "location": "Alchemy Needs, Mage Quarter, Stormwind City (Journeyman — up to 150)" },
+      { "name": "Tally Berryfizz", "location": "Berryfizz's Potions and Mixed Drinks, Tinker Town, Ironforge (Journeyman — up to 150)" },
+      { "name": "Sylvanna Forestmoon", "location": "Craftsmen's Terrace, Darnassus (Journeyman — up to 150)" },
+      { "name": "Kylanna", "location": "Silverwind Refuge, Ashenvale (Journeyman — up to 150)" },
+      { "name": "Alchemist Narett", "location": "Theramore Isle, Dustwallow Marsh (Journeyman — up to 150)" },
+      { "name": "Jaxin Chong", "location": "Booty Bay, Stranglethorn Vale — the shop with hanging beads near the top level (Journeyman — up to 150; both factions)" },
+      { "name": "Tel'Athir", "location": "Alchemy Needs, Mage Quarter, Stormwind City (Apprentice — up to 75)" },
+      { "name": "Vosur Brakthel", "location": "Berryfizz's Potions and Mixed Drinks, Tinker Town, Ironforge (Apprentice — up to 75)" },
+      { "name": "Milla Fairancora", "location": "Craftsmen's Terrace, Darnassus (Apprentice — up to 75)" },
+      { "name": "Alchemist Mallory", "location": "A cottage in the hills between Stormwind and Northshire, Elwynn Forest (Apprentice — up to 75)" },
+      { "name": "Ghak Healtouch", "location": "Thelsamar, Loch Modan — building behind the inn (Apprentice — up to 75)" },
+      { "name": "Cyndra Kindwhisper", "location": "Dolanaar, Teldrassil — small house east of the inn (Apprentice — up to 75)" },
+      { "name": "Master Mycologist Shurome", "location": "Emerald Sanctuary, Felwood — outside the house near the yellow mushrooms; choose \"I would like to gain alchemy knowledge from you\" (all ranks; both factions)" },
+      { "name": "Iaadaria Bitterwind", "location": "Valanaar, Zephras Isle (Apprentice — new in Forever)" },
+      { "name": "Valiena Swiftgale", "location": "Valanaar, Zephras Isle (Apprentice — new in Forever)" },
+      { "name": "Nyassa Swiftdraught", "location": "Shen'dar Village, Zephras Isle — small building right of the inn (Apprentice — new in Forever)" }
+    ],
+    "horde": [
+      { "name": "Rogvar", "location": "Stonard, Swamp of Sorrows — largest building, first landing up the stairs (Artisan — up to 300)" },
+      { "name": "Doctor Herbert Halsey", "location": "The Apothecarium, Undercity — underground, near the stairs below the Alchemist banner (Expert — up to 225)" },
+      { "name": "Yelmak", "location": "Yelmak's Alchemy and Potions, The Drag, Orgrimmar (Journeyman — up to 150)" },
+      { "name": "Bena Winterhoof", "location": "Bena's Alchemy, Middle Rise, Thunder Bluff (Journeyman — up to 150)" },
+      { "name": "Doctor Marsh", "location": "The Apothecarium, Undercity — behind the counter (Journeyman — up to 150)" },
+      { "name": "Serge Hinott", "location": "Tarren Mill, Hillsbrad Foothills (Journeyman — up to 150)" },
+      { "name": "Jaxin Chong", "location": "Booty Bay, Stranglethorn Vale — the shop with hanging beads near the top level (Journeyman — up to 150; both factions)" },
+      { "name": "Whuut", "location": "Yelmak's Alchemy and Potions, The Drag, Orgrimmar — bottom floor under the ramp (Apprentice — up to 75)" },
+      { "name": "Kray", "location": "Bena's Alchemy, Middle Rise, Thunder Bluff (Apprentice — up to 75)" },
+      { "name": "Doctor Martin Felben", "location": "The Apothecarium, Undercity — first NPC at the bottom of the ramp (Apprentice — up to 75)" },
+      { "name": "Miao'zan", "location": "Sen'jin Village, Durotar — first hut on the left (Apprentice — up to 75)" },
+      { "name": "Carolai Anise", "location": "Brill, Tirisfal Glades — small house at the north-west end (Apprentice — up to 75)" },
+      { "name": "Master Mycologist Shurome", "location": "Emerald Sanctuary, Felwood — outside the house near the yellow mushrooms; choose \"I would like to gain alchemy knowledge from you\" (all ranks; both factions)" },
+      { "name": "Iaadaria Bitterwind", "location": "Valanaar, Zephras Isle (Apprentice — new in Forever)" },
+      { "name": "Valiena Swiftgale", "location": "Valanaar, Zephras Isle (Apprentice — new in Forever)" },
+      { "name": "Nyassa Swiftdraught", "location": "Shen'dar Village, Zephras Isle — small building right of the inn (Apprentice — new in Forever)" }
+    ]
+  }
+}

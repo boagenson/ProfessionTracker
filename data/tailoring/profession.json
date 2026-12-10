@@ -1,0 +1,62 @@
+{
+  "id": "tailoring",
+  "name": "Tailoring",
+  "type": "crafting",
+  "overview": [
+    "Tailoring turns the cloth that drops from humanoids into cloth armor and the bags every character needs. It needs no gathering profession — you collect the cloth simply by questing and killing humanoids — so it pairs freely with any other profession.",
+    "The route below is the cheapest path that sticks to trainer recipes and a handful of vendor and auction-house patterns. Every cloth tier works the same way: weave a stack of bolts (which gives the first points of the tier), then craft gear from those bolts. Keep every bolt — the shopping list at the bottom already counts how many extra you'll need.",
+    "WoW: Forever reworked a lot of Tailoring: there are 398 Tailoring recipes, 164 of them new. It also added camp items (Faction Banner, Spinning Wheel, Loom), reagent bags, and 22 high-end patterns that can only be sewn at a Loom."
+  ],
+  "foreverNotes": [
+    "Camp items placed next to a campfire: Faction Banner (skill 20, trainer or the Camping 101: Tailoring quest), Spinning Wheel (140, blueprint from the Unstable Sentinel in the City of Dalaran dungeon), and Loom (300, blueprint from Baroness Anastari in Stratholme). All three give a Spirit buff like Divine Spirit.",
+    "The Loom is a workstation: 22 patterns from skill 285 up — including the Robe of the Archmage, Robe of the Void, Truefaith Vestments, Runed Stygian set, Flarecore pieces, Bottomless Bag, and the Cenarion Circle Venomspew and Swarmtender's sets — must be crafted with a Loom nearby. Placing one needs Tailoring 300, but anyone at the camp can use it for 15 minutes, and tailors sell Looms on the auction house.",
+    "New reagent bag slot: Linen Reagent Bag (skill 5, from a pattern) and Woolen Reagent Bag are new recipes for it. The Red Linen Bag now has 8 slots (Classic: 6).",
+    "New pattern: Runecloth Cuffs (skill 250) — sold by Pexmit in Mount Hyjal, or Horde can earn it from the tailors-only quest Threading a Solution in Elderwild. It's the cheapest way from 250 to 280.",
+    "New spell-damage gear: Shadow Circlet, Gloves, Sash, and Boots patterns come from Azeroth Commerce Authority vendors for Merchant's Favor, and Filigreed Shadow Gown and Leggings patterns drop in low-level dungeons. Double-stitched Woolen Shoulders, Reinforced Woolen Shoulders, and Azure Silk Hood gained spell-power variants.",
+    "Apprentice Tailoring has no level requirement. Journeyman needs character level 10, Expert level 20, and Artisan level 35.",
+    "Zephras Isle has Tailoring trainers for both factions (Apprentice and Journeyman). Melanori in Shen'dralas trains up to Expert, but only after the Strange Pylons quest chain.",
+    "The Legacy System's Professions talent Working Overtime raises the chance of a skill-up from any craft — with it, the yellow and green steps of the route need fewer crafts."
+  ],
+  "tiers": [
+    { "rank": "Apprentice", "skillRange": [1, 75], "unlock": "Learn from any Tailoring trainer. No level requirement." },
+    { "rank": "Journeyman", "skillRange": [75, 150], "unlock": "Train at skill 50 and character level 10." },
+    { "rank": "Expert", "skillRange": [150, 225], "unlock": "Train at skill 125 and character level 20, from Georgio Bolero (Stormwind) or Josef Gregorian (Undercity)." },
+    { "rank": "Artisan", "skillRange": [225, 300], "unlock": "Train at skill 200 and character level 35, from Timothy Worthington (Theramore Isle) or Daryl Stack (Tarren Mill)." }
+  ],
+  "trainers": {
+    "alliance": [
+      { "name": "Timothy Worthington", "location": "Theramore Isle, Dustwallow Marsh — upstairs in the first small building on the left from the boat (Artisan — up to 300)" },
+      { "name": "Georgio Bolero", "location": "Duncan's Textiles, Mage Quarter, Stormwind City (Expert — up to 225)" },
+      { "name": "Charles Worth", "location": "Talismanic Textiles, Dalaran, Alterac Mountains (Apprentice to Expert)" },
+      { "name": "Sellandus", "location": "Mage Quarter, Stormwind City (Journeyman — up to 150)" },
+      { "name": "Jormund Stonebrow", "location": "Stonebrow's Clothier, The Great Forge, Ironforge (Journeyman — up to 150)" },
+      { "name": "Me'lynn", "location": "Craftsmen's Terrace, Darnassus (Journeyman — up to 150)" },
+      { "name": "Grarnik Goodstitch", "location": "Booty Bay, Stranglethorn Vale — top floor of the tailoring shop (Journeyman — up to 150; both factions)" },
+      { "name": "Lawrence Schneider", "location": "Duncan's Textiles, Mage Quarter, Stormwind City (Apprentice — up to 75)" },
+      { "name": "Uthrar Threx", "location": "Stonebrow's Clothier, The Great Forge, Ironforge (Apprentice — up to 75)" },
+      { "name": "Trianna", "location": "Craftsmen's Terrace, Darnassus (Apprentice — up to 75)" },
+      { "name": "Eldrin", "location": "Eastvale Logging Camp, Elwynn Forest (Apprentice — up to 75)" },
+      { "name": "Grondal Moonbreeze", "location": "Auberdine, Darkshore — building north of the inn (Apprentice — up to 75)" },
+      { "name": "Othesia Evengale", "location": "Valanaar, Zephras Isle (up to Journeyman — new in Forever)" },
+      { "name": "Taleen Shimmerthread", "location": "Shen'dar Village, Zephras Isle (up to Journeyman — new in Forever)" },
+      { "name": "Melanori", "location": "Shen'dralas (up to Expert — only after the Strange Pylons quest chain)" }
+    ],
+    "horde": [
+      { "name": "Daryl Stack", "location": "Tarren Mill, Hillsbrad Foothills — the church east of the inn (Artisan — up to 300)" },
+      { "name": "Josef Gregorian", "location": "Magic Quarter, Undercity (Expert — up to 225)" },
+      { "name": "Magar", "location": "Magar's Cloth Goods, The Drag, Orgrimmar (Journeyman — up to 150)" },
+      { "name": "Tepa", "location": "Middle Rise, Thunder Bluff (Journeyman — up to 150)" },
+      { "name": "Rhiannon Davis", "location": "Magic Quarter, Undercity (Journeyman — up to 150)" },
+      { "name": "Mahani", "location": "Camp Taurajo, The Barrens (Journeyman — up to 150)" },
+      { "name": "Grarnik Goodstitch", "location": "Booty Bay, Stranglethorn Vale — top floor of the tailoring shop (Journeyman — up to 150; both factions)" },
+      { "name": "Snang", "location": "Magar's Cloth Goods, The Drag, Orgrimmar (Apprentice — up to 75)" },
+      { "name": "Vhan", "location": "Middle Rise, Thunder Bluff (Apprentice — up to 75)" },
+      { "name": "Victor Ward", "location": "Magic Quarter, Undercity (Apprentice — up to 75)" },
+      { "name": "Kil'hala", "location": "The Crossroads, The Barrens (Apprentice — up to 75)" },
+      { "name": "Bowen Brisboise", "location": "Cold Hearth Manor, south-west of Brill, Tirisfal Glades (Apprentice — up to 75)" },
+      { "name": "Othesia Evengale", "location": "Valanaar, Zephras Isle (up to Journeyman — new in Forever)" },
+      { "name": "Taleen Shimmerthread", "location": "Shen'dar Village, Zephras Isle (up to Journeyman — new in Forever)" },
+      { "name": "Melanori", "location": "Shen'dralas (up to Expert — only after the Strange Pylons quest chain)" }
+    ]
+  }
+}

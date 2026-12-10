@@ -1,0 +1,206 @@
+{
+  "professionId": "blacksmithing",
+  "intro": "A trainer-and-quest path to 300 that needs no auction-house plans. Craft counts assume you don't have the Working Overtime Legacy talent — with it, yellow and green steps need fewer crafts. Once a recipe turns yellow you won't get a point every craft, so expect to make a few more or fewer than listed. You need a Blacksmith Hammer in your bags for most recipes — buy one when you learn the profession (in Tirisfal, buy it before visiting Angus Hammerhand: no one near him sells it). Keep every grinding stone you make; later steps use them, and the shopping list already counts them.",
+  "steps": [
+    {
+      "kind": "craft",
+      "from": 1,
+      "to": 25,
+      "recipeId": "rough-sharpening-stone",
+      "crafts": 30
+    },
+    {
+      "kind": "craft",
+      "from": 25,
+      "to": 75,
+      "recipeId": "rough-grinding-stone",
+      "crafts": 84
+    },
+    {
+      "kind": "milestone",
+      "at": 50,
+      "title": "Train Journeyman Blacksmithing",
+      "detail": "Needs skill 50 and character level 10. Without it you gain no skill past 75."
+    },
+    {
+      "kind": "craft",
+      "from": 75,
+      "to": 84,
+      "recipeId": "coarse-grinding-stone",
+      "crafts": 60,
+      "note": "Make all 60 — the bracers, boots, and gauntlets below use them. If they go green before 84, start the leggings early."
+    },
+    {
+      "kind": "craft",
+      "from": 84,
+      "to": 95,
+      "recipeId": "rough-bronze-leggings",
+      "crafts": 11
+    },
+    {
+      "kind": "craft",
+      "from": 95,
+      "to": 100,
+      "recipeId": "patterned-bronze-bracers",
+      "crafts": 5
+    },
+    {
+      "kind": "craft",
+      "from": 100,
+      "to": 115,
+      "recipeId": "heavy-grinding-stone",
+      "crafts": 30,
+      "note": "Keep all 30 for the Golden Scale Bracers at 185."
+    },
+    {
+      "kind": "craft",
+      "from": 115,
+      "to": 126,
+      "recipeId": "patterned-bronze-bracers",
+      "crafts": 11
+    },
+    {
+      "kind": "milestone",
+      "at": 125,
+      "title": "Train Expert Blacksmithing",
+      "detail": "Needs skill 125 and character level 20, from Saru Steelfury (Burning Anvil, Orgrimmar) or Bengus Deepforge (The Great Forge, Ironforge). They're also the only ones who teach Green Iron Bracers. Without it you gain no skill past 150."
+    },
+    {
+      "kind": "craft",
+      "from": 126,
+      "to": 136,
+      "recipeId": "silvered-bronze-boots",
+      "crafts": 10
+    },
+    {
+      "kind": "craft",
+      "from": 136,
+      "to": 140,
+      "recipeId": "silvered-bronze-gauntlets",
+      "crafts": 4
+    },
+    {
+      "kind": "craft",
+      "from": 140,
+      "to": 175,
+      "recipeId": "green-iron-bracers",
+      "crafts": 40
+    },
+    {
+      "kind": "craft",
+      "from": 175,
+      "to": 180,
+      "recipeId": "solid-grinding-stone",
+      "crafts": 8,
+      "note": "Keep them for the axes and maces after 210. If you own Plans: Mithril Spurs, make 129 here instead — they take you to 185 and feed the spurs (see the note at 210)."
+    },
+    {
+      "kind": "craft",
+      "from": 180,
+      "to": 185,
+      "recipeId": "solid-sharpening-stone",
+      "crafts": 28,
+      "note": "Green — make a few more if you don't reach 185."
+    },
+    {
+      "kind": "craft",
+      "from": 185,
+      "to": 195,
+      "recipeId": "golden-scale-bracers",
+      "crafts": 15,
+      "note": "Alliance: keep 6 — they may be needed for the Armorsmithing quest."
+    },
+    {
+      "kind": "craft",
+      "from": 195,
+      "to": 210,
+      "recipeId": "mithril-plate-pants",
+      "crafts": 17,
+      "note": "They sell to vendors for more than Heavy Mithril Gauntlets."
+    },
+    {
+      "kind": "milestone",
+      "at": 200,
+      "title": "Train Artisan Blacksmithing",
+      "detail": "Needs skill 200 and character level 35. Only Brikk Keencraft in Booty Bay teaches it (both factions) — he's hard to find: take the right-hand trail at the cave exit and he's in the house at the end. Train it before 225. At 200 and level 40 you can also specialize in Armorsmithing or Weaponsmithing (optional)."
+    },
+    {
+      "kind": "craft",
+      "from": 210,
+      "to": 215,
+      "recipeId": "heavy-mithril-axe",
+      "crafts": 6,
+      "note": "Keep 2 if you plan to become a Weaponsmith. Cheaper if you can buy Plans: Mithril Spurs: make 15 spurs to 225, 16 Dense Sharpening Stones to 235, then 28 more spurs to 245 — about 130 fewer Thorium and 150 fewer Mithril Bars overall."
+    },
+    {
+      "kind": "craft",
+      "from": 215,
+      "to": 225,
+      "recipeId": "mithril-coif",
+      "crafts": 10,
+      "note": "Keep 2 if you plan to become an Armorsmith."
+    },
+    {
+      "kind": "craft",
+      "from": 225,
+      "to": 235,
+      "recipeId": "dense-sharpening-stone",
+      "crafts": 16
+    },
+    {
+      "kind": "craft",
+      "from": 235,
+      "to": 240,
+      "recipeId": "big-black-mace",
+      "crafts": 9,
+      "note": "Armorsmiths: also make 2 Heavy Mithril Boots for the quest.",
+      "alternatives": [
+        { "recipeId": "heavy-mithril-boots", "crafts": 11, "note": "If Black Pearls or Shadowgems are scarce — similar cost, but the maces sell to vendors for much more." }
+      ]
+    },
+    {
+      "kind": "milestone",
+      "at": 240,
+      "title": "Imperial Plate Belt and Bracer quests",
+      "detail": "From Derotain Mudsipper in Tanaris (level 50). Do his quest A Blue Light Bargain first; each plan quest then asks for 20 Thorium Bars. Below level 50, buy a world-drop plan instead (Dazzling Mithril Rapier, Runed Mithril Hammer, Thorium Bracers, or Thorium Belt) and use it to 255.",
+      "materials": [{ "name": "Thorium Bar", "qty": 40 }]
+    },
+    {
+      "kind": "craft",
+      "from": 240,
+      "to": 245,
+      "recipeId": "imperial-plate-belt",
+      "crafts": 5
+    },
+    {
+      "kind": "craft",
+      "from": 245,
+      "to": 270,
+      "recipeId": "imperial-plate-bracers",
+      "crafts": 27,
+      "note": "Usually cheaper to 255 with a world-drop plan from the auction house — Dazzling Mithril Rapier or Runed Mithril Hammer are cheapest, then Thorium Bracers, then Thorium Belt — before switching to these bracers. If you already own Plans: Officer's Gloves (a bind-on-pickup dungeon drop), they're cheaper from 250 to 255."
+    },
+    {
+      "kind": "milestone",
+      "at": 270,
+      "title": "Imperial Plate Boots and Leggings quests",
+      "detail": "Also from Derotain Mudsipper in Tanaris; together the two quests ask for 100 Thorium Bars.",
+      "materials": [{ "name": "Thorium Bar", "qty": 100 }]
+    },
+    {
+      "kind": "craft",
+      "from": 270,
+      "to": 290,
+      "recipeId": "imperial-plate-boots",
+      "crafts": 20,
+      "note": "Usually cheaper if the plans are on your auction house: Thorium Leggings (8–11 more Imperial Plate Bracers to 275, then 27 Thorium Leggings to 300), or Radiant Boots then Radiant Leggings (22 + 10 crafts, 128 Heart of Fire)."
+    },
+    {
+      "kind": "craft",
+      "from": 290,
+      "to": 300,
+      "recipeId": "imperial-plate-leggings",
+      "crafts": 10
+    }
+  ]
+}

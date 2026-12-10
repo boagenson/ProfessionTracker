@@ -1,0 +1,44 @@
+[
+  {
+    "id": "camp-chair",
+    "name": "Camp Chair",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 20,
+    "materials": [
+      { "name": "Light Leather", "qty": 3, "note": "skinned in every starting zone" },
+      { "name": "Simple Wood", "qty": 2, "note": "vendor-sold" }
+    ],
+    "source": { "kind": "trainer", "detail": "Any Skinning trainer at skill 20, or the Camping 101: Skinning quest in starting zones" },
+    "effect": "Camp item: 2% Critical Strike for you and nearby players (doesn't stack with Leader of the Pack or Moonkin Aura)"
+  },
+  {
+    "id": "field-guide",
+    "name": "Field Guide",
+    "newInForever": true,
+    "verified": true,
+    "skillLearned": 140,
+    "materials": [
+      { "name": "Medium Leather", "qty": 3 },
+      { "name": "Slimy Murloc Scale", "qty": 2, "note": "drops from murlocs" },
+      { "name": "Fine Thread", "qty": 1, "note": "vendor-sold" }
+    ],
+    "source": { "kind": "dungeon-boss", "detail": "Blueprint drops from Lady Anacondra, Wailing Caverns" },
+    "effect": "Camp item: 2% Critical Strike, and lets you Track Beasts on the minimap"
+  },
+  {
+    "id": "trappers-workbench",
+    "name": "Trapper's Workbench",
+    "newInForever": true,
+    "verified": false,
+    "skillLearned": 300,
+    "materials": [
+      { "name": "Heavy Leather", "qty": 4 },
+      { "name": "Simple Wood", "qty": 2, "note": "vendor-sold" },
+      { "name": "Iron Bar", "qty": 1 }
+    ],
+    "source": { "kind": "dungeon-boss", "detail": "Blueprint drops from The Beast (Upper Blackrock Spire) or Houndmaster Loksey (Scarlet Monastery Library)" },
+    "effect": "Camp item: 2% Critical Strike, and access to one trap",
+    "note": "Which trap the workbench provides isn't documented yet, and the two listed blueprint sources haven't been confirmed in game — unverified."
+  }
+]

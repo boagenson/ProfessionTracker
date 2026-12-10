@@ -63,6 +63,20 @@ function CraftRow({ step, byId }: { step: CraftStep; byId: Map<string, Recipe> }
       </td>
       <td className="px-3 py-3">
         <RecipeLine recipe={recipe} crafts={step.crafts} note={step.note} atSkill={step.from} />
+        {step.also?.map((extra) => {
+          const extraRecipe = byId.get(extra.recipeId)!;
+          return (
+            <div key={extra.recipeId} className="mt-2">
+              <p className="text-xs uppercase tracking-wider text-ink-muted">then</p>
+              <RecipeLine
+                recipe={extraRecipe}
+                crafts={extra.crafts}
+                note={extra.note}
+                atSkill={step.from}
+              />
+            </div>
+          );
+        })}
         {step.alternatives?.map((alt) => {
           const altRecipe = byId.get(alt.recipeId)!;
           return (
@@ -81,6 +95,11 @@ function CraftRow({ step, byId }: { step: CraftStep; byId: Map<string, Recipe> }
       </td>
       <td className="px-3 py-3 text-sm">
         <MaterialsCell recipe={recipe} crafts={step.crafts} />
+        {step.also?.map((extra) => (
+          <div key={extra.recipeId} className="mt-2">
+            <MaterialsCell recipe={byId.get(extra.recipeId)!} crafts={extra.crafts} />
+          </div>
+        ))}
       </td>
       <td className="px-3 py-3 text-sm text-ink-muted">
         {recipe.source.kind === "trainer" ? "Trainer" : recipe.source.detail ?? recipe.source.kind}
@@ -90,7 +109,7 @@ function CraftRow({ step, byId }: { step: CraftStep; byId: Map<string, Recipe> }
   );
 }
 
-function GatherRow({ step }: { step: GatherStep }) {
+function GatherRow({ step, icon }: { step: GatherStep; icon: string }) {
   return (
     <tr className="row-accent-green border-t border-night-600 align-top">
       <td className="px-3 py-3 whitespace-nowrap">
@@ -99,7 +118,7 @@ function GatherRow({ step }: { step: GatherStep }) {
         </span>
       </td>
       <td className="px-3 py-3">
-        <span className="font-medium text-skill-green">⛏ {step.what}</span>
+        <span className="font-medium text-skill-green">{icon} {step.what}</span>
         {step.note && <p className="mt-1 text-xs text-ink-muted">{step.note}</p>}
         {step.hardcoreNote && (
           <p className="mt-2 text-xs text-skill-orange/80">
@@ -123,7 +142,16 @@ function GatherRow({ step }: { step: GatherStep }) {
   );
 }
 
-export function RouteTable({ route, recipes }: { route: LevelingRoute; recipes: Recipe[] }) {
+export function RouteTable({
+  route,
+  recipes,
+  gatherIcon = "⛏",
+}: {
+  route: LevelingRoute;
+  recipes: Recipe[];
+  /** Glyph shown on gather rows — the profession's own icon. */
+  gatherIcon?: string;
+}) {
   const byId = new Map(recipes.map((r) => [r.id, r]));
   return (
     <div className="space-y-4">
@@ -143,7 +171,7 @@ export function RouteTable({ route, recipes }: { route: LevelingRoute; recipes: 
               step.kind === "craft" ? (
                 <CraftRow key={i} step={step} byId={byId} />
               ) : step.kind === "gather" ? (
-                <GatherRow key={i} step={step} />
+                <GatherRow key={i} step={step} icon={gatherIcon} />
               ) : (
                 <tr key={i} className="row-accent-gold border-t border-night-600 bg-gold-500/[0.06] align-top">
                   <td className="px-3 py-3 whitespace-nowrap font-semibold text-gold-400">
